@@ -1,0 +1,103 @@
+.terminal {
+  --accent: var(--light-teal, var(--teal));
+
+  width: 100%;
+  max-width: 32rem;
+  margin: 0;
+  overflow: hidden;
+  border: 2px solid var(--command-border);
+  border-radius: clamp(1rem, 2vw, 1.5rem);
+  background-color: var(--text-light);
+  box-shadow: 0 1.25rem 2.5rem color-mix(in srgb, var(--dark-blue) 20%, transparent);
+  color: var(--text-dark);
+  font-size: clamp(0.75rem, 1.2vw, 0.95rem); /* smaller than before */
+  justify-self: start;
+}
+
+.terminal__bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 2px solid var(--blue-line);
+}
+
+.terminal__dots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.terminal__dots > :nth-child(1) {
+  background-color: var(--red);
+}
+
+.terminal__dots > :nth-child(2) {
+  background-color: var(--blue);
+}
+
+.terminal__dots > :nth-child(3) {
+  background-color: var(--accent);
+}
+
+.terminal__screen {
+  margin: 0;
+  padding: 1rem 1.25rem 1.25rem;
+  font: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.terminal__code {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8em;
+  font: inherit;
+}
+
+.terminal__line {
+  display: flex;
+  gap: 0.75em;
+}
+
+.terminal__line--muted {
+  color: color-mix(in srgb, var(--text-dark) 60%, transparent);
+}
+
+.terminal__prompt {
+  color: var(--accent);
+}
+
+.terminal__string {
+  color: var(--red);
+}
+
+.terminal__line--typing {
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* new: text + cursor sit together with no flex gap between them */
+.terminal__typed {
+  display: inline-flex;
+  align-items: center;
+}
+
+.terminal__cursor {
+  width: 0.6em;
+  height: 1.2em;
+  margin-left: 0.1em;
+  background-color: var(--text-dark);
+  animation: terminal-blink 1s steps(1) infinite;
+}
+
+@keyframes terminal-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .terminal__cursor {
+    animation: none;
+  }
+}

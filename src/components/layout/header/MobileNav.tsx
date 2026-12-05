@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from "react";
-import { MenuIcon, CloseIcon } from "../../../assets/icons/header/NavIcon";
+import { MenuIcon, CloseIcon } from "../../../assets/icons/layout/header/NavIcon";
 import { navigationLinks } from "./navigationLinks";
 
 type MobileNavProps = {

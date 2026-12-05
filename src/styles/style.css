@@ -1,5 +1,8 @@
 @import url("./theme.css");
 @import url("./homepage/contributors.css");
+@import url("./homepage/starter/starter.css");
+@import url("./homepage/starter/terminal.css");
+@import url("./shared/grid.css");
 
 :root {
   max-width: 100%;

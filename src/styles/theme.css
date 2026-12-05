@@ -44,6 +44,9 @@
     --header-link-hover: var(--teal);
     --team-name: #FFB7C6;
     --icon-toggle: var(--cream);
+
+    --page-title: var(--dark-blue);
+    --contributors-name: var(--dark-blue);
 }
 
 .app[data-theme="dark"] {
@@ -98,5 +101,8 @@
     --header-link-hover: var(--light-teal);
     --team-name: #FFB7C6;
     --icon-toggle: var(--dark-blue);
+
+    --page-title: var(--blue);
+    --contributors-name: var(--light-blue);
 }
 

@@ -1,5 +1,5 @@
-import { MoonIcon } from "../../assets/icons/header/MoonIcon";
-import { SunIcon } from "../../assets/icons/header/SunIcon";
+import { MoonIcon } from "../../assets/icons/layout/header/MoonIcon";
+import { SunIcon } from "../../assets/icons/layout/header/SunIcon";
 import { useThemeStore } from "../../hooks/useThemeStore";
 
 export default function ThemeToggle() {

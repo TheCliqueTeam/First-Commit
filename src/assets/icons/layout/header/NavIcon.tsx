@@ -1,4 +1,4 @@
-import { SvgIcon, type IconProps } from "../shared/SvgIcon";
+import { SvgIcon, type IconProps } from "../../shared/SvgIcon";
 
 export function MenuIcon({ width = 24, height = 24, ...props }: IconProps) {
   return (
