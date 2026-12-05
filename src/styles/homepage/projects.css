@@ -364,13 +364,18 @@
   outline: 2px solid var(--light-teal, var(--teal));
   outline-offset: 4px;
 }
-.home-projects .project-arrow {
-  display: inline-block;
+
+.arrow-icon{
+   color: var(--red);
+}
+
+.rotate-arrow{
+  color: var(--light-blue);
+  transform: rotate(-45deg);
   width: 16px;
   height: 16px;
-  background-color: currentColor;
-  mask: url('../../assets/icons/project-arrow-up-right.svg') center / contain no-repeat;
 }
+
 .home-projects .see-all-button .project-arrow {
   width: 20px;
   height: 20px;

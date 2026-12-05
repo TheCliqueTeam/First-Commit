@@ -1,6 +1,6 @@
 import type { DevlogItem } from "../../types/Devlog";
-import arrowUpRightUrl from "../../../../assets/icons/arrow-up-right.svg";
-import { Link } from "@tanstack/react-router";
+import { Link } from "react-router-dom";
+import { RightLineArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon.";
 
 type DevlogCardProps = {
   devlog: DevlogItem;
@@ -50,7 +50,7 @@ export default function DevlogCard({
             aria-label={`Read this article: ${devlog.title}.`}
           >
             <span>Read this article</span>
-            <img src={arrowUpRightUrl} alt="" aria-hidden="true" />
+            <RightLineArrowIcon className="rotated-arrow-icon"/>
           </Link>
         </div>
       </article>

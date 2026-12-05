@@ -1,11 +1,10 @@
 import { useEffect, useRef, useState } from "react";
-import { Link } from "@tanstack/react-router";
+import { Link } from "react-router-dom";
 import "../../../../styles/theme.css";
 import "../../../../styles/homepage/devlogs.css";
 import DevlogCard from "./DevlogCard";
 import { featureDevlogs } from "./featureDevlogs";
-import leftArrowUrl from "../../../../assets/icons/left-arrow.svg";
-import rightArrowUrl from "../../../../assets/icons/right-arrow.svg";
+import { RightLineArrowIcon, RightArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon.";
 
 export default function Devlogs() {
   const viewportRef = useRef<HTMLDivElement>(null);
@@ -50,7 +49,7 @@ export default function Devlogs() {
   };
 
   return (
-    <section className="devlogs" aria-labelledby="devlogs-heading">
+    <section id="devlog" className="devlogs" aria-labelledby="devlogs-heading">
       <div className="devlogs__heading-row">
         <div className="devlogs__heading-copy">
           <p className="devlogs__eyebrow" aria-hidden="true">
@@ -77,7 +76,7 @@ export default function Devlogs() {
             disabled={!canGoPrevious}
             onClick={() => moveCarousel(-1)}
           >
-            <img src={leftArrowUrl} alt="" aria-hidden="true" />
+            <RightArrowIcon className="carousel-left-arrow-icon"/>
           </button>
           <button
             className="devlogs__control"
@@ -87,7 +86,7 @@ export default function Devlogs() {
             disabled={!canGoNext}
             onClick={() => moveCarousel(1)}
           >
-            <img src={rightArrowUrl} alt="" aria-hidden="true" />
+            <RightArrowIcon className="carousel-right-arrow-icon"/>
           </button>
         </div>
       </div>
@@ -123,7 +122,7 @@ export default function Devlogs() {
               aria-label="See all devlogs. Devlog page is not connected yet."
             >
               <span>See all</span>
-              <span className="devlogs__see-all-icon" aria-hidden="true" />
+              <RightLineArrowIcon className="arrow-icon"/>
             </Link>
           </li>
         </ol>

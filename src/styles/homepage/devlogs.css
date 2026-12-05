@@ -309,13 +309,26 @@
   text-underline-offset: 0.2em;
 }
 
-.devlogs__see-all-icon {
-  width: 1.1em;
-  aspect-ratio: 5 / 4;
-  flex: 0 0 auto;
-  background: currentColor;
-  -webkit-mask: url("../../assets/icons/line-right-arrow.svg") center / contain no-repeat;
-  mask: url("../../assets/icons/line-right-arrow.svg") center / contain no-repeat;
+.arrow-icon {
+  color: var(--red);
+}
+
+.carousel-right-arrow-icon,
+.carousel-left-arrow-icon {
+  color: var(--light-blue);
+  width: 20px;
+  height: 16px;
+}
+
+.carousel-left-arrow-icon{
+  transform: rotate(-180deg);
+}
+
+.rotated-arrow-icon {
+  color: var(--red);
+  transform: rotate(-45deg);
+  width: 18px;
+  height: 18px;
 }
 
 @media (max-width: 64rem) {

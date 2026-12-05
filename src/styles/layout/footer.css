@@ -50,11 +50,9 @@
 }
 
 .site-footer__icon {
-  display: block;
-  width: 1.25rem;
-  height: auto;
-  flex: 0 0 auto;
+  color: var(--light-blue);
 }
+
 
 .site-footer__item:hover {
   text-decoration: underline;

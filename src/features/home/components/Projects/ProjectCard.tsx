@@ -1,5 +1,6 @@
 import type { Project } from '../../types/Project';
 import ProjectPreview from './ProjectPreview';
+import { RightLineArrowIcon } from '../../../../assets/icons/arrows/RightArrowsIcon.';
 type ProjectCardProps = { project: Project };
 export default function ProjectCard({ project }: ProjectCardProps) {
   return (
@@ -20,7 +21,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           rel="noopener noreferrer"
           aria-label={'Open ' + project.name + ' website in a new tab'}
         >
-          <span className="project-arrow" aria-hidden="true" />
+         <RightLineArrowIcon className='rotate-arrow'/> 
         </a>
       </header>
       <div className="project-card-body">

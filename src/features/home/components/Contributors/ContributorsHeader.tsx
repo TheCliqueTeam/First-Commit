@@ -1,7 +1,7 @@
-import ArrowRight from "../../../../assets/icons/arrowRight.svg"
 import {Link} from "react-router-dom";
-import type { ReactElement } from "react";
-export default function ContributorsHeader():ReactElement{
+import { RightLineArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon.";
+
+export default function ContributorsHeader(){
     return(
         <div className="contributors-header">
             <div className="contributors-header-title">
@@ -11,7 +11,7 @@ export default function ContributorsHeader():ReactElement{
             </div>
             <Link to="/contributors" className="contributors-header-button">
                 More Info 
-                <img src={ArrowRight} alt="" />
+                <RightLineArrowIcon className="arrown-icon" />
             </Link>
         </div>
         

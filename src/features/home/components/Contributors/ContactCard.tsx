@@ -1,5 +1,5 @@
-import chatwoot from "../../../../assets/icons/chatwoot.svg"
-import email from "../../../../assets/icons/email.svg"
+import { RightArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon.";
+import { EmailIconFill } from "../../../../assets/icons/social/EmailIcon";
 import type { ReactElement } from "react";
 export default function ContactCard(): ReactElement {
     return (
@@ -8,11 +8,11 @@ export default function ContactCard(): ReactElement {
                 We'd love to hear from you.</h4>
             <div className="contact-buttons">
                 <button className="chat-button">Try Chatwoot
-                    <img src={chatwoot} alt="" />
+                    <RightArrowIcon className="arrow-chatwoot-icon"/>
 
                 </button>
                 <button className="email-button">Email
-                    <img src={email} alt="" />
+                    <EmailIconFill className="email-icon"/>
                 </button>
             </div>
         </div>

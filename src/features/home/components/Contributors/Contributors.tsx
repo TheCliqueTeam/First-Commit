@@ -6,8 +6,7 @@ import TeamIntro from "./TeamIntro";
 import type { ReactElement } from "react";
 export default function Contributors(): ReactElement {
     return (
-
-        <section className="contributors-body">
+        <section id="contributors" className="contributors-body">
             <ContributorsHeader />
             <div className="contributors-top">
                 <TeamIntro />

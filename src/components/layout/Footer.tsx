@@ -1,6 +1,6 @@
-import { Link } from "@tanstack/react-router";
-import emailIcon from "../../assets/icons/email-white.svg";
-import githubIcon from "../../assets/icons/github.svg";
+import { Link } from "react-router-dom";
+import { EmailIcon } from "../../assets/icons/social/EmailIcon";
+import { GithubIcon } from "../../assets/icons/social/GithubIcon";
 import { useThemeStore } from "../../hooks/useThemeStore";
 import "../../styles/layout/footer.css";
 
@@ -15,7 +15,7 @@ export default function Footer() {
           to="/"
           onClick={(event) => event.preventDefault()}
         >
-          <img className="site-footer__icon" src={emailIcon} alt="" />
+          <EmailIcon className="site-footer__icon" />
           <span>email</span>
         </Link>
 
@@ -29,7 +29,7 @@ export default function Footer() {
           target="_blank"
           rel="noreferrer"
         >
-          <img className="site-footer__icon" src={githubIcon} alt="" />
+          <GithubIcon className="site-footer__icon" />
           <span>github</span>
         </a>
       </div>

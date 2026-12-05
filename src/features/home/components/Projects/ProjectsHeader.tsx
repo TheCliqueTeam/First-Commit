@@ -1,3 +1,5 @@
+import { RightLineArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon.";
+
 export default function ProjectsHeader() {
   return (
     <div className="projects-section-heading">
@@ -9,7 +11,8 @@ export default function ProjectsHeader() {
         </p>
       </div>
       <button className="see-all-button" type="button">
-        See all <span className="project-arrow" aria-hidden="true" />
+        See all
+        <RightLineArrowIcon className="arrow-icon"/>
       </button>
     </div>
   );

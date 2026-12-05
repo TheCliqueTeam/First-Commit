@@ -99,6 +99,14 @@
   color: var(--light-cream);
 }
 
+.arrow-icon {
+  color: var(--red);
+}
+
+.arrow-chatwoot-icon{
+  color: var(--light-blue)
+}
+
 .contact-card {
   box-sizing: border-box;
   display: flex;
@@ -138,6 +146,10 @@
   font-family: "Lilex", monospace;
   font-size: 16px;
   cursor: pointer;
+}
+
+.email-icon {
+  color: var(--dark-blue);
 }
 
 .email-button {

@@ -1,9 +1,10 @@
 import type { DevlogItem } from "../../types/Devlog";
+import elina from "../../../../assets/images/Elina.webp";
+import mahsa from "../../../../assets/images/Mahsa.webp";
+import sara from "../../../../assets/images/Sara.webp";
+import yasaman from "../../../../assets/images/Yasaman.webp";
 
-const authorImageUrl = new URL(
-  "../../../../assets/images/Mousavi.jpg",
-  import.meta.url,
-).href;
+
 
 export const featureDevlogs: DevlogItem[] = [
   {
@@ -15,7 +16,7 @@ export const featureDevlogs: DevlogItem[] = [
     excerpt:
       "A closer look at organizing frontend applications around features rather than file types. some blah blah to make this longer and make in three line. still trying to make it longer.",
     accent: "blue",
-    author: { name: "Eleena Hozhabri", image: authorImageUrl },
+    author: { name: "Eleena Hozhabri", image: elina },
   },
   {
     id: "feature-architecture-Sara",
@@ -26,7 +27,7 @@ export const featureDevlogs: DevlogItem[] = [
     excerpt:
       "A closer look at organizing frontend applications around features rather than file types. some blah blah to make this longer and make in three line. still trying to make it longer.",
     accent: "teal",
-    author: { name: "Sara MoradKhani", image: authorImageUrl },
+    author: { name: "Sara MoradKhani", image: sara },
   },
   {
     id: "feature-architecture-Mahsa",
@@ -37,7 +38,7 @@ export const featureDevlogs: DevlogItem[] = [
     excerpt:
       "A closer look at organizing frontend applications around features rather than file types. some blah blah to make this longer and make in three line. still trying to make it longer.",
     accent: "red",
-    author: { name: "Mahsa mousavinia", image: authorImageUrl },
+    author: { name: "Mahsa mousavinia", image: mahsa },
   },
   {
     id: "feature-architecture-Yasaman",
@@ -48,6 +49,6 @@ export const featureDevlogs: DevlogItem[] = [
     excerpt:
       "A closer look at organizing frontend applications around features rather than file types. some blah blah to make this longer and make in three line. still trying to make it longer.",
     accent: "navy",
-    author: { name: "Yasaman Nasiri", image: authorImageUrl },
+    author: { name: "Yasaman Nasiri", image: yasaman },
   },
 ];
