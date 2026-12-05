@@ -1,8 +1,10 @@
 import ErrorActions from "./ErrorActions";
 import ErrorBadge from "./ErrorBadge";
 import ErrorContent from "./ErrorContent";
-import TerminalWindow from "./TerminalWindow";
+import {TerminalWindow} from "../../features/home/components/Starter/Terminal/TerminalWindow";
+import "../../styles/layout/notFound.css";
 import { type ReactElement } from "react";
+import { notFoundTitle, notFoundLines, notFoundTypingCommands } from "./notFoundContent";
 export default function NotFound():ReactElement{
     return(
      <section className="not-found">
@@ -12,7 +14,11 @@ export default function NotFound():ReactElement{
             <ErrorActions/>
         </div>
         <div className="not-found-terminal">
-            <TerminalWindow/>
+            <TerminalWindow
+          title={notFoundTitle}
+          lines={notFoundLines}
+          typingCommands={notFoundTypingCommands}
+        />
         </div>
      </section>
     )
