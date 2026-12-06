@@ -1,3 +1,4 @@
+import { Route , Routes } from "react-router-dom";
 import { useThemeStore } from "./hooks/useThemeStore";
 import NotFound from "./components/layout/NotFound";
 import HomePage from "./pages/HomePage/HomePage";
@@ -9,9 +10,11 @@ function App() {
 
   return (
     <div className="app" data-theme={theme}>
-      <NotFound />
       <Header/>
-      <HomePage/>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
       <Footer/>
     </div>
   );
