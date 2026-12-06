@@ -8,6 +8,7 @@ export type DevlogDetailSection = {
 };
 
 export type DevlogDetail = {
+  id: number;
   slug: string;
   category: string;
   dateTime: string;

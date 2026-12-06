@@ -1,0 +1,62 @@
+[
+  {
+    "id": 101,
+    "slug": "feature-based-architecture",
+    "category": "Technical",
+    "dateTime": "2026-12-06",
+    "dateLabel": "2026/12/06",
+    "title": "Keeping filter state in the URL instead of global stores",
+    "excerpt": "A closer look at keeping filters shareable and predictable through URL state.",
+    "accent": "blue",
+    "author": {
+      "name": "Eleena Hozhabri",
+      "role": "Design & Integration",
+      "image": "/src/assets/images/Elina.webp"
+    }
+  },
+  {
+    "id": 102,
+    "slug": "designing-a-shared-workflow",
+    "category": "Technical",
+    "dateTime": "2026-12-06",
+    "dateLabel": "2026/12/06",
+    "title": "Designing a shared workflow for a small team",
+    "excerpt": "A placeholder article about organizing work and sharing decisions.",
+    "accent": "teal",
+    "author": {
+      "name": "Sara MoradKhani",
+      "role": "Frontend Developer",
+      "image": "/src/assets/images/Sara.webp"
+    }
+  },
+  {
+    "id": 103,
+    "slug": "learning-through-small-commits",
+    "category": "Technical",
+    "dateTime": "2026-12-06",
+    "dateLabel": "2026/12/06",
+    "title": "Learning through small commits",
+    "excerpt": "A placeholder article about making progress through small, reviewable changes.",
+    "accent": "red",
+    "author": {
+      "name": "Mahsa Mousavi",
+      "role": "Frontend Developer",
+      "image": "/src/assets/images/Mahsa.webp"
+    }
+  },
+  {
+    "id": 104,
+    "slug": "building-as-the-clique",
+    "category": "Technical",
+    "dateTime": "2026-12-06",
+    "dateLabel": "2026/12/06",
+    "title": "Building as The Clique",
+    "excerpt": "A placeholder article about learning, collaboration, and building together.",
+    "accent": "navy",
+    "author": {
+      "name": "Yasaman Nasiri",
+      "role": "Frontend Developer",
+      "image": "/src/assets/images/Yasaman.webp"
+    }
+  }
+]

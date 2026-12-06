@@ -2,6 +2,8 @@ import { useThemeStore } from "./hooks/useThemeStore";
 import HomePage from "./pages/HomePage/HomePage";
 import Header from "./components/layout/header/Header";
 import Footer from "./components/layout/Footer";
+import { Route, Routes } from "react-router-dom";
+import DevlogDetailsPage from "./pages/DevlogsPage/Details";
 
 function App() {
   const theme = useThemeStore((state) => state.theme);
@@ -9,7 +11,13 @@ function App() {
   return (
     <div className="app" data-theme={theme}>
       <Header/>
-      <HomePage/>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route
+          path="/devlogs-page/:id/:slug"
+          element={<DevlogDetailsPage />}
+        />
+      </Routes>
       <Footer/>
     </div>
   );
