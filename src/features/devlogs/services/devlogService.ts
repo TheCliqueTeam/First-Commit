@@ -84,25 +84,25 @@ export async function getDevlogs(signal: AbortSignal): Promise<DevlogSummary[]> 
   return data;
 }
 
-export async function getDevlogById(
-  id: number,
+export async function getDevlogBySlug(
+  slug: string,
   signal: AbortSignal,
 ): Promise<DevlogDetail | null> {
   const devlogs = await getDevlogs(signal);
-  const summary = devlogs.find((devlog) => devlog.id === id);
+  const summary = devlogs.find((devlog) => devlog.slug === slug);
 
   if (!summary) {
     return null;
   }
 
   const data = await getJSON(
-    DEVLOG_DETAILS_URL + id + ".json",
+    DEVLOG_DETAILS_URL + summary.id + ".json",
     signal,
   );
 
   if (
     !isDevlogContent(data) ||
-    data.id !== id ||
+    data.id !== summary.id ||
     data.slug !== summary.slug
   ) {
     throw new Error("Devlog detail has an invalid format.");

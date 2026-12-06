@@ -1,22 +1,21 @@
 import { useEffect, useState } from "react";
-import { Navigate, useParams } from "react-router-dom";
+import { useParams } from "react-router-dom";
 import { DevlogDetails } from "../../../features/devlogs/components/DevlogDetails";
-import { getDevlogById } from "../../../features/devlogs/services/devlogService";
+import { getDevlogBySlug } from "../../../features/devlogs/services/devlogService";
 import type { DevlogDetail } from "../../../features/devlogs/types/DevlogDetail";
 import "../../../styles/DevlogsPage/devlog-details.css";
 
 type PageState = "loading" | "error" | "not-found" | "ready";
 
 export default function DevlogDetailsPage() {
-  const { id, slug } = useParams();
-  const devlogId = Number(id);
+  const { slug } = useParams();
   const [devlog, setDevlog] = useState<DevlogDetail | null>(null);
   const [pageState, setPageState] = useState<PageState>("loading");
 
   useEffect(() => {
     const controller = new AbortController();
 
-    if (!Number.isSafeInteger(devlogId) || devlogId <= 0) {
+    if (!slug) {
       setPageState("not-found");
       return () => controller.abort();
     }
@@ -24,7 +23,7 @@ export default function DevlogDetailsPage() {
     setDevlog(null);
     setPageState("loading");
 
-    void getDevlogById(devlogId, controller.signal)
+    void getDevlogBySlug(slug, controller.signal)
       .then((result) => {
         if (controller.signal.aborted) {
           return;
@@ -45,7 +44,7 @@ export default function DevlogDetailsPage() {
       });
 
     return () => controller.abort();
-  }, [devlogId]);
+  }, [slug]);
 
   if (pageState === "loading") {
     return (
@@ -68,15 +67,6 @@ export default function DevlogDetailsPage() {
       <main className="devlogs-page">
         <p role="status">Devlog not found.</p>
       </main>
-    );
-  }
-
-  if (slug !== devlog.slug) {
-    return (
-      <Navigate
-        replace
-        to={"/devlogs-page/" + devlog.id + "/" + devlog.slug}
-      />
     );
   }
 

@@ -14,7 +14,7 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route
-          path="/devlogs-page/:id/:slug"
+          path="/devlogs-page/:slug"
           element={<DevlogDetailsPage />}
         />
       </Routes>
