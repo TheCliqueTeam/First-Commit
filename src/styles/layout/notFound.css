@@ -1,138 +1,124 @@
-.app{
+.app {
   margin: 0;
   background-color: var(--bg);
-
 }
 
-.error-badge{
-display: inline-flex;
-align-items: center;
-padding: 8px 20px;
-gap: 12px;
-background:var(--bg-error);
-border: 1px solid var(--red);
-border-radius: 50px;
-
+.error-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 20px;
+  gap: 12px;
+  background: var(--bg-error);
+  border: 1px solid var(--red);
+  border-radius: 50px;
+  color: var(--red);
 }
-.error-badge-icon{
-width: 24px;
-height: 24px;
+.error-badge-icon {
+  width: 24px;
+  height: 24px;
 }
-.error-badge-text{
-
-font-family: 'Lilex' , monospace;
-font-weight: 500;
-font-size: 16px;
-color: var(--dark-red);
-
+.error-badge-text {
+  font-family: "Lilex", monospace;
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--dark-red);
 }
 
-
-
-.error-content{
-display: flex;
-flex-direction: column;
-gap: 16px;   
-
+.error-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
-.error-title{
-margin: 0;
-font-family: 'Lilex' , monospace;
-font-style: normal;
-font-weight: 700;
-font-size: 38px;
-line-height: 160%;
-color: var(--dark-blue);
-letter-spacing: normal;
-
-
+.error-title {
+  margin: 0;
+  font-family: "Lilex", monospace;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 160%;
+  color: var(--dark-blue);
+  letter-spacing: normal;
 }
-.error-code{
-color: var(--red);
+.error-code {
+  color: var(--red);
 }
-.error-description{
-
-width: 499px;
-font-family: 'Lilex' , monospace;
-font-weight: 500;
-font-size: 16px;
-line-height: 1.5;
-color: var(--description);
-
+.error-description {
+  width: 499px;
+  font-family: "Lilex", monospace;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--description);
 }
 
-
-.error-actions{
-display: flex;               
-  flex-wrap: wrap;            
-  gap: 24px;                  
-  margin-top: 32px; 
+.error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 32px;
 }
-.error-button{
-box-sizing: border-box;
-  display: inline-flex;        /* Link پیش‌فرض inline است و padding عمودی‌اش درست حساب نمی‌شود */
+.error-button {
+  box-sizing: border-box;
+  display: inline-flex; /* Link پیش‌فرض inline است و padding عمودی‌اش درست حساب نمی‌شود */
   align-items: center;
   justify-content: center;
-  padding: 20px 32px;          /* ارتفاع تقریباً ۶۵ پیکسل طرح، از padding و line-height */
+  padding: 20px 32px; /* ارتفاع تقریباً ۶۵ پیکسل طرح، از padding و line-height */
   border-radius: 16px;
-  font-family: 'Lilex', monospace;
+  font-family: "Lilex", monospace;
   font-weight: 500;
   font-size: 20px;
   line-height: 26px;
-  text-decoration: none;       /* زیرخط پیش‌فرض لینک */
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-decoration: none; /* زیرخط پیش‌فرض لینک */
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 .error-button:hover {
   transform: translateY(-3px); /* کمی بالا بیاید */
   box-shadow: 0 8px 18px rgba(19, 36, 64, 0.25);
 }
 
-.error-button-primary{
-background: var(--bg-start-red-button);  /* گرادیان قرمز آماده */
-border: none;                /* دکمه‌ی اصلی border ندارد */
-color: var(--light-cream); 
-
+.error-button-primary {
+  background: var(--bg-start-red-button);
+  border: none;
+  color: var(--light-cream);
 }
 
-.error-button-secondary{
-/* button 2 */
-background: var(--bg-card);  /* سفید در تم روشن، آبی تیره در تم تیره */
+.error-button-secondary {
+  /* button 2 */
+  background: var(--bg-card);
   border: 1px solid var(--starter-blue-button-border);
   color: var(--text-dark);
 }
 
+.not-found {
+  box-sizing: border-box;
+  flex: 1;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 64px;
+  padding: 60px 80px;
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
 
-
-
-.not-found{
- box-sizing: border-box;      /* padding داخل عرض حساب شود */
-  flex: 1;                     /* #root ستونی (flex) است؛ این بخش فضای بین هدر و فوتر را پر می‌کند */
-  min-height: 100vh;           /* در صفحه‌ی کوتاه هم جمع نشود */
-  display: grid;               /* چیدمان دو ستونه */
-  grid-template-columns: 1fr 1fr;  /* دو ستون هم‌عرض: متن و ترمینال */
-  align-items: center;         /* هر دو ستون وسط‌چین عمودی */
-  gap: 64px;                   /* فاصله‌ی دو ستون */
-  padding: 60px 80px;          /* فاصله از لبه‌ها */
-      background-image:
-    linear-gradient(var(--grid) 1px, transparent 1px),      /* خطوط افقی: ۱ پیکسل رنگ، بقیه شفاف */
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px); /* خطوط عمودی (۹۰ درجه) */
- 
-    background-size: 60px 60px;  /* هر خانه ۶۰×۶۰ پیکسل، گرادیان تکرار می‌شود */
+  background-size: 60px 60px;
 }
-.not-found-text{
- display: flex;               /* badge، متن و دکمه‌ها را مرتب می‌کند */
-  flex-direction: column;      /* زیر هم */
-  align-items: flex-start;     /* بدون این، badge تا کل عرض ستون کشیده می‌شود */
-  gap: 24px; 
+.not-found-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
 }
-.not-found-terminal{
- min-width: 0;     
-
+.not-found-terminal {
+  min-width: 0;
 }
 
 @media (max-width: 900px) {
   .not-found {
-    grid-template-columns: 1fr; /* ستون‌ها زیر هم */
+    grid-template-columns: 1fr;
     padding: 40px 24px;
   }
   .error-title {

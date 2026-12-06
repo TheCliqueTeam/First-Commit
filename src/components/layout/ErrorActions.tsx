@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
-import { type ReactElement } from "react";
-export default function ErrorActions():ReactElement{
+export default function ErrorActions(){
     return(
         <div className="error-actions">
             <Link to="/" className="error-button error-button-primary">
