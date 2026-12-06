@@ -1,0 +1,117 @@
+.contributors-page__intro {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.contributors-page__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  color: var(--page-title);
+  font-family: "Lilex Variable", "Lilex", monospace;
+  font-size: clamp(0.75rem, 1vw, 0.875rem);
+}
+
+.contributors-page__marker {
+  color: var(--red);
+  font-size: 1.25em;
+  line-height: 0;
+  -webkit-text-stroke: 5px var(--red);
+}
+
+.contributors-page__title {
+  margin: 0;
+  color: var(--page-title);
+  font-family: "Lilex Variable", "Lilex", monospace;
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.contributors-page__title span {
+  color: var(--red);
+}
+
+.contributors-page__description {
+  margin: 0;
+  color: var(--description);
+  font-family: "Lilex Variable", "Lilex", monospace;
+  font-size: clamp(0.875rem, 1.2vw, 1rem);
+  line-height: 1.6;
+}
+.our-story {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.our-story__title {
+  margin: 0;
+  color: var(--page-title);
+  font-family: "Lilex Variable", "Lilex", monospace;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.our-story__title-accent {
+  color: var(--teal);
+}
+
+.our-story__gallery {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid var(--teal);
+  border-radius: clamp(1rem, 2vw, 1.5rem);
+  background-color: var(--dark-blue);
+  list-style: none;
+}
+
+.our-story__moment {
+  position: relative;
+  box-sizing: border-box;
+  display: grid;
+  min-width: 0;
+  aspect-ratio: 1.1 / 1;
+  place-items: center;
+  padding: clamp(0.25rem, 0.7vw, 0.5rem);
+}
+
+.our-story__moment:not(:last-child)::after {
+  position: absolute;
+  inset-block: 10%;
+  inset-inline-end: 0;
+  width: 2px;
+  background-color: var(--teal);
+  content: "";
+}
+
+.our-story__image {
+  display: block;
+  width: 92%;
+  height: 92%;
+  object-fit: contain;
+}
+
+@media (max-width: 700px) {
+  .our-story__gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .our-story__moment:nth-child(2n)::after {
+    display: none;
+  }
+
+  .our-story__moment:nth-child(-n + 2)::before {
+    position: absolute;
+    inset-inline: 10%;
+    inset-block-end: 0;
+    height: 2px;
+    background-color: var(--teal);
+    content: "";
+  }
+}
