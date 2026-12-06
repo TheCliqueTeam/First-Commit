@@ -1,7 +1,4 @@
-.app {
-  margin: 0;
-  background-color: var(--bg);
-}
+
 
 .error-badge {
   display: inline-flex;
@@ -38,6 +35,8 @@
   line-height: 160%;
   color: var(--dark-blue);
   letter-spacing: normal;
+  color: var(--error-title);
+   
 }
 .error-code {
   color: var(--red);
@@ -48,7 +47,8 @@
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
-  color: var(--description);
+  color: var(--error-description);
+  
 }
 
 .error-actions {
@@ -59,22 +59,22 @@
 }
 .error-button {
   box-sizing: border-box;
-  display: inline-flex; /* Link پیش‌فرض inline است و padding عمودی‌اش درست حساب نمی‌شود */
+  display: inline-flex; 
   align-items: center;
   justify-content: center;
-  padding: 20px 32px; /* ارتفاع تقریباً ۶۵ پیکسل طرح، از padding و line-height */
+  padding: 20px 32px; 
   border-radius: 16px;
   font-family: "Lilex", monospace;
   font-weight: 500;
   font-size: 20px;
   line-height: 26px;
-  text-decoration: none; /* زیرخط پیش‌فرض لینک */
+  text-decoration: none; 
   transition:
     transform 0.2s ease,
     box-shadow 0.2s ease;
 }
 .error-button:hover {
-  transform: translateY(-3px); /* کمی بالا بیاید */
+  transform: translateY(-3px); 
   box-shadow: 0 8px 18px rgba(19, 36, 64, 0.25);
 }
 
@@ -85,16 +85,15 @@
 }
 
 .error-button-secondary {
-  /* button 2 */
-  background: var(--bg-card);
+  background: var(--light-blue);
   border: 1px solid var(--starter-blue-button-border);
-  color: var(--text-dark);
+  color: var(--dark-blue);
 }
 
 .not-found {
   box-sizing: border-box;
   flex: 1;
-  min-height: 100vh;
+  min-height: 0;
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
@@ -111,6 +110,7 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 24px;
+
 }
 .not-found-terminal {
   min-width: 0;

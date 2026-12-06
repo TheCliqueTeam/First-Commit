@@ -1,109 +1,129 @@
 .app[data-theme="light"] {
-    --red: #BF092F;
-    --dark-red: #790820;
-    --dark-blue: #132440;
-    --blue: #16476A;
-    --light-blue: #F1F6F9;
-    --teal: #3B9797;
-    --dark-teal: #197A7A;
-    --cream: #F9EDE2;
-    --light-cream: #FFFEFD;
-    
-    --text-dark: var(--dark-blue);
-    --text-light: var(--light-blue);
-    
-    --muted-dark: rgba(19, 36, 64, 0.6);
-    --muted-light: #D5D5D5;
-    --description: rgba(22, 71, 106, 0.8);
+  --red: #bf092f;
+  --dark-red: #790820;
+  --dark-blue: #132440;
+  --blue: #16476a;
+  --light-blue: #f1f6f9;
+  --teal: #3b9797;
+  --dark-teal: #197a7a;
+  --cream: #f9ede2;
+  --light-cream: #fffefd;
+  --error-title: #132440;
+  --error-description: #16476acc;
 
-    --tag-blue: rgba(22, 71, 106, 0.3);
-    --tag-red: rgba(191, 9, 47, 0.3);
-    --tag-teal: rgba(59, 151, 151, 0.3);
+  --text-dark: var(--dark-blue);
+  --text-light: var(--light-blue);
 
-    --grid: rgba(19, 36, 64, 0.12);
-    --grid-border: rgba(19, 36, 64, 0.5);
+  --muted-dark: rgba(19, 36, 64, 0.6);
+  --muted-light: #d5d5d5;
+  --description: rgba(22, 71, 106, 0.8);
 
-    --bg: var(--cream);
-    --bg-card: var(--light-cream);
-    --bg-toggle: rgba(19, 36, 64, 0.9);
-    --bg-button-light-blue: #DEECF4;
-    --starter-blue-button-border: rgb(22, 71, 106, 0.4);
-    --bg-error: #FFE8ED;
+  --tag-blue: rgba(22, 71, 106, 0.3);
+  --tag-red: rgba(191, 9, 47, 0.3);
+  --tag-teal: rgba(59, 151, 151, 0.3);
 
-    --bg-introduction: linear-gradient(180deg, rgba(22, 45, 83, 0.9) 0%, rgba(191, 9, 47, 0.9) 152.17%);
-    --bg-contact: linear-gradient(180deg, rgba(22, 71, 106, 0.9) 0%, rgba(59, 151, 151, 0.9) 115.17%);
-    --bg-start-red-button: linear-gradient(90deg, #BF092F 0%, #9E0727 100%);
-    
-    --start-title: linear-gradient(270deg, #3B9797 0%, #16476A 50%, #BF092F 100%);
-    --command-border: rgba(19, 36, 64, 0.6);
+  --grid: rgba(19, 36, 64, 0.12);
+  --grid-border: rgba(19, 36, 64, 0.5);
 
-    --blue-line: rgba(22, 71, 106, 0.6);
-    --gradiant-line: linear-gradient(270deg, #3B9797 0%, #BF092F 100%);
+  --bg: var(--cream);
+  --bg-card: var(--light-cream);
+  --bg-toggle: rgba(19, 36, 64, 0.9);
+  --bg-button-light-blue: #deecf4;
+  --starter-blue-button-border: rgb(22, 71, 106, 0.4);
+  --bg-error: #ffe8ed;
 
-    --header: #FAEDE0;
-    --header-border: rgba(19, 36, 64, 0.6);
-    --header-link-hover: var(--teal);
-    --team-name: #FFB7C6;
-    --icon-toggle: var(--cream);
+  --bg-introduction: linear-gradient(
+    180deg,
+    rgba(22, 45, 83, 0.9) 0%,
+    rgba(191, 9, 47, 0.9) 152.17%
+  );
+  --bg-contact: linear-gradient(
+    180deg,
+    rgba(22, 71, 106, 0.9) 0%,
+    rgba(59, 151, 151, 0.9) 115.17%
+  );
+  --bg-start-red-button: linear-gradient(90deg, #bf092f 0%, #9e0727 100%);
 
-    --page-title: var(--dark-blue);
-    --contributors-name: var(--dark-blue);
+  --start-title: linear-gradient(270deg, #3b9797 0%, #16476a 50%, #bf092f 100%);
+  --command-border: rgba(19, 36, 64, 0.6);
+
+  --blue-line: rgba(22, 71, 106, 0.6);
+  --gradiant-line: linear-gradient(270deg, #3b9797 0%, #bf092f 100%);
+
+  --header: #faede0;
+  --header-border: rgba(19, 36, 64, 0.6);
+  --header-link-hover: var(--teal);
+  --team-name: #ffb7c6;
+  --icon-toggle: var(--cream);
+
+  --page-title: var(--dark-blue);
+  --contributors-name: var(--dark-blue);
 }
 
 .app[data-theme="dark"] {
-    --red: #BF092F;
-    --dark-red: #790820;
-    --dark-blue: #05142E;
-    --blue: #0189D2;
-    --extra-blue: #5AB3E3;
-    --light-blue: #F1F6F9;
-    --light-teal: #15E5E5;
-    --teal: #3B9797;
-    --dark-teal: #197A7A;
-    --cream: #F9EDE2;
-    --light-cream: #FFFEFD;
-    --pink: #F75375;
-    
-    --text-light: var(--dark-blue);
-    --text-dark: var(--light-blue);
-    
-    --muted-dark: rgba(19, 36, 64, 0.6);
-    --muted-light: #2A364A;
-    --description: rgba(90, 179, 227, 0.8);
+  --red: #bf092f;
+  --dark-red: #790820;
+  --dark-blue: #05142e;
+  --blue: #0189d2;
+  --extra-blue: #5ab3e3;
+  --light-blue: #f1f6f9;
+  --light-teal: #15e5e5;
+  --teal: #3b9797;
+  --dark-teal: #197a7a;
+  --cream: #f9ede2;
+  --light-cream: #fffefd;
+  --pink: #f75375;
+  --error-title: #f1f6f9;
+  --error-description: #0189d2;
+  --bg-error: #FFE8ED;
 
-    --tag-blue: rgba(90, 179, 227, 0.5);
-    --tag-red: rgba(191, 9, 47, 0.3);
-    --tag-teal: rgba(59, 151, 151, 0.3);
+  --text-light: var(--dark-blue);
+  --text-dark: var(--light-blue);
 
-    --grid: rgba(241, 246, 249, 0.12);
-    --grid-border: rgba(19, 36, 64, 0.5);
+  --muted-dark: rgba(19, 36, 64, 0.6);
+  --muted-light: #2a364a;
+  --description: rgba(90, 179, 227, 0.8);
 
-    --bg: var(--dark-blue);
-    --bg-card: #1C3256;
-    --bg-card-devlog: rgba(90, 179, 227, 0.7);
-    --bg-toggle: rgba(222, 236, 244,0.9);
-    --bg-button-light-blue: #DEECF4;
-    --bg-button-dark-blue: #132440;
-    --starter-blue-button-border: rgb(22, 71, 106, 0.4);
-    --contact-border: #16476A;
+  --tag-blue: rgba(90, 179, 227, 0.5);
+  --tag-red: rgba(191, 9, 47, 0.3);
+  --tag-teal: rgba(59, 151, 151, 0.3);
 
-    --bg-introduction: linear-gradient(180deg, rgba(22, 45, 83, 0.9) 0%, rgba(191, 9, 47, 0.9) 152.17%);
-    --bg-contact: linear-gradient(180deg, rgba(22, 71, 106, 0.9) 0%, rgba(59, 151, 151, 0.9) 115.17%);
-    --bg-start-red-button: linear-gradient(90deg, #BF092F 0%, #9E0727 100%);
-    
-    --start-title: linear-gradient(270deg, #3B9797 0%, #16476A 50%, #BF092F 100%);
-    --command-border: rgba(255, 255, 255, 0.6);
+  --grid: rgba(241, 246, 249, 0.12);
+  --grid-border: rgba(19, 36, 64, 0.5);
 
-    --blue-line: rgba(22, 71, 106, 0.6);
-    --gradiant-line: linear-gradient(270deg, #3B9797 0%, #BF092F 100%);
+  --bg: var(--dark-blue);
+  --bg-card: #1c3256;
+  --bg-card-devlog: rgba(90, 179, 227, 0.7);
+  --bg-toggle: rgba(222, 236, 244, 0.9);
+  --bg-button-light-blue: #deecf4;
+  --bg-button-dark-blue: #132440;
+  --starter-blue-button-border: rgb(22, 71, 106, 0.4);
+  --contact-border: #16476a;
 
-    --header: var(--dark-blue);
-    --header-border: var(--light-blue);
-    --header-link-hover: var(--light-teal);
-    --team-name: #FFB7C6;
-    --icon-toggle: var(--dark-blue);
+  --bg-introduction: linear-gradient(
+    180deg,
+    rgba(22, 45, 83, 0.9) 0%,
+    rgba(191, 9, 47, 0.9) 152.17%
+  );
+  --bg-contact: linear-gradient(
+    180deg,
+    rgba(22, 71, 106, 0.9) 0%,
+    rgba(59, 151, 151, 0.9) 115.17%
+  );
+  --bg-start-red-button: linear-gradient(90deg, #bf092f 0%, #9e0727 100%);
 
-    --page-title: var(--blue);
-    --contributors-name: var(--light-blue);
+  --start-title: linear-gradient(270deg, #3b9797 0%, #16476a 50%, #bf092f 100%);
+  --command-border: rgba(255, 255, 255, 0.6);
+
+  --blue-line: rgba(22, 71, 106, 0.6);
+  --gradiant-line: linear-gradient(270deg, #3b9797 0%, #bf092f 100%);
+
+  --header: var(--dark-blue);
+  --header-border: var(--light-blue);
+  --header-link-hover: var(--light-teal);
+  --team-name: #ffb7c6;
+  --icon-toggle: var(--dark-blue);
+
+  --page-title: var(--blue);
+  --contributors-name: var(--light-blue);
 }
-
