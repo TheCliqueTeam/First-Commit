@@ -7,7 +7,7 @@ export default function MemberCard({ contributor }: MemberCardProps) {
     <article className="member-card" data-tone={contributor.tone}
       aria-labelledby={contributor.id + '-name'}>
       <img className="member-card__image" src={contributor.image}
-        alt={contributor.name} width="240" height="210" />
+        alt={contributor.name} />
       <h3 className="member-card__name" id={contributor.id + '-name'}>
         {contributor.name}
       </h3>

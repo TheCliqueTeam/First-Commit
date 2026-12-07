@@ -1,6 +1,5 @@
 import MemberCard from './MemberCard';
 import { contributors } from '../contributorsData';
-import '../../../styles/contributors/members.css';
 
 export default function ContributorsMembers() {
   return (
