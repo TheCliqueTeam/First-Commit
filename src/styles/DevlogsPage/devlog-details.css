@@ -73,10 +73,19 @@
 .devlog-details__category {
   padding: 0.25rem 0.65rem;
   background: var(--tag-teal);
-  border: 1px solid #132440;
+  border: 1px solid var(--dark-blue);
   border-radius: 58.9536px;
   font-size: 0.75rem;
   font-weight: 500;
+}
+
+.app[data-theme="dark"] .devlog-details__article {
+  background: var(--bg-card);
+}
+
+.app[data-theme="dark"] .devlog-details__category {
+  background: var(--light-teal);
+  color: var(--dark-blue);
 }
 
 .devlog-details__header time {
@@ -119,6 +128,10 @@
   line-height: 1.65;
 }
 
+.app[data-theme="dark"] .devlog-details__content {
+  color: var(--light-blue);
+}
+
 .devlog-details__content > p {
   margin: 0 0 1rem;
 }
@@ -147,6 +160,11 @@
 
 .devlog-details__callout p {
   margin: 0;
+}
+
+.app[data-theme="dark"] .devlog-details__callout {
+  color: var(--dark-blue);
+  background: var(--bg-card-devlog);
 }
 
 @media (max-width: 40rem) {

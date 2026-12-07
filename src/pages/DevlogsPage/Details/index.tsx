@@ -78,6 +78,7 @@ export default function DevlogDetailsPage() {
         items={pageData.relatedDevlogs}
         heading="Other Devlogs"
         showIntro={false}
+        variant="related"
       />
     </main>
   );

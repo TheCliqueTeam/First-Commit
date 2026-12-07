@@ -12,12 +12,14 @@ type DevlogsProps = {
   items?: DevlogItem[];
   heading?: string;
   showIntro?: boolean;
+  variant?: "home" | "related";
 };
 
 export default function Devlogs({
   items,
   heading = "Devlog",
   showIntro = true,
+  variant = "home",
 }: DevlogsProps) {
   const viewportRef = useRef<HTMLDivElement>(null);
   const [apiItems, setApiItems] = useState<DevlogItem[]>([]);
@@ -93,7 +95,11 @@ export default function Devlogs({
   };
 
   return (
-    <section id="devlog" className="devlogs" aria-labelledby="devlogs-heading">
+    <section
+      id="devlog"
+      className={`devlogs devlogs--${variant}`}
+      aria-labelledby="devlogs-heading"
+    >
       <div className="devlogs__heading-row">
         <div className="devlogs__heading-copy">
           {showIntro && (
