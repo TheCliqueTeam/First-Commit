@@ -8,21 +8,25 @@
   align-items: center;
   gap: 0.5rem;
   margin: 0;
-  color: var(--page-title);
+  color: var(--text-dark);
   font-family: "Lilex Variable", "Lilex", monospace;
   font-size: clamp(0.75rem, 1vw, 0.875rem);
 }
 
 .contributors-page__marker {
+  display: inline-grid;
+  flex: 0 0 auto;
+  place-items: center;
   color: var(--red);
   font-size: 1.25em;
-  line-height: 0;
+  line-height: 1;
+  transform: translateY(-0.30em);
   -webkit-text-stroke: 5px var(--red);
 }
 
 .contributors-page__title {
   margin: 0;
-  color: var(--page-title);
+  color: var(--text-dark);
   font-family: "Lilex Variable", "Lilex", monospace;
   font-size: clamp(1.75rem, 3vw, 2.5rem);
   font-weight: 700;
@@ -47,7 +51,7 @@
 
 .our-story__title {
   margin: 0;
-  color: var(--page-title);
+  color: var(--text-dark);
   font-family: "Lilex Variable", "Lilex", monospace;
   font-size: clamp(1.5rem, 2.5vw, 2rem);
   font-weight: 700;
@@ -55,7 +59,7 @@
 }
 
 .our-story__title-accent {
-  color: var(--teal);
+  color: var(--light-teal, var(--teal));
 }
 
 .our-story__gallery {
@@ -65,7 +69,7 @@
   margin: 0;
   padding: 0;
   overflow: hidden;
-  border: 2px solid var(--teal);
+  border: 2px solid var(--light-teal, var(--teal));
   border-radius: clamp(1rem, 2vw, 1.5rem);
   background-color: var(--dark-blue);
   list-style: none;
@@ -86,7 +90,7 @@
   inset-block: 10%;
   inset-inline-end: 0;
   width: 2px;
-  background-color: var(--teal);
+  background-color: var(--light-teal, var(--teal));
   content: "";
 }
 
@@ -111,7 +115,7 @@
     inset-inline: 10%;
     inset-block-end: 0;
     height: 2px;
-    background-color: var(--teal);
+    background-color: var(--light-teal, var(--teal));
     content: "";
   }
 }

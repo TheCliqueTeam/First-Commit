@@ -2,8 +2,6 @@ import dayOneImage from "../../../assets/images/day-one.webp";
 import firstMeetingImage from "../../../assets/images/first-meeting.webp";
 import bootcampImage from "../../../assets/images/during-bootcamp.webp";
 import cliqueTeamImage from "../../../assets/images/the-clique-team.webp";
-import "../../../styles/ContributorsPage/OurStory.css";
-import "../../../styles/ContributorsPage/contributors-page.css";
 
 const storyMoments = [
   {
