@@ -1,0 +1,127 @@
+{
+  "slug": "yasaman-nasiri",
+  "profile": {
+    "name": "Yasaman Nasiri",
+    "role": "Frontend Developer | Statistics Graduate",
+    "email": "yasamannasiri5@gmail.com",
+    "phone": "+98 919 0888 875",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/yasaman-nasiripey"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/nasiriyasaman"
+      }
+    ]
+  },
+  "summary": "Statistics graduate transitioning into frontend development, with practical training in HTML, CSS, JavaScript, TypeScript, and React. Experienced in document review, data registration, and case follow-up in a clinic environment. Interested in building clear, responsive user interfaces and strengthening frontend skills through hands-on projects.",
+  "education": [
+    {
+      "institution": "Allameh Tabataba’i University",
+      "degree": "B.Sc. in Statistics",
+      "description": [
+        "GPA: 15/20"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "position": "Clinic Administrative Assistant – Insurance & Medical Documents Unit",
+      "organization": "Clinic",
+      "startDate": "1402",
+      "endDate": "2026",
+      "description": [
+        "Reviewed and registered medical and insurance documents and checked submitted information.",
+        "Followed up on cases and treatment documents, coordinating records across insurance processes.",
+        "Worked with Social Security, supplementary health, Health Insurance, Armed Forces, and other insurers.",
+        "Used clinic-specific software and Excel for data entry, tracking, and document-related tasks."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Supermarket Web Application",
+      "subtitle": "Educational project",
+      "description": [
+        "Developed and refined a supermarket interface with reusable React components and TypeScript.",
+        "Worked with API-based data fetching, cart-related UI, and application deployment configuration."
+      ],
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite"
+      ]
+    },
+    {
+      "title": "First Commit – Projects Page",
+      "subtitle": "Team project",
+      "description": [
+        "Implemented the projects section of a collaborative team website based on a shared design.",
+        "Used Git and GitHub branches and pull requests as part of the team workflow."
+      ],
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Git",
+        "GitHub"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend",
+      "skills": [
+        "HTML/CSS",
+        "JavaScript",
+        "TypeScript",
+        "React"
+      ]
+    },
+    {
+      "name": "Tools & Data",
+      "skills": [
+        "Git/GitHub",
+        "Excel",
+        "Python",
+        "R",
+        "SPSS"
+      ]
+    },
+    {
+      "name": "Other",
+      "skills": [
+        "Data Analysis",
+        "API Integration",
+        "Responsive UI"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Frontend Development Bootcamp",
+      "institute": "Hamrah-e Aval Academy"
+    }
+  ],
+  "training": [
+    {
+      "title": "Data Science with Python"
+    },
+    {
+      "title": "Machine Learning"
+    },
+    {
+      "title": "SPSS"
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "Intermediate"
+    }
+  ],
+  "devLogs": [],
+  "resumeFile": "/assets/resumes/yasaman-nasiri.pdf"
+}

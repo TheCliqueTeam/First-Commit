@@ -1,13 +1,13 @@
 import { Link } from "react-router-dom";
-import { RightLineArrowIcon } from "../../../assets/icons/arrows/RightArrowsIcon.tsx";
-import { DownloadIcon } from "../../../assets/icons/pages/ContributorsPage/DownloadIcon.tsx";
-import image from "../../../assets/images/Elina.webp";
-import { GithubIcon } from "../../../assets/icons/social/GithubIcon.tsx";
-import { EmailIcon } from "../../../assets/icons/social/EmailIcon.tsx";
-import { LinkedInIcon } from "../../../assets/icons/social/LinkedInIcon.tsx";
-import { LocationIcon } from "../../../assets/icons/social/LocationIcon.tsx";
-import project from "../../../assets/images/Elina.webp";
-import piano from "../../../assets/images/Resume/Piano.webp";
+import { RightLineArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon.tsx";
+import { DownloadIcon } from "../../../../assets/icons/pages/ContributorsPage/DownloadIcon.tsx";
+import image from "../../../../assets/images/Elina.webp";
+import { GithubIcon } from "../../../../assets/icons/social/GithubIcon.tsx";
+import { EmailIcon } from "../../../../assets/icons/social/EmailIcon.tsx";
+import { LinkedInIcon } from "../../../../assets/icons/social/LinkedInIcon.tsx";
+import { LocationIcon } from "../../../../assets/icons/social/LocationIcon.tsx";
+import project from "../../../../assets/images/Elina.webp";
+import piano from "../../../../assets/images/Resume/Piano.webp";
 
 export function HeaderActions() {
   return (

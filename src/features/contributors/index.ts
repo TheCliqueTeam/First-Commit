@@ -1,1 +1,1 @@
-export {HeaderActions} from './resume/HeaderActions';
+export {HeaderActions} from './components/resume/HeaderActions';
