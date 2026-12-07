@@ -1,0 +1,26 @@
+{
+  "id": 105,
+  "slug": "premature-optimization-shop",
+  "date": "OCT - NOV 2026",
+  "tag": "Individual Portfolio",
+  "title": "Premature Optimization",
+  "description": "An online supermarket like Snap Market, built with React.",
+  "image": null,
+  "siteLink": "https://premature-optimization-shop.vercel.app/",
+  "githubLink": null,
+  "problem": "Shoppers need an uncluttered catalog and a straightforward way to find products.",
+  "solution": "Premature Optimization builds the supermarket experience as a responsive React storefront.",
+  "tools": [
+    { "name": "React", "color": "teal" },
+    { "name": "JavaScript", "color": "gray" },
+    { "name": "HTML/CSS", "color": "teal" }
+  ],
+  "developers": [
+    { "name": "Elina Hozhabri", "image": "/src/assets/images/Elina.webp" }
+  ],
+  "lessons": [
+    { "number": "01", "title": "Planning", "text": "Organizing the product flow before building each screen." },
+    { "number": "02", "title": "Reusable components", "text": "Keeping repeated product UI consistent with shared components." },
+    { "number": "03", "title": "Responsive design", "text": "Making the store usable across different screen sizes." }
+  ]
+}

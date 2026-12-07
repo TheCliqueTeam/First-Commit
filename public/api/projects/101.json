@@ -1,0 +1,31 @@
+{
+  "id": 101,
+  "slug": "first-commit",
+  "date": "SEP 2025 - DEC 2025",
+  "tag": "Team Portfolio",
+  "title": "First Commit",
+  "description": "Our shared developer-editorial portfolio, component kit, and DevLog platform built by four MCI Bootcamp engineers.",
+  "image": null,
+  "siteLink": null,
+  "githubLink": "https://github.com/TheCliqueTeam/First-Commit",
+  "problem": "As four bootcamp engineers building projects in parallel, we needed a unified, fast-loading home for our resumes, technical DevLogs, and open-source tools without relying on generic SaaS templates.",
+  "solution": "We built First Commit as a shared portfolio and editorial platform that brings the team's projects, resumes, and DevLogs together in one responsive interface.",
+  "tools": [
+    { "name": "React", "color": "teal" },
+    { "name": "TypeScript", "color": "gray" },
+    { "name": "Vite", "color": "red" },
+    { "name": "React Router", "color": "red" },
+    { "name": "HTML/CSS", "color": "teal" }
+  ],
+  "developers": [
+    { "name": "Elina Hozhabri", "image": "/src/assets/images/Elina.webp" },
+    { "name": "Sara Moradkhani", "image": "/src/assets/images/Sara.webp" },
+    { "name": "Yasaman Nasiri", "image": "/src/assets/images/Yasaman.webp" },
+    { "name": "Mahsa Mousavinia", "image": "/src/assets/images/Mahsa.webp" }
+  ],
+  "lessons": [
+    { "number": "01", "title": "Teamwork", "text": "We learn that we can use github and send pr and review and merge and etc..." },
+    { "number": "02", "title": "Teamwork", "text": "We learn that we can use github and send pr and review and merge and etc..." },
+    { "number": "03", "title": "Teamwork", "text": "We learn that we can use github and send pr and review and merge and etc..." }
+  ]
+}
