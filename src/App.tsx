@@ -1,6 +1,7 @@
 import { Route , Routes } from "react-router-dom";
 import { useThemeStore } from "./hooks/useThemeStore";
 import NotFound from "./components/layout/NotFound";
+import ProjectsPage from "./pages/ProjectsPage/ProjectsPage";
 import HomePage from "./pages/HomePage/HomePage";
 import Header from "./components/layout/header/Header";
 import Footer from "./components/layout/Footer";
@@ -13,6 +14,7 @@ function App() {
       <Header/>
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/projects" element={<ProjectsPage />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer/>

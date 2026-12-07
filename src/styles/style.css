@@ -1,4 +1,6 @@
 @import url("./theme.css");
+@import url("./projects/cards.css");
+@import url("./projects/projects-page.css");
 @import url("./homepage/contributors.css");
 @import url("./homepage/starter/starter.css");
 @import url("./homepage/starter/terminal.css");
