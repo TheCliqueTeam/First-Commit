@@ -1,6 +1,6 @@
 import type { DevlogItem } from "../../types/Devlog";
 import { Link } from "react-router-dom";
-import { RightLineArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon.";
+import { RightLineArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon";
 
 type DevlogCardProps = {
   devlog: DevlogItem;

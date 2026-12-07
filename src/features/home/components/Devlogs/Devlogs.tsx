@@ -4,7 +4,7 @@ import "../../../../styles/theme.css";
 import "../../../../styles/homepage/devlogs.css";
 import DevlogCard from "./DevlogCard";
 import { featureDevlogs } from "./featureDevlogs";
-import { RightLineArrowIcon, RightArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon.";
+import { RightLineArrowIcon, RightArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon";
 
 export default function Devlogs() {
   const viewportRef = useRef<HTMLDivElement>(null);
