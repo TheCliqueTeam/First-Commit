@@ -18,7 +18,7 @@ interface DevlogPageFiltersProps {
           <button
             key={option} 
             type="button" 
-            className={`devlog-page-filter${isActive ? " devlog-page-filter-active" : ""}`} 
+            className={`devlog-page-filter${isActive ? " devlog-page-filter-active" : ""}${option === "all" ? " devlog-page-filter-all" : ""}`} 
             aria-pressed={isActive} 
             onClick={() => onChange(option)} 
           >

@@ -33,7 +33,7 @@
   font-family: "Lilex", monospace;
   font-size: 16px;
   line-height: 21px;
-  color: var(--text-dark);
+  color: var(--light-teal);
 }
 
 .devlog-page-title-dot {
@@ -50,7 +50,7 @@
   font-size: 32px;
   line-height: 42px;
   font-weight: 700;
-  color: var(--page-title);
+  color: var(--error-title);
 }
 
 .devlog-page-title-description {
@@ -110,7 +110,9 @@
   font-family: "Lilex", monospace;
 }
 
-
+.devlog-page-filter-all {
+  background-color: var(--all);
+}
 @media (max-width: 900px) {
   .devlog-page-section {
     padding: 108px 24px 40px;
