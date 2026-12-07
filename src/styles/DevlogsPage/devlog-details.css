@@ -14,8 +14,10 @@
 
 .devlog-details__back,
 .devlog-details__article {
-  width: 100%;
-  max-width: 85rem;
+  width: calc(
+    100% - var(--devlogs-inline-padding) - var(--devlogs-inline-padding)
+  );
+  max-width: none;
 }
 
 .devlog-details__back {

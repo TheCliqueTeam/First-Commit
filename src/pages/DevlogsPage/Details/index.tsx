@@ -1,15 +1,16 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
+import Devlogs from "../../../features/home/components/Devlogs/Devlogs";
 import { DevlogDetails } from "../../../features/devlogs/components/DevlogDetails";
-import { getDevlogBySlug } from "../../../features/devlogs/services/devlogService";
-import type { DevlogDetail } from "../../../features/devlogs/types/DevlogDetail";
+import { getDevlogPageBySlug } from "../../../features/devlogs/services/devlogService";
+import type { DevlogPageData } from "../../../features/devlogs/types/DevlogSummary";
 import "../../../styles/DevlogsPage/devlog-details.css";
 
 type PageState = "loading" | "error" | "not-found" | "ready";
 
 export default function DevlogDetailsPage() {
   const { slug } = useParams();
-  const [devlog, setDevlog] = useState<DevlogDetail | null>(null);
+  const [pageData, setPageData] = useState<DevlogPageData | null>(null);
   const [pageState, setPageState] = useState<PageState>("loading");
 
   useEffect(() => {
@@ -20,10 +21,10 @@ export default function DevlogDetailsPage() {
       return () => controller.abort();
     }
 
-    setDevlog(null);
+    setPageData(null);
     setPageState("loading");
 
-    void getDevlogBySlug(slug, controller.signal)
+    void getDevlogPageBySlug(slug, controller.signal)
       .then((result) => {
         if (controller.signal.aborted) {
           return;
@@ -34,7 +35,7 @@ export default function DevlogDetailsPage() {
           return;
         }
 
-        setDevlog(result);
+        setPageData(result);
         setPageState("ready");
       })
       .catch(() => {
@@ -62,7 +63,7 @@ export default function DevlogDetailsPage() {
     );
   }
 
-  if (pageState === "not-found" || !devlog) {
+  if (pageState === "not-found" || !pageData) {
     return (
       <main className="devlogs-page">
         <p role="status">Devlog not found.</p>
@@ -72,7 +73,12 @@ export default function DevlogDetailsPage() {
 
   return (
     <main className="devlogs-page">
-      <DevlogDetails devlog={devlog} />
+      <DevlogDetails devlog={pageData.article} />
+      <Devlogs
+        items={pageData.relatedDevlogs}
+        heading="Other Devlogs"
+        showIntro={false}
+      />
     </main>
   );
 }

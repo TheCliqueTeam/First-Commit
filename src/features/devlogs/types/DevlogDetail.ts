@@ -12,7 +12,6 @@ export type DevlogDetail = {
   slug: string;
   category: string;
   dateTime: string;
-  dateLabel: string;
   title: string;
   author: {
     name: string;

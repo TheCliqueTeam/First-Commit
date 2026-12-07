@@ -9,3 +9,8 @@ export type DevlogContent = Pick<
   DevlogDetail,
   "id" | "slug" | "introduction" | "sections"
 >;
+
+export type DevlogPageData = {
+  article: DevlogDetail;
+  relatedDevlogs: DevlogSummary[];
+};

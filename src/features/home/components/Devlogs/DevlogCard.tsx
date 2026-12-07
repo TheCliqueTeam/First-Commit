@@ -24,7 +24,9 @@ export default function DevlogCard({
         <div className="devlogs__card-content">
           <div className="devlogs__card-meta">
             <span className="devlogs__tag">{devlog.category}</span>
-            <time dateTime={devlog.dateTime}>{devlog.dateLabel}</time>
+            <time dateTime={devlog.dateTime}>
+              {devlog.dateTime.replace(/-/g, ".")}
+            </time>
           </div>
 
           <h3 className="devlogs__card-title">{devlog.title}</h3>

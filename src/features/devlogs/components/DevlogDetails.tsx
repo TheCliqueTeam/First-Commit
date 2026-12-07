@@ -24,7 +24,9 @@ export function DevlogDetails({ devlog }: DevlogDetailsProps) {
       <article className="devlog-details__article">
         <header className="devlog-details__header">
           <span className="devlog-details__category">{devlog.category}</span>
-          <time dateTime={devlog.dateTime}>{devlog.dateLabel}</time>
+          <time dateTime={devlog.dateTime}>
+            {devlog.dateTime.replace(/-/g, "/")}
+          </time>
         </header>
 
         <h1 className="devlog-details__title">{devlog.title}</h1>

@@ -1,5 +1,9 @@
-import type { DevlogDetail, DevlogDetailSection } from "../types/DevlogDetail";
-import type { DevlogContent, DevlogSummary } from "../types/DevlogSummary";
+import type {
+  DevlogContent,
+  DevlogPageData,
+  DevlogSummary,
+} from "../types/DevlogSummary";
+import type { DevlogDetailSection } from "../types/DevlogDetail";
 
 const DEVLOGS_URL = "/api/devlogs.json";
 const DEVLOG_DETAILS_URL = "/api/devlogs/";
@@ -19,10 +23,10 @@ function isDevlogSummary(value: unknown): value is DevlogSummary {
 
   return (
     typeof value.id === "number" &&
+    Number.isSafeInteger(value.id) &&
     typeof value.slug === "string" &&
     typeof value.category === "string" &&
     typeof value.dateTime === "string" &&
-    typeof value.dateLabel === "string" &&
     typeof value.title === "string" &&
     typeof value.excerpt === "string" &&
     typeof value.accent === "string" &&
@@ -57,6 +61,7 @@ function isDevlogContent(value: unknown): value is DevlogContent {
   return (
     isRecord(value) &&
     typeof value.id === "number" &&
+    Number.isSafeInteger(value.id) &&
     typeof value.slug === "string" &&
     isStringArray(value.introduction) &&
     Array.isArray(value.sections) &&
@@ -84,10 +89,10 @@ export async function getDevlogs(signal: AbortSignal): Promise<DevlogSummary[]> 
   return data;
 }
 
-export async function getDevlogBySlug(
+export async function getDevlogPageBySlug(
   slug: string,
   signal: AbortSignal,
-): Promise<DevlogDetail | null> {
+): Promise<DevlogPageData | null> {
   const devlogs = await getDevlogs(signal);
   const summary = devlogs.find((devlog) => devlog.slug === slug);
 
@@ -108,5 +113,8 @@ export async function getDevlogBySlug(
     throw new Error("Devlog detail has an invalid format.");
   }
 
-  return { ...summary, ...data };
+  return {
+    article: { ...summary, ...data },
+    relatedDevlogs: devlogs.filter((devlog) => devlog.id !== summary.id),
+  };
 }

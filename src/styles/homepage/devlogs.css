@@ -1,3 +1,7 @@
+.app {
+  --devlogs-inline-padding: clamp(1rem, 4.6vw, 4.125rem);
+}
+
 .devlogs {
   --carousel-gap: clamp(0.75rem, 1.4vw, 1.11rem);
 
@@ -7,8 +11,7 @@
   flex: none;
   order: 3;
   margin-inline: auto;
-  padding: clamp(2rem, 4.45vw, 3.55rem)
-    clamp(1rem, 4.6vw, 4.125rem);
+  padding: clamp(2rem, 4.45vw, 3.55rem) var(--devlogs-inline-padding);
   background: var(--bg);
   text-align: left;
 }
@@ -332,8 +335,12 @@
 }
 
 @media (max-width: 64rem) {
+  .app {
+    --devlogs-inline-padding: clamp(1rem, 3vw, 2rem);
+  }
+
   .devlogs {
-    padding-inline: clamp(1rem, 3vw, 2rem);
+    padding-inline: var(--devlogs-inline-padding);
   }
 
   .devlogs__heading-row {
@@ -359,8 +366,12 @@
 }
 
 @media (max-width: 42.5rem) {
+  .app {
+    --devlogs-inline-padding: 1rem;
+  }
+
   .devlogs {
-    padding: 2rem 1rem;
+    padding: 2rem var(--devlogs-inline-padding);
     --carousel-gap: 0.67rem;
   }
 

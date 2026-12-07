@@ -1,10 +1,9 @@
 export type DevlogAccent = "blue" | "teal" | "red" | "navy";
 
 export type DevlogItem = {
-  id: string;
+  id: string | number;
   category: string;
   dateTime: string;
-  dateLabel: string;
   title: string;
   excerpt: string;
   accent: DevlogAccent;
