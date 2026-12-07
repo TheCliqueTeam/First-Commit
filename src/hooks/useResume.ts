@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { getResume } from "../api/resume-api";
-import type { Resume } from "../types/resume-types";
+import { getResume } from "../features/contributors/api/resume-api";
+import type { Resume } from "../features/contributors/types/resume-types";
 
 interface UseResumeReturn {
   resume: Resume | null;
@@ -8,7 +8,7 @@ interface UseResumeReturn {
   error: string | null;
 }
 
-export function useResume(slug: string): UseResumeReturn {
+export function useResume(slug: string | undefined): UseResumeReturn {
   const [resume, setResume] = useState<Resume | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);

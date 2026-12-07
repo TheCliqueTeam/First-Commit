@@ -4,7 +4,7 @@ import NotFound from "./components/layout/NotFound";
 import HomePage from "./pages/HomePage/HomePage";
 import Header from "./components/layout/header/Header";
 import Footer from "./components/layout/Footer";
-import ResumePage from "./pages/ContributorsPage/ResumePage";
+import {ResumePage} from "./pages/ContributorsPage/ResumePage";
 
 function App() {
   const theme = useThemeStore((state) => state.theme);
@@ -14,7 +14,7 @@ function App() {
       <Header/>
       <Routes>
         <Route path="/" element={<HomePage />} />
-        <Route path="/resume" element={<ResumePage />} />
+        <Route path="/resume/:slug" element={<ResumePage />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer/>

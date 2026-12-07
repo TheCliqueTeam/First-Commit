@@ -1,6 +1,6 @@
 import type { Resume } from "../types/resume-types";
 
-export async function getResume(slug: string): Promise<Resume> {
+export async function getResume(slug: string | undefined): Promise<Resume> {
   const response = await fetch(`/api/${slug}.json`);
 
   if (!response.ok) {
