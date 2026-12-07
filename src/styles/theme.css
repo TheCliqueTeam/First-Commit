@@ -20,7 +20,7 @@
 
   --tag-blue: rgba(22, 71, 106, 0.3);
   --tag-red: rgba(191, 9, 47, 0.3);
-  --tag-teal: rgba(59, 151, 151, 0.3);
+  --tag-teal: #3b979780;
 
   --grid: rgba(19, 36, 64, 0.12);
   --grid-border: rgba(19, 36, 64, 0.5);
@@ -58,6 +58,18 @@
 
   --page-title: var(--dark-blue);
   --contributors-name: var(--dark-blue);
+  --all: #16476a;
+  --border-card: var(--dark-blue);
+  --description-card: #132440;
+  --filter: #132440;
+  --bug-filter: var(--tag-red);
+  --developer-card: #16476a;
+  --lesson-card: #fff9f4;
+  --lesson-item-card: #fff9f4;
+  --lesson-item-card-text: #132440;
+  --tool-card: #fff9f4;
+  --tool-card-border:#16476A;
+  --lesson-item-card-border:#132440;
 }
 
 .app[data-theme="dark"] {
@@ -75,18 +87,19 @@
   --pink: #f75375;
   --error-title: #f1f6f9;
   --error-description: #0189d2;
-  --bg-error: #FFE8ED;
+  --bg-error: #ffe8ed;
+  --all: #0189d2;
 
   --text-light: var(--dark-blue);
   --text-dark: var(--light-blue);
 
-  --muted-dark: rgba(19, 36, 64, 0.6);
+  --muted-dark: #15e5e599;
   --muted-light: #2a364a;
   --description: rgba(90, 179, 227, 0.8);
 
   --tag-blue: rgba(90, 179, 227, 0.5);
   --tag-red: rgba(191, 9, 47, 0.3);
-  --tag-teal: rgba(59, 151, 151, 0.3);
+  --tag-teal: #15e5e5b2;
 
   --grid: rgba(241, 246, 249, 0.12);
   --grid-border: rgba(19, 36, 64, 0.5);
@@ -126,4 +139,15 @@
 
   --page-title: var(--blue);
   --contributors-name: var(--light-blue);
+  --border-card: var(--light-blue);
+  --description-card: #f1f6f9;
+  --filter: #05142e;
+  --bug-filter: var(--pink);
+  --developer-card: #16476a;
+  --lesson-card: #1c3256;
+  --lesson-item-card: #bae7ff;
+  --lesson-item-card-text: #05142e;
+  --lesson-item-card-border:#05142E;
+  --tool-card: #05142e;
+  --tool-card-border:#F1F6F9;
 }
