@@ -1,0 +1,26 @@
+{
+  "id": 104,
+  "slug": "code-smell-shop",
+  "date": "OCT - NOV 2026",
+  "tag": "Individual Portfolio",
+  "title": "Code Smell",
+  "description": "An online supermarket like Snap Market, built with React.",
+  "image": null,
+  "siteLink": "https://code-smell-shop.vercel.app/",
+  "githubLink": "https://github.com/mahsa-mousavinia/code-smell-shop.git",
+  "problem": "Customers need a predictable way to browse grocery items and move through the store.",
+  "solution": "Code Smell provides a responsive supermarket storefront built from maintainable React components.",
+  "tools": [
+    { "name": "React", "color": "teal" },
+    { "name": "JavaScript", "color": "gray" },
+    { "name": "HTML/CSS", "color": "teal" }
+  ],
+  "developers": [
+    { "name": "Mahsa Mousavinia" }
+  ],
+  "lessons": [
+    { "number": "01", "title": "Planning", "text": "Organizing the product flow before building each screen." },
+    { "number": "02", "title": "Reusable components", "text": "Keeping repeated product UI consistent with shared components." },
+    { "number": "03", "title": "Responsive design", "text": "Making the store usable across different screen sizes." }
+  ]
+}
