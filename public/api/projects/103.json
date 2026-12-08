@@ -1,0 +1,26 @@
+{
+  "id": 103,
+  "slug": "broken-window-shop",
+  "date": "OCT - NOV 2026",
+  "tag": "Individual Portfolio",
+  "title": "Broken Window",
+  "description": "An online supermarket like Snap Market, built with React.",
+  "image": null,
+  "siteLink": "https://broken-windows-shop.vercel.app/",
+  "githubLink": "https://github.com/saramoradkhanii/broken-windows-shop",
+  "problem": "A grocery storefront needs a simple shopping flow that helps users find products quickly.",
+  "solution": "Broken Window organizes the store into a responsive React interface with clear product sections.",
+  "tools": [
+    { "name": "React", "color": "teal" },
+    { "name": "JavaScript", "color": "gray" },
+    { "name": "HTML/CSS", "color": "teal" }
+  ],
+  "developers": [
+    { "name": "Sara Moradkhani" }
+  ],
+  "lessons": [
+    { "number": "01", "title": "Planning", "text": "Organizing the product flow before building each screen." },
+    { "number": "02", "title": "Reusable components", "text": "Keeping repeated product UI consistent with shared components." },
+    { "number": "03", "title": "Responsive design", "text": "Making the store usable across different screen sizes." }
+  ]
+}
