@@ -44,7 +44,6 @@
     linear-gradient(90deg, var(--grid) 1px, transparent 1px);
   background-size: 60px 60px;
   color: var(--text-dark);
-  font-family: "Lilex Variable", "Lilex", monospace;
 }
 
 .email-page__inner {

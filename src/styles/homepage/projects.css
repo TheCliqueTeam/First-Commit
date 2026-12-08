@@ -333,7 +333,6 @@
   width: 100%;
   max-width: 1440px;
   padding: 64px 60px;
-  font-family: "Lilex", Consolas, monospace;
   letter-spacing: normal;
   background-color: var(--bg);
   background-image:
@@ -351,12 +350,10 @@
   background-color: var(--dark-blue);
 }
 .home-projects .projects-section-heading h2 {
-  font-family: inherit;
   font-weight: 700;
   letter-spacing: normal;
 }
 .home-projects .see-all-button {
-  font-family: inherit;
   border: 0;
   cursor: pointer;
 }
