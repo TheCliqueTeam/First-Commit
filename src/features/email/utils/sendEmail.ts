@@ -14,7 +14,7 @@ export async function sendEmail(form: ComposeFormState): Promise<void> {
     SERVICE_ID,
     TEMPLATE_ID,
     {
-      topic: form.topic,
+      category: form.topic,
       from_name: form.name,
       from_email: form.email,
       subject: form.subject || "New message",

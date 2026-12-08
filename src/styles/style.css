@@ -7,6 +7,10 @@
 @import url("./ContributorsPage/contributors-page.css");
 @import url("./EmailPage/email-status.css");
 @import url("./EmailPage/email.css");
+@import url("./EmailPage/compose-form.css");
+@import url("./EmailPage/info-card.css");
+@import url("./EmailPage/status-pill.css");
+@import url("./EmailPage/topic-chip.css");
 
 :root {
   width: 100%;

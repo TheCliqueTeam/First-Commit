@@ -58,7 +58,7 @@ export default function ComposeForm() {
             id="email-subject"
             name="subject"
             type="text"
-            placeholder="Let's build an online superpocket together"
+            placeholder="Let's build an online supermarket together"
             value={form.subject}
             onChange={handleChange}
           />
