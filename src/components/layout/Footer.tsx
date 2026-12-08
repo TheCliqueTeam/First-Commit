@@ -13,10 +13,9 @@ export default function Footer() {
         <Link
           className="site-footer__item site-footer__email"
           to="/email"
-          onClick={(event) => event.preventDefault()}
         >
           <EmailIcon className="site-footer__icon" />
-          <span>email</span>
+          email
         </Link>
 
         <span className="site-footer__separator" aria-hidden="true">
