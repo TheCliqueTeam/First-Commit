@@ -43,10 +43,10 @@
   align-items: center;
   gap: 8px;
   padding: 6px 12px;
-  border: 1px solid var(--red);
+  border: 1px solid var(--resume-button-bg);
   border-radius: 999px;
-  background: var(--tag-red);
-  color: var(--text-dark);
+  background: var(--resume-button-bg);
+  color: var(--resume-button-color);
   font-size: 0.6875rem;
   line-height: 1.4;
   white-space: nowrap;
@@ -62,8 +62,8 @@
 .resume-page .download-button:hover,
 .resume-page .download-button:focus-visible {
   transform: translateY(-1px);
-  background: var(--red);
-  color: var(--rp-on-color);
+  background: var(--resume-button-bg-hover);
+  color: var(--resume-button-color-hover);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -75,4 +75,28 @@
   .resume-page .download-button:hover {
     transform: none;
   }
+}
+.availability {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 6px 16px;
+  gap: 10px;
+  border-radius: 43.5754px;
+  font-size: 14px;
+}
+
+.availability--open {
+  background: var(--availability-open-bg);
+  border: 1px solid var(--availability-open-border);
+}
+
+.availability--closed {
+  background: var(--availability-close-bg);
+  border: 1px solid var(--availability-close-border);
+}
+.header-actions-right{
+  display: flex;
+  gap: 10px;
 }
