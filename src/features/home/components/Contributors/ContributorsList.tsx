@@ -9,7 +9,7 @@ export default function ContributorList():ReactElement{
         <div className="contributors-list">
         <ContributorCard name="Yasaman" lastName="Nasiri" image={YasamanNasiri}  />
         <ContributorCard name="Mahsa" lastName="Mousavinia" image={MahsaMousavinia}  />
-        <ContributorCard name="Elina" lastName="Hozhabri" image={ElinaHozhabri}  />
+        <ContributorCard name="Eleena" lastName="Hozhabri" image={ElinaHozhabri}  />
         <ContributorCard name="Sara" lastName="Moradkhani" image={SaraMoradkhani}  />
         </div>
     )

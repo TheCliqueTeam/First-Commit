@@ -4,7 +4,7 @@ import "../../../../styles/theme.css";
 import "../../../../styles/homepage/devlogs.css";
 import { getDevlogs } from "../../../devlogs/services/devlogService";
 import DevlogCard from "./DevlogCard";
-import { RightLineArrowIcon, RightArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon.";
+import { RightLineArrowIcon, RightArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon";
 import type { DevlogItem } from "../../types/Devlog";
 type LoadState = "loading" | "error" | "ready";
 

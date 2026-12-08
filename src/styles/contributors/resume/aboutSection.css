@@ -1,0 +1,18 @@
+.resume-page .about-me {
+  --section-accent: var(--text-dark);
+  --section-heading: var(--dark-blue);
+  background: var(--teal);
+  border-color: var(--text-dark);
+}
+
+
+.resume-page .about-me p {
+  color: var(--light-blue);
+  font-size: 0.6875rem;
+  text-align: justify;
+  hyphens: auto;
+}
+
+@media (max-width: 600px) {
+  .resume-page .about-me p { text-align: left; }
+}
