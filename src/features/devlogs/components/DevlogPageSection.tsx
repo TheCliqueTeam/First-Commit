@@ -3,7 +3,6 @@ import { DevlogPageFilters } from "./DevlogPageFilters";
 import DevlogPageList from "./DevlogPageList";
 import DevlogPageTitle from "./DevlogPageTitle";
 import { devlogPagePosts } from "../data/devlogPageData";
-import "../../../styles/devlog-page/devlogPage.css";
 
 export default function DevlogPageSection() {
   const { filter, setFilter, filteredPosts } = useDevlogPageFilter(devlogPagePosts);

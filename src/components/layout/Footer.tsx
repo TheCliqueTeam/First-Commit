@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { EmailIcon } from "../../assets/icons/social/EmailIcon";
 import { GithubIcon } from "../../assets/icons/social/GithubIcon";
 import { useThemeStore } from "../../hooks/useThemeStore";
-import "../../styles/layout/footer.css";
 
 export default function Footer() {
   const theme = useThemeStore((state) => state.theme);

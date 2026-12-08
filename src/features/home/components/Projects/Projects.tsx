@@ -1,7 +1,6 @@
 import ProjectCard from './ProjectCard';
 import ProjectsHeader from './ProjectsHeader';
 import { projects } from './projectsData';
-import '../../../../styles/homepage/projects.css';
 
 export default function Projects() {
   return (
