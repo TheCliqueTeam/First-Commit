@@ -11,8 +11,10 @@ export default function ContributorCard({
     lastName,
     image,
 }:ContributorCardProps):ReactElement{
+
+    const link = name.toLowerCase()
     return(
-        <Link to={`/contributors/${name}${lastName}`} className="contributor-card">
+        <Link to={`/contributors/${link}`} className="contributor-card">
             <img src={image} alt={`${name}${lastName}`} className="contributor-image" />
             <div className="contributor-name">
                 <p>{name}</p>

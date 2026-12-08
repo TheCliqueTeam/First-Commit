@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { RightArrowIcon } from "../../../assets/icons/arrows/RightArrowsIcon..tsx";
+import { RightArrowIcon } from "../../../assets/icons/arrows/RightArrowsIcon.tsx";
 import type { DevlogDetail } from "../types/DevlogDetail";
 import ElinaImage from "../../../assets/images/Elina.webp";
 import MahsaImage from "../../../assets/images/Mahsa.webp";

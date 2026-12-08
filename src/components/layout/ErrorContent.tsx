@@ -1,9 +1,13 @@
-export default function ErrorContent() {
+type ErrorContentProps = {
+    title: string;
+    content: string;
+}
+
+export default function ErrorContent({title, content}: ErrorContentProps) {
     return (
         <div className="error-content">
-            <h2 className="error-title">Error <span className="error-code">404</span> — <br />Commit not found</h2>
-            <p className="error-description">This route doesn't exist in our repository.
-                It may have been rebased, moved, or never committed.</p>
+            <h2 className="error-title">Error <span className="error-code">404</span> — <br />{title} not found</h2>
+            <p className="error-description">{content}</p>
         </div>
     )
 }
