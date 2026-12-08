@@ -89,6 +89,9 @@
   background-color: var(--text-dark);
   animation: terminal-blink 1s steps(1) infinite;
 }
+.terminal__line--error {
+  color: var(--red);
+}
 
 @keyframes terminal-blink {
   50% {
