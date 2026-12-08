@@ -1,10 +1,13 @@
 import { Route, Routes } from "react-router-dom";
 import { useThemeStore } from "./hooks/useThemeStore";
-import NotFound from "./components/layout/NotFound";
 import HomePage from "./pages/HomePage/HomePage";
 import Header from "./components/layout/header/Header";
 import Footer from "./components/layout/Footer";
+import EmailPage from "./pages/EmailPage/EmailPage";
 import { ResumePage } from "./pages/ContributorsPage/ResumePage";
+import DevlogDetailsPage from "./pages/DevlogsPage/Details/DevlogDetailsPage";
+import DevlogPage from "./features/devlogs/components/DevlogPageSection";
+
 
 function App() {
   const theme = useThemeStore((state) => state.theme);
@@ -15,7 +18,13 @@ function App() {
       <main className="app-main">
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/resume/:slug" element={<ResumePage />} />
+          <Route path="/email" element={<EmailPage />} />
+          <Route path="/contributors/:slug" element={<ResumePage />} />
+          <Route
+          path="/devlogs/:slug"
+          element={<DevlogDetailsPage />}
+        />
+        <Route path="/devlog-page" element={<DevlogPage />} />
           <Route
             path="*"
             element={

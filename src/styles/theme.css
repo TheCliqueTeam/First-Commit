@@ -21,7 +21,7 @@
 
   --tag-blue: rgba(22, 71, 106, 0.3);
   --tag-red: rgba(191, 9, 47, 0.3);
-  --tag-teal: rgba(59, 151, 151, 0.3);
+  --tag-teal: #3B979780;
 
   --grid: rgba(19, 36, 64, 0.12);
   --grid-border: rgba(19, 36, 64, 0.5);
@@ -70,6 +70,11 @@
     --resume-button-bg-hover:#F1F6F9;
   --resume-button-color-hover:#132440;
 
+  --all:#16476A;
+  --border-card:var(--dark-blue);
+  --description-card: #132440;
+  --filter:#132440;
+  --bug-filter:var(--tag-red);
 }
 
 .app[data-theme="dark"] {
@@ -87,18 +92,19 @@
   --pink: #f75375;
   --error-title: #f1f6f9;
   --error-description: #0189d2;
-  --bg-error: #ffe8ed;
+  --bg-error: #FFE8ED;
+  --all: #0189D2;
 
   --text-light: var(--dark-blue);
   --text-dark: var(--light-blue);
 
-  --muted-dark: rgba(19, 36, 64, 0.6);
+  --muted-dark: #15E5E599;
   --muted-light: #2a364a;
   --description: rgba(90, 179, 227, 0.8);
 
   --tag-blue: rgba(90, 179, 227, 0.5);
   --tag-red: rgba(191, 9, 47, 0.3);
-  --tag-teal: rgba(59, 151, 151, 0.3);
+  --tag-teal:#15E5E5B2;
 
   --grid: rgba(241, 246, 249, 0.12);
   --grid-border: rgba(19, 36, 64, 0.5);
@@ -148,4 +154,9 @@
   --resume-button-color:#05142E;
      --resume-button-bg-hover:#F1F6F9;
   --resume-button-color-hover:#132440;
+  --border-card:var(--light-blue);
+  --description-card: #F1F6F9;
+--filter: #05142E;
+--bug-filter:var(--pink);
+  
 }

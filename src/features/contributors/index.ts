@@ -7,4 +7,5 @@ export { DevLogsSection } from "./components/resume/DevLogsSection";
 export { SkillsSection } from "./components/resume/SkillsSection";
 export { EducationSection } from "./components/resume/EducationSection";
 export { ProjectsSection } from "./components/resume/ProjectsSection";
+export { default as ContributorsMembers } from './components/ContributorsMembers';
 export { default as OurStory } from "./components/OurStory";
