@@ -18,10 +18,10 @@
     { "name": "HTML/CSS", "color": "teal" }
   ],
   "developers": [
-    { "name": "Elina Hozhabri", "image": "/src/assets/images/Elina.webp" },
-    { "name": "Sara Moradkhani", "image": "/src/assets/images/Sara.webp" },
-    { "name": "Yasaman Nasiri", "image": "/src/assets/images/Yasaman.webp" },
-    { "name": "Mahsa Mousavinia", "image": "/src/assets/images/Mahsa.webp" }
+    { "name": "Eleena Hozhabri" },
+    { "name": "Sara Moradkhani" },
+    { "name": "Yasaman Nasiri" },
+    { "name": "Mahsa Mousavinia" }
   ],
   "lessons": [
     { "number": "01", "title": "Teamwork", "text": "We learn that we can use github and send pr and review and merge and etc..." },

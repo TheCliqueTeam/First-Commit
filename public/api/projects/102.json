@@ -7,7 +7,7 @@
   "description": "An online supermarket like Snap Market, built with React.",
   "image": null,
   "siteLink": "https://supermarket-nine-opal.vercel.app/",
-  "githubLink": null,
+  "githubLink": "https://github.com/nasiriyasaman/Supermarket.git",
   "problem": "Shoppers need a clear way to browse products and understand the store without a confusing interface.",
   "solution": "Info Hiding presents the supermarket catalog in a responsive React storefront with reusable product components.",
   "tools": [
@@ -16,7 +16,7 @@
     { "name": "HTML/CSS", "color": "teal" }
   ],
   "developers": [
-    { "name": "Yasaman Nasiri", "image": "/src/assets/images/Yasaman.webp" }
+    { "name": "Yasaman Nasiri" }
   ],
   "lessons": [
     { "number": "01", "title": "Planning", "text": "Organizing the product flow before building each screen." },

@@ -7,7 +7,7 @@
   "description": "An online supermarket like Snap Market, built with React.",
   "image": null,
   "siteLink": "https://premature-optimization-shop.vercel.app/",
-  "githubLink": null,
+  "githubLink": "https://github.com/ElinaH83/premature-optimization-shop.git",
   "problem": "Shoppers need an uncluttered catalog and a straightforward way to find products.",
   "solution": "Premature Optimization builds the supermarket experience as a responsive React storefront.",
   "tools": [
@@ -16,7 +16,7 @@
     { "name": "HTML/CSS", "color": "teal" }
   ],
   "developers": [
-    { "name": "Elina Hozhabri", "image": "/src/assets/images/Elina.webp" }
+    { "name": "Eleena Hozhabri", "image": "/api/images/Elina.webp" }
   ],
   "lessons": [
     { "number": "01", "title": "Planning", "text": "Organizing the product flow before building each screen." },

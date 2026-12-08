@@ -16,7 +16,7 @@
     { "name": "HTML/CSS", "color": "teal" }
   ],
   "developers": [
-    { "name": "Mahsa Mousavinia", "image": "/src/assets/images/Mahsa.webp" }
+    { "name": "Mahsa Mousavinia" }
   ],
   "lessons": [
     { "number": "01", "title": "Planning", "text": "Organizing the product flow before building each screen." },
