@@ -1,5 +1,5 @@
 import { ChatIcon } from "../../../assets/icons/pages/email/ChatIcon";
-import { RightArrowIcon } from "../../../assets/icons/arrows/RightArrowsIcon.";
+import { RightArrowIcon } from "../../../assets/icons/arrows/RightArrowsIcon";
 import { openChatwoot } from "../utils/openChatwoot";
 import InfoCard from "./InfoCard";
 

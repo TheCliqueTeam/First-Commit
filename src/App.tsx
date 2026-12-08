@@ -7,6 +7,7 @@ import EmailPage from "./pages/EmailPage/EmailPage";
 import { ResumePage } from "./pages/ContributorsPage/ResumePage";
 import DevlogDetailsPage from "./pages/DevlogsPage/Details/DevlogDetailsPage";
 import DevlogPage from "./features/devlogs/components/DevlogPageSection";
+import NotFound from "./components/layout/NotFound";
 
 
 function App() {

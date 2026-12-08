@@ -1,6 +1,7 @@
 import type { TerminalLine } from "../../../types/terminal";
 import { TerminalLineView } from "./TerminalLineView";
 import { TerminalTypingPrompt } from "./TerminalTypingPrompt";
+import { WindowControls } from "./WindowControl";
 
 interface TerminalWindowProps {
   title: string;
@@ -12,11 +13,7 @@ export function TerminalWindow({ title, lines, typingCommands }: TerminalWindowP
   return (
     <figure className="terminal">
       <figcaption className="terminal__bar">
-        <span className="terminal__dots" aria-hidden="true">
-          <span />
-          <span />
-          <span />
-        </span>
+        <WindowControls />
         {title}
       </figcaption>
 
