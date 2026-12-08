@@ -1,5 +1,5 @@
-import { WebsiteIcon } from "../../../../assets/icons/shared/WebsiteIcon";
-import { ExternalLinkIcon } from "../../../../assets/icons/arrows/ExternalLinkIcon";
+import { WebsiteIcon } from "../../../../assets/icons/social/WebsiteIcon";
+import { ExternalLinkIcon } from "../../../../assets/icons/social/ExternalLinkIcon";
 import { GithubIcon } from "../../../../assets/icons/social/GithubIcon";
 type ProjectPageDetailIntroProps = {
   image: string;
