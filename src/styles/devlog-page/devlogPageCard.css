@@ -1,0 +1,153 @@
+
+.devlog-page-card {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 175.5px;
+  padding: 16px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--bg-card);
+  border: 2px solid var(--border-card);
+  border-radius: 20px;
+  color: var(--text-dark);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.devlog-page-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(19, 36, 64, 0.12);
+}
+
+.devlog-page-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.devlog-page-card-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.devlog-page-card-avatar {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.devlog-page-card-author-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.devlog-page-card-author-name {
+  margin: 0;
+  font-family: "Lilex", monospace;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.devlog-page-card-date {
+  font-family: "Lilex", monospace;
+  font-size: 11px;
+  color: var(--muted-dark);
+}
+
+.devlog-page-card-tag {
+  flex-shrink: 0;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-family: "Lilex", monospace;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--filter);
+  font-weight: 500;
+}
+
+.devlog-page-card-tag-technical {
+  background: var(--tag-teal);
+}
+
+.devlog-page-card-tag-bug-fix {
+  background: var(--bug-filter);
+}
+
+.devlog-page-card-tag-learn {
+  background: var(--tag-blue);
+}
+
+.devlog-page-card-title {
+  margin: 0;
+  font-family: "Lilex", monospace;
+  font-size: 17px;
+  line-height: 1.5;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.devlog-page-card-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.devlog-page-card-summary {
+  min-width: 0;
+  margin: 0;
+  font-family: "Lilex", monospace;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--description-card);
+}
+
+.devlog-page-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  font-family: "Lilex", monospace;
+  font-size: 12px;
+  color: var(--text-dark);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.devlog-page-card-link:hover {
+  color: var(--teal);
+}
+
+.devlog-page-card-link svg {
+  width: 16px;
+  height: 16px;
+}
+
+@media (max-width: 600px) {
+  .devlog-page-card {
+    padding: 14px;
+    border-width: 2px;
+    border-radius: 16px;
+  }
+
+  .devlog-page-card-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .devlog-page-card-link {
+    align-self: flex-end;
+  }
+}

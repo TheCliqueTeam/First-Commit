@@ -1,9 +1,7 @@
-
-
 .error-badge {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  padding: 8px 20px;
+  padding: 6px 12px;
   gap: 12px;
   background: var(--bg-error);
   border: 1px solid var(--red);
@@ -11,14 +9,13 @@
   color: var(--red);
 }
 .error-badge-icon {
-  width: 24px;
-  height: 24px;
+  color: var(--red);
 }
 .error-badge-text {
   font-family: "Lilex", monospace;
   font-weight: 500;
-  font-size: 16px;
   color: var(--dark-red);
+  margin: 0;
 }
 
 .error-content {
@@ -36,7 +33,6 @@
   color: var(--dark-blue);
   letter-spacing: normal;
   color: var(--error-title);
-   
 }
 .error-code {
   color: var(--red);
@@ -48,7 +44,6 @@
   font-size: 16px;
   line-height: 1.5;
   color: var(--error-description);
-  
 }
 
 .error-actions {
@@ -59,22 +54,22 @@
 }
 .error-button {
   box-sizing: border-box;
-  display: inline-flex; 
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 20px 32px; 
+  padding: 20px 32px;
   border-radius: 16px;
   font-family: "Lilex", monospace;
   font-weight: 500;
   font-size: 20px;
   line-height: 26px;
-  text-decoration: none; 
+  text-decoration: none;
   transition:
     transform 0.2s ease,
     box-shadow 0.2s ease;
 }
 .error-button:hover {
-  transform: translateY(-3px); 
+  transform: translateY(-3px);
   box-shadow: 0 8px 18px rgba(19, 36, 64, 0.25);
 }
 
@@ -91,26 +86,22 @@
 }
 
 .not-found {
-  box-sizing: border-box;
   flex: 1;
-  min-height: 0;
+  box-sizing: border-box;
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: 64px;
-  padding: 60px 80px;
-  background-image:
-    linear-gradient(var(--grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
-
+  padding: clamp(6.95rem, 7vw, 13rem) clamp(1.25rem, 4vw, 4rem);
+  background-image:inherit;
   background-size: 60px 60px;
+  overflow: hidden;
 }
 .not-found-text {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 24px;
-
 }
 .not-found-terminal {
   min-width: 0;

@@ -1,0 +1,154 @@
+{
+  "slug": "sara-moradkhani",
+  "profile": {
+    "name": "Sara Moradkhani",
+    "role": "Front-End Developer",
+    "location": "Tehran, Iran",
+    "email": "saramoradkhanii73@gmail.com",
+    "phone": "+989109828113",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/sara-moradkhani-40809224a"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/saramoradkhanii"
+      },
+      {
+        "label": "Portfolio",
+        "url": "https://saramoradkhanii.github.io"
+      }
+    ]
+  },
+  "summary": "I am a software engineer with a background in programming and have continued to expand my knowledge ever since. I have experience with the fundamentals of front-end development and plan to learn frameworks such as React to build projects from scratch.",
+  "education": [
+    {
+      "institution": "Iran University of Science and Technology (IUST)",
+      "degree": "Master of Computer Engineering",
+      "field": "Computer Networks",
+      "startDate": "2026",
+      "endDate": "Present"
+    },
+    {
+      "institution": "Islamic Azad University",
+      "degree": "Bachelor of Computer Engineering",
+      "field": "Software",
+      "startDate": "2019",
+      "endDate": "2023",
+      "description": [
+        "GPA: 16/50 (as written in the provided CV; verify before publishing)"
+      ]
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "title": "Supermarket Web Application",
+      "image": "/resumes/project/broken-window.webp",
+      "subtitle": "Educational project",
+      "startDate": "Sep 2026",
+      "endDate": "Nov 2026",
+      "tags": [
+        {
+          "label": "individually",
+          "authors": ["sara"]
+        }
+      ]
+    },
+    {
+      "title": "First Commit",
+      "image": "/resumes/project/first-commit.webp",
+      "subtitle": "Team project",
+      "startDate": "Dec 2026",
+      "tags": [
+        {
+          "label": "with",
+          "authors": ["yasaman", "mahsa", "eleena"]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend",
+      "skills": [
+        "HTML",
+        "CSS",
+        "Flexbox",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "REST APIs"
+      ]
+    },
+    {
+      "name": "Tools & Platforms",
+      "skills": [
+        "Git",
+        "WordPress"
+      ]
+    },
+    {
+      "name": "Programming Languages",
+      "skills": [
+        "C",
+        "Java"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Front-End Development Bootcamp",
+      "institute": "MCI Academy"
+    },
+    {
+      "title": "Software Engineer Certificate",
+      "institute": "Islamic Azad University"
+    },
+    {
+      "title": "HTML/CSS",
+      "institute": "Toplearn.com"
+    },
+    {
+      "title": "HTML/CSS",
+      "institute": "Sabzlearn.ir"
+    },
+    {
+      "title": "Flexbox",
+      "institute": "Sabzlearn.ir"
+    },
+    {
+      "title": "JavaScript",
+      "institute": "Sabzlearn.ir"
+    },
+    {
+      "title": "Fundamentals of Git with Github and Gitlab",
+      "institute": "Faradars.org"
+    },
+    {
+      "title": "Git & Github",
+      "institute": "MCI Academy"
+    },
+    {
+      "title": "WordPress",
+      "institute": "Toplearn.com"
+    },
+    {
+      "title": "Getting Started with Python",
+      "institute": "Coursera.org"
+    },
+    {
+      "title": "Foundation of Management",
+      "institute": "Coursera.org"
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "Upper Intermediate"
+    }
+  ],
+  "devLogs": [],
+  "resumeFile": "/resumes/sara-moradkhani.pdf"
+}

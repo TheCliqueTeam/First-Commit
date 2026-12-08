@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { RightArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon.";
+import { RightArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon";
 import { EmailIconFill } from "../../../../assets/icons/social/EmailIcon";
 import type { ReactElement } from "react";
 export default function ContactCard(): ReactElement {
