@@ -2,15 +2,21 @@ import { SearchIcon } from '../../../assets/icons/pages/projects/SearchIcon';
 
 type ProjectFiltersProps = {
   query: string;
-  author: string;
-  skill: string;
+  selectedAuthors: string[];
+  selectedSkills: string[];
   authors: string[];
   skills: string[];
   onQueryChange: (value: string) => void;
-  onAuthorChange: (value: string) => void;
-  onSkillChange: (value: string) => void;
+  onAuthorsChange: (value: string[]) => void;
+  onSkillsChange: (value: string[]) => void;
   onClear: () => void;
 };
+
+function toggleSelection(selected: string[], value: string) {
+  return selected.includes(value)
+    ? selected.filter((item) => item !== value)
+    : [...selected, value];
+}
 
 export default function ProjectFilters(props: ProjectFiltersProps) {
   return (
@@ -25,8 +31,8 @@ export default function ProjectFilters(props: ProjectFiltersProps) {
         <span>Author:</span>
         {props.authors.map((author) => (
           <button key={author} type="button" className="project-filter project-filter--author"
-            aria-pressed={props.author === author}
-            onClick={() => props.onAuthorChange(props.author === author ? '' : author)}>
+            aria-pressed={props.selectedAuthors.includes(author)}
+            onClick={() => props.onAuthorsChange(toggleSelection(props.selectedAuthors, author))}>
             {author}
           </button>
         ))}
@@ -35,8 +41,8 @@ export default function ProjectFilters(props: ProjectFiltersProps) {
         <span>Skills:</span>
         {props.skills.map((skill) => (
           <button key={skill} type="button" className="project-filter project-filter--skill"
-            aria-pressed={props.skill === skill}
-            onClick={() => props.onSkillChange(props.skill === skill ? '' : skill)}>
+            aria-pressed={props.selectedSkills.includes(skill)}
+            onClick={() => props.onSkillsChange(toggleSelection(props.selectedSkills, skill))}>
             {skill}
           </button>
         ))}
