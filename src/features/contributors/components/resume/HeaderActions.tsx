@@ -9,8 +9,8 @@ interface HeaderActionsProps {
 
 export function HeaderActions({ resumeFile }: HeaderActionsProps) {
   return (
-    <div className="header-actions" style={{marginTop:"100px"}}>
-      <Link to="/" className="back-button">
+    <div className="header-actions">
+      <Link to="/contributors" className="back-button">
         <RightLineArrowIcon className="back-button-icon" />
         <span className="back-button-link">
           Back to Contributors

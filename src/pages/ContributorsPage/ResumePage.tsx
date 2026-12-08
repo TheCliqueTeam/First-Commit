@@ -13,9 +13,16 @@ import {
   EducationSection,
   ProjectsSection
 } from "../../features/contributors";
+import NotFound from "../../components/layout/NotFound";
 
 import eleenaImage from "../../assets/images/Elina.webp";
+import saraImage from "../../assets/images/Sara.webp";
+import mahsaImage from "../../assets/images/Mahsa.webp";
+import yasamanImage from "../../assets/images/Yasaman.webp";
 import pianoImage from "../../assets/images/Resume/Piano.webp";
+import blackCatImage from "../../assets/images/Resume/black-cat.webp";
+import whiteCatImage from "../../assets/images/Resume/white-cat.webp";
+import electronicImage from "../../assets/images/Resume/electronic.webp";
 
 const profileAssets: Record<
   string,
@@ -24,6 +31,18 @@ const profileAssets: Record<
   eleena: {
     image: eleenaImage,
     interestImage: pianoImage,
+  },
+  sara: {
+    image: saraImage,
+    interestImage: blackCatImage,
+  },
+  mahsa: {
+    image: mahsaImage,
+    interestImage: whiteCatImage,
+  },
+  yasaman: {
+    image: yasamanImage,
+    interestImage: electronicImage,
   },
 };
 
@@ -37,12 +56,7 @@ export function ResumePage() {
   }
 
   if (error || !resume) {
-    return (
-      <div className="resume-error">
-        <h2>Resume Not Found</h2>
-        <p>{error || "This resume does not exist."}</p>
-      </div>
-    );
+    return <NotFound page='resume' content={error || "This resume does not exist."}/>;
   }
 
   const assets = slug ? profileAssets[slug] : undefined;
