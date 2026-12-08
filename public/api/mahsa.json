@@ -2,7 +2,7 @@
   "slug": "mahsa-mousavinia",
   "profile": {
     "name": "Mahsaossadat Mousavinia",
-    "role": "Web Designer / Frontend Developer in Training",
+    "role": "wordpress developer / Frontend Developer in Training",
     "email": "mahsamousavi47@gmail.com",
     "phone": "+989117436194",
     "links": [
@@ -35,7 +35,7 @@
   ],
   "experience": [
     {
-      "position": "Web & Graphic Designer",
+      "position": "wordpress developer & Graphic Designer",
       "organization": "Freelance",
       "startDate": "2025",
       "endDate": "Present",
@@ -45,7 +45,7 @@
       ]
     },
     {
-      "position": "Web & Graphic Design Specialist",
+      "position": "wordpress developer & Graphic Designer",
       "organization": "LecoCup, Lecoiran Company",
       "startDate": "2022",
       "endDate": "2025",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "title": "Bad Code",
+      "title": "Code smell",
       "image": "/resumes/project/bad-code.webp",
       "subtitle": "Supermarket Web Application",
       "startDate": "Sep 2026",
