@@ -78,22 +78,36 @@
     {
       "title": "MAPS School Website",
       "subtitle": "Private School Website – Muscat, Oman",
-      "description": [
-        "Design responsive pages and improve navigation, content hierarchy, and calls to action.",
-        "Customize WordPress and Elementor with HTML and CSS; design forms and dashboard layouts.",
-        "Maintain site content, resolve visual issues, and apply basic on-page SEO practices."
-      ],
-      "technologies": [
-        "WordPress",
-        "Elementor",
-        "HTML",
-        "CSS"
-      ],
       "startDate": "Ongoing",
-      "links": [
+      "tags": [
         {
-          "label": "Live Website",
-          "url": "https://mapsoman.com"
+          "label": "individually",
+          "authors": ["mahsa"]
+        }
+      ]
+    },
+    {
+      "title": "Bad Code",
+      "image": "/resumes/project/bad-code.webp",
+      "subtitle": "Supermarket Web Application",
+      "startDate": "Sep 2026",
+      "endDate": "Nov 2026",
+      "tags": [
+        {
+          "label": "individually",
+          "authors": ["mahsa"]
+        }
+      ]
+    },
+    {
+      "title": "First Commit",
+      "image": "/resumes/project/first-commit.webp",
+      "subtitle": "Team project",
+      "startDate": "Dec 2026",
+      "tags": [
+        {
+          "label": "with",
+          "authors": ["sara", "yasaman", "eleena"]
         }
       ]
     }
@@ -144,5 +158,5 @@
     }
   ],
   "devLogs": [],
-  "resumeFile": "/assets/resumes/mahsa-mousavinia.pdf"
+  "resumeFile": "/resumes/mahsa-mousavinia.pdf"
 }

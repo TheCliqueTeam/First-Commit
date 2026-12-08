@@ -4,6 +4,11 @@ export interface ResumeLink {
   url?: string;
 }
 
+export interface ProjectTag  {
+  label: string;
+  authors: string[];
+}
+
 export interface Profile {
   name: string;
   role: string;
@@ -35,13 +40,11 @@ export interface Experience {
 
 export interface Project {
   title: string;
+  image?: string;
   subtitle?: string;
-  description: string[];
-  technologies: string[];
+  tags: ProjectTag [];
   startDate?: string;
   endDate?: string;
-  links?: ResumeLink[];
-  image?: string;
 }
 
 export interface SkillGroup {

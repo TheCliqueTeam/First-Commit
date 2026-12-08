@@ -1,7 +1,7 @@
-
 .resume-page .devlogs-section {
-  --section-accent: var(--teal);
-  --section-heading: var(--teal);
+  --section-accent: var(--header-link-hover);
+  --section-heading: var(--header-link-hover);
+  background-color: var(--rp-card-bg);
 }
 
 .resume-page .devlogs-list {
@@ -11,21 +11,26 @@
 }
 
 .resume-page .devlogs-list > li {
-  --row-accent: var(--rp-navy);
   position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px 12px;
   padding: 6px 11px;
-  border: 1.5px solid var(--row-accent);
+  border: 1.5px solid var(--rp-devlog-border);
   border-radius: 10px;
-  background: var(--bg-card);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
-.resume-page .devlogs-list > li:nth-child(3n + 2) { --row-accent: var(--red); }
-.resume-page .devlogs-list > li:nth-child(3n) { --row-accent: var(--teal); }
+.resume-page .devlogs-list > li:nth-child(5n + 2) {
+  --rp-devlog-border: var(--red);
+}
+
+[data-theme="dark"] .resume-page .devlogs-list > li:nth-child(5n + 2) {
+  --rp-devlog-border: var(--pink);
+}
 
 .resume-page .devlogs-title {
   min-width: 0;
@@ -41,7 +46,9 @@
   border-radius: inherit;
 }
 
-.resume-page .devlogs-title:focus-visible { outline: none; }
+.resume-page .devlogs-title:focus-visible {
+  outline: none;
+}
 
 .resume-page .devlogs-list > li:focus-within {
   outline: 2px solid var(--teal);
@@ -50,7 +57,7 @@
 
 .resume-page .devlogs-date {
   flex-shrink: 0;
-  color: var(--rp-muted);
+  color: var(--rp-description);
   font-size: 0.5rem;
   white-space: nowrap;
 }
@@ -68,6 +75,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .resume-page .devlogs-list > li { transition: none; }
-  .resume-page .devlogs-list > li:hover { transform: none; }
+  .resume-page .devlogs-list > li {
+    transition: none;
+  }
+  .resume-page .devlogs-list > li:hover {
+    transform: none;
+  }
 }

@@ -9,9 +9,9 @@
   row-gap: 12px;
   min-height: 166px;
   padding: 18px 42px;
-  border: 2px solid var(--rp-navy);
+  border: 2px solid var(--rp-intro-border);
   border-radius: var(--rp-radius);
-  background: var(--bg-card);
+  background: var(--rp-intro-bg);
 }
 
 .resume-page .person-image {
@@ -34,7 +34,7 @@
 
 .resume-page .person-title h2 {
   margin: 0;
-  color: var(--contributors-name);
+  color: var(--dark-blue);
   font-size: clamp(1.35rem, 2.3vw, 1.75rem);
   font-weight: 700;
   line-height: 1.2;
@@ -82,6 +82,7 @@
 .resume-page .social-links .email-link { background: var(--red); }
 .resume-page .social-links .linkedin-link { background: var(--blue); }
 .resume-page .social-links .location-link { background: var(--teal); }
+.resume-page .social-links .portfolio-link { background: var(--teal); }
 
 [data-theme="dark"] .resume-page .social-links .github-link {
   border-color: var(--blue);
@@ -106,6 +107,7 @@
   height: clamp(100px, 12vw, 140px);
   width: auto;
   object-fit: contain;
+  border-radius: 999px;
 }
 
 @media (max-width: 760px) {

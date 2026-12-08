@@ -3,73 +3,118 @@
 .resume-loading,
 .resume-error {
   --rp-header-height: 88px;
-  --rp-max-width: 1320px;
-  --rp-gutter: clamp(1.25rem, 8.3vw, 7.5rem);
-  --rp-radius: 20px;
-  --rp-border-width: 3px;
-  --rp-gap: 22px;
+  --rp-max-width: 1410px;
+  --rp-gutter: clamp(1rem, 4vw, 3.75rem);
+  --rp-radius: 28px;
+  --rp-border-width: 4px;
+  --rp-gap: 32px;
 
   --rp-navy: var(--dark-blue);
-  --rp-muted: color-mix(in srgb, var(--text-dark) 58%, transparent);
+  --rp-muted: color-mix(in srgb, var(--dark-blue) 40%, transparent);
   --rp-on-color: var(--light-cream);
 
-  box-sizing: border-box;
-  width: 100%;
-  color: var(--text-dark);
+  --rp-intro-bg: var(--light-cream);
+  --rp-intro-border: var(--dark-blue);
+
+  --rp-card-bg: var(--light-cream);
+  --rp-experience-border: var(--red);
+  --rp-skill-border: var(--dark-blue);
+
   font-family: inherit;
-  background-color: var(--bg);
-  background-image:
-    linear-gradient(var(--grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
-  background-size: 45px 45px;
+  color: var(--text-dark);
+  --rp-position: var(--teal);
+  --rp-description: color-mix(in srgb, var(--dark-blue) 50%, transparent);
+
+  --rp-skill-description: color-mix(in srgb, var(--dark-blue) 60%, transparent);
+
+  --rp-educarion-bg: var(--blue);
+  --rp-devlog-border: var(--blue);
+
+  --rp-project-bg: var(--light-cream);
 }
 
+/* Dark theme */
 [data-theme="dark"] .resume-page,
 [data-theme="dark"] .resume-loading,
 [data-theme="dark"] .resume-error {
   --rp-navy: var(--extra-blue);
-  --rp-muted: color-mix(in srgb, var(--text-dark) 62%, transparent);
+  --rp-muted: color-mix(in srgb, var(--dark-blue) 40%, transparent);
+
+  --rp-intro-bg: var(--light-blue);
+  --rp-intro-border: var(--light-blue);
+
+  --rp-card-bg: var(--dark-blue);
+  --rp-experience-border: var(--pink);
+  --rp-skill-border: var(--extra-blue);
+  --rp-position: var(--extra-blue);
+  --rp-description: color-mix(in srgb, var(--light-blue) 50%, transparent);
+
+  --rp-skill-description: var(--extra-blue);
+
+  --rp-educarion-bg: var(--footer);
+
+  --rp-devlog-border: var(--extra-blue);
+
+  --rp-project-bg: var(--footer);
 }
 
+/* Shared background */
+.resume-page,
+.resume-loading,
+.resume-error {
+  box-sizing: border-box;
+  width: 100%;
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* Main resume layout */
 .resume-page {
   flex: 1;
-  display: grid;
-  grid-template-columns: minmax(0, 0.59fr) minmax(0, 1fr);
-  grid-auto-flow: row dense;
-  column-gap: clamp(28px, 4.1vw, 46px);
-  row-gap: 22px;
-  align-content: start;
-  width: min(100%, var(--rp-max-width));
-  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--rp-gap);
+
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+
   padding:
-    calc(var(--rp-header-height) + 40px)
-    var(--rp-gutter)
-    96px;
+    var(--rp-header-height)
+    max(var(--rp-gutter), calc((100% - var(--rp-max-width)) / 2))
+    clamp(5rem, 9vw, 9rem);
 }
 
-.resume-page > .header-actions,
-.resume-page > .introduction,
-.resume-page > .projects-section {
-  grid-column: 1 / -1;
+/* Two-column layout */
+.resume-columns {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 56px;
+
+  width: 100%;
+  min-width: 0;
 }
 
-.resume-page > .header-actions {
-  margin-top: 0;
-  margin-bottom: 0;
+/* Independent vertical columns */
+.resume-column {
+  flex: 1 1 0;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--rp-gap);
 }
 
-.resume-page > .about-me,
-.resume-page > .skills-section {
-  grid-column: 1;
+.resume-column > * {
+  width: 100%;
 }
 
-.resume-page > .experience-section,
-.resume-page > .certificates-section,
-.resume-page > .devlogs-section,
-.resume-page > .education-section {
-  grid-column: 2;
-}
-
+/* Resume section cards */
 .resume-page :is(
   .about-me,
   .skills-section,
@@ -78,27 +123,28 @@
   .devlogs-section,
   .education-section
 ) {
-  --section-pad-x: 22px;
-  --section-accent: var(--rp-navy);
-  --section-heading: var(--text-dark);
+  --section-pad-x: clamp(1.5rem, 2.5vw, 2.5rem);
 
   box-sizing: border-box;
+  width: 100%;
   min-width: 0;
-  align-self: start;
-  padding: 20px var(--section-pad-x);
+  align-self: stretch;
+  padding:
+    clamp(1.5rem, 2.5vw, 2.5rem)
+    var(--section-pad-x);
   border: var(--rp-border-width) solid var(--section-accent);
   border-radius: var(--rp-radius);
   background: var(--bg-card);
   color: var(--text-dark);
 }
 
+/* Right column card padding */
 .resume-page :is(
   .experience-section,
   .certificates-section,
-  .devlogs-section,
   .education-section
 ) {
-  --section-pad-x: 30px;
+  --section-pad-x: clamp(1.5rem, 3vw, 3.75rem);
 }
 
 .resume-page :is(
@@ -109,9 +155,9 @@
   .devlogs-section,
   .education-section
 ) > h2 {
-  margin: 0 0 12px;
+  margin: 0 0 clamp(1rem, 1.2vw, 1.5rem);
   color: var(--section-heading);
-  font-size: clamp(1.05rem, 1.65vw, 1.25rem);
+  font-size: clamp(1.5rem, 2.2vw, 1.875rem);
   font-weight: 700;
   line-height: 1.25;
 }
@@ -137,17 +183,22 @@
   outline-offset: 4px;
 }
 
-.resume-loading,
-.resume-error {
-  min-height: 65vh;
+.resume-loading {
+  flex: 1;
+
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 12px;
-  padding: calc(var(--rp-header-height) + 3rem) var(--rp-gutter) 6rem;
+
+  padding:
+    calc(var(--rp-header-height) + 3rem)
+    var(--rp-gutter)
+    6rem;
+
   text-align: center;
-  font-size: 1rem;
+  font-size: 1.125rem;
 }
 
 .resume-loading {
@@ -155,53 +206,42 @@
   color: var(--rp-muted);
 }
 
-.resume-error h2 {
-  margin: 0;
-  color: var(--red);
-  font-size: clamp(1.5rem, 3vw, 2rem);
-  font-weight: 700;
-}
-
-.resume-error p {
-  margin: 0;
-  color: var(--description);
-}
-
-@media (min-width: 1500px) {
-  .resume-page {
-    --rp-gutter: clamp(5rem, 8vw, 7.5rem);
-  }
-}
 
 @media (max-width: 900px) {
   .resume-page {
-    grid-template-columns: minmax(0, 1fr);
-    --rp-gap: 20px;
-    row-gap: 20px;
-    padding-inline: clamp(1.25rem, 5vw, 3rem);
+    --rp-gap: 24px;
   }
 
-  .resume-page > * {
-    grid-column: 1 / -1 !important;
+  .resume-columns {
+    gap: 24px;
+  }
+
+  .resume-column {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 760px) {
+  .resume-page {
+    --rp-radius: 20px;
+    --rp-border-width: 3px;
+    --rp-gap: 20px;
+  }
+
+  .resume-columns {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .resume-column {
+    flex: none;
+    width: 100%;
+    gap: 20px;
   }
 }
 
 @media (max-width: 600px) {
   .resume-page {
-    --rp-radius: 16px;
-    --rp-border-width: 2px;
-    padding-top: calc(var(--rp-header-height) + 24px);
-    padding-bottom: 64px;
-  }
-
-  .resume-page :is(
-    .about-me,
-    .skills-section,
-    .experience-section,
-    .certificates-section,
-    .devlogs-section,
-    .education-section
-  ) {
-    padding: 18px;
+    padding-inline: 1rem;
   }
 }

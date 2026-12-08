@@ -12,20 +12,22 @@ function App() {
   return (
     <div className="app" data-theme={theme}>
       <Header />
-      <Routes>
-        <Route path="/" element={<HomePage />} />
-        <Route path="/resume/:slug" element={<ResumePage />} />
-        <Route
-          path="*"
-          element={
-            <NotFound
-              page="not found"
-              content="This route doesn't exist in our repository.
+      <main className="app-main">
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/resume/:slug" element={<ResumePage />} />
+          <Route
+            path="*"
+            element={
+              <NotFound
+                page="not found"
+                content="This route doesn't exist in our repository.
                 It may have been rebased, moved, or never committed."
-            />
-          }
-        />
-      </Routes>
+              />
+            }
+          />
+        </Routes>
+      </main>
       <Footer />
     </div>
   );

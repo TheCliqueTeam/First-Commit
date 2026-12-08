@@ -5,6 +5,7 @@
   --blue: #16476a;
   --light-blue: #f1f6f9;
   --teal: #3b9797;
+  --light-teal: #15e5e5;
   --dark-teal: #197a7a;
   --cream: #f9ede2;
   --light-cream: #fffefd;
@@ -56,6 +57,8 @@
   --team-name: #ffb7c6;
   --icon-toggle: var(--cream);
 
+  --footer: #132440;
+
   --page-title: var(--dark-blue);
   --contributors-name: var(--dark-blue);
 }
@@ -75,7 +78,7 @@
   --pink: #f75375;
   --error-title: #f1f6f9;
   --error-description: #0189d2;
-  --bg-error: #FFE8ED;
+  --bg-error: #ffe8ed;
 
   --text-light: var(--dark-blue);
   --text-dark: var(--light-blue);
@@ -123,6 +126,8 @@
   --header-link-hover: var(--light-teal);
   --team-name: #ffb7c6;
   --icon-toggle: var(--dark-blue);
+
+  --footer: #1c3256;
 
   --page-title: var(--blue);
   --contributors-name: var(--light-blue);

@@ -4,6 +4,9 @@ import { GithubIcon } from "../../../../assets/icons/social/GithubIcon";
 import { EmailIcon } from "../../../../assets/icons/social/EmailIcon";
 import { LinkedInIcon } from "../../../../assets/icons/social/LinkedInIcon";
 import { LocationIcon } from "../../../../assets/icons/social/LocationIcon";
+import { PortfolioIcon } from "../../../../assets/icons/social/PortfolioIcon";
+
+import { useMediaQuery } from "../../../../hooks/useMediaQuery";
 
 interface ProfileIntroductionProps {
   profile: Profile;
@@ -15,6 +18,7 @@ const socialIcons = {
   github: GithubIcon,
   linkedin: LinkedInIcon,
   email: EmailIcon,
+  portfolio: PortfolioIcon
 };
 
 export function ProfileIntroduction({
@@ -22,6 +26,9 @@ export function ProfileIntroduction({
   image,
   interestImage,
 }: ProfileIntroductionProps) {
+
+  const isMobile = useMediaQuery("(max-width: 760px)");
+
   return (
     <section className="introduction">
       {image && (
@@ -78,7 +85,7 @@ export function ProfileIntroduction({
         )}
       </div>
 
-      {interestImage && (
+      {interestImage && !isMobile && (
         <img
           className="interest"
           src={interestImage}

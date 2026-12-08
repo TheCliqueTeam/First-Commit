@@ -42,7 +42,33 @@
     }
   ],
   "experience": [],
-  "projects": [],
+  "projects": [
+    {
+      "title": "Supermarket Web Application",
+      "image": "/resumes/project/broken-window.webp",
+      "subtitle": "Educational project",
+      "startDate": "Sep 2026",
+      "endDate": "Nov 2026",
+      "tags": [
+        {
+          "label": "individually",
+          "authors": ["sara"]
+        }
+      ]
+    },
+    {
+      "title": "First Commit",
+      "image": "/resumes/project/first-commit.webp",
+      "subtitle": "Team project",
+      "startDate": "Dec 2026",
+      "tags": [
+        {
+          "label": "with",
+          "authors": ["yasaman", "mahsa", "eleena"]
+        }
+      ]
+    }
+  ],
   "skills": [
     {
       "name": "Frontend",
@@ -124,5 +150,5 @@
     }
   ],
   "devLogs": [],
-  "resumeFile": "/assets/resumes/sara-moradkhani.pdf"
+  "resumeFile": "/resumes/sara-moradkhani.pdf"
 }

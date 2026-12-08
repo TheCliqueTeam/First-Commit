@@ -1,15 +1,11 @@
 
 .resume-page .education-section {
-  --section-accent: var(--dark-blue);
-  --section-heading: var(--rp-on-color);
-  background: #2c5778;
+  --section-accent: var(--text-dark);
+  --section-heading: var(--light-teal);
+  background: var(--rp-educarion-bg);
   color: var(--rp-on-color);
 }
 
-[data-theme="dark"] .resume-page .education-section {
-  --section-accent: var(--blue);
-  background: #16476a;
-}
 
 .resume-page .education-item + .education-item {
   margin-top: 18px;
@@ -34,7 +30,7 @@
 
 .resume-page .education-title p {
   margin-top: 5px;
-  color: color-mix(in srgb, var(--rp-on-color) 85%, transparent);
+  color: var(--light-teal);
   font-size: 0.625rem;
   line-height: 1.5;
 }
@@ -43,12 +39,6 @@
   color: var(--light-teal, #15e5e5);
   font-size: 0.5625rem;
   white-space: nowrap;
-}
-
-.resume-page .education-location {
-  margin-top: 5px;
-  color: color-mix(in srgb, var(--rp-on-color) 70%, transparent);
-  font-size: 0.5625rem;
 }
 
 .resume-page .education-description {

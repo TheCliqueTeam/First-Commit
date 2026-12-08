@@ -1,4 +1,3 @@
-
 import { useRef } from "react";
 import type { Project } from "../../types/resume-types";
 import { RightLineArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon";
@@ -8,9 +7,11 @@ interface ProjectsSectionProps {
   projects: Project[];
 }
 
-export function ProjectsSection({
-  projects,
-}: ProjectsSectionProps) {
+function formatAuthorName(author: string) {
+  return author.charAt(0).toUpperCase() + author.slice(1);
+}
+
+export function ProjectsSection({ projects }: ProjectsSectionProps) {
   const carouselRef = useRef<HTMLOListElement>(null);
 
   if (!projects.length) return null;
@@ -55,65 +56,67 @@ export function ProjectsSection({
       <ol className="projects-carousel" ref={carouselRef}>
         {projects.map((project) => (
           <li className="project-card" key={project.title}>
-            {project.image && (
+            {project.image ? (
               <img
                 className="project-card-img"
                 src={project.image}
-                alt={project.title}
+                alt={`${project.title} preview`}
               />
+            ) : (
+              <div
+                className="project-card-no-image"
+                aria-label="No project preview available"
+              >
+                <span>No Preview Available</span>
+              </div>
             )}
 
-            <h3 className="project-card-title">
-              {project.title}
-            </h3>
+            <div className="project-card-info">
+              <div className="project-card-heading">
+                <h3 className="project-card-title">{project.title}</h3>
 
-            {project.subtitle && (
-              <p className="project-card-subtitle">
-                {project.subtitle}
-              </p>
-            )}
-
-            {(project.startDate || project.endDate) && (
-              <time className="project-card-date">
-                {formatDateRange(
-                  project.startDate,
-                  project.endDate,
+                {(project.startDate || project.endDate) && (
+                  <time className="project-card-date">
+                    {formatDateRange(project.startDate, project.endDate)}
+                  </time>
                 )}
-              </time>
-            )}
+              </div>
 
-            <p className="project-card-with">Technologies:</p>
+              {project.subtitle && (
+                <p className="project-card-subtitle">{project.subtitle}</p>
+              )}
+            </div>
 
             <ul className="project-card-tags">
-              {project.technologies.map((technology) => (
-                <li key={technology}>{technology}</li>
-              ))}
+              {project.tags.map((tag, index) => {
+                const isIndividual = tag.label.toLowerCase() === "individually";
+
+                return (
+                  <li
+                    key={`${tag.label}-${index}`}
+                    className={
+                      isIndividual
+                        ? "project-tag-individual"
+                        : "project-tag-collaborative"
+                    }
+                  >
+                    {isIndividual ? (
+                      <span className="project-tag-badge">Individually</span>
+                    ) : (
+                      <>
+                        <span className="project-tag-label">with:</span>
+
+                        {tag.authors.map((author) => (
+                          <span className="project-tag-badge" key={author}>
+                            {formatAuthorName(author)}
+                          </span>
+                        ))}
+                      </>
+                    )}
+                  </li>
+                );
+              })}
             </ul>
-
-            {project.description.length > 0 && (
-              <ul className="project-card-description">
-                {project.description.map((description, index) => (
-                  <li key={index}>{description}</li>
-                ))}
-              </ul>
-            )}
-
-            {project.links?.length ? (
-              <div className="project-card-links">
-                {project.links.map((link) => (
-                  link.url ? (
-                    <a
-                      key={link.label}
-                      href={link.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      {link.label}
-                    </a>
-                  ) : null
-                ))}
-              </div>
-            ) : null}
           </li>
         ))}
       </ol>

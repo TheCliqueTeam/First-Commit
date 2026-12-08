@@ -1,11 +1,7 @@
-
 .resume-page .experience-section {
-  --section-accent: var(--red);
-  --section-heading: var(--red);
-}
-
-[data-theme="dark"] .resume-page .experience-section {
-  --section-heading: var(--pink);
+  --section-accent: var(--rp-experience-border);
+  --section-heading: var(--rp-experience-border);
+  background-color: var(--rp-card-bg);
 }
 
 .resume-page .experience-list {
@@ -16,7 +12,8 @@
 
 .resume-page .experience-item + .experience-item {
   padding-top: 18px;
-  border-top: 1px solid color-mix(in srgb, var(--text-dark) 15%, transparent);
+  border-top: 1.5px solid
+    color-mix(in srgb, var(--rp-intro-border) 30%, transparent);
 }
 
 .resume-page .experience-title {
@@ -30,26 +27,27 @@
 .resume-page .experience-title h3 {
   color: var(--text-dark);
   font-size: 0.875rem;
-  font-weight: 500;
+  font-weight: 600;
   line-height: 1.3;
 }
 
 .resume-page .experience-title p {
   margin-top: 4px;
-  color: var(--description);
+  color: var(--rp-position);
   font-size: 0.75rem;
+  font-weight: 500;
 }
 
 .resume-page .experience-date {
   padding-top: 3px;
-  color: var(--rp-muted);
+  color: var(--rp-description);
   font-size: 0.5rem;
   white-space: nowrap;
 }
 
 .resume-page .experience-meta {
   margin-top: 5px;
-  color: var(--rp-muted);
+  color: var(--rp-description);
   font-size: 0.625rem;
 }
 
@@ -64,4 +62,5 @@
   color: var(--text-dark);
   font-size: 0.6875rem;
   line-height: 1.5;
+  list-style: inside;
 }

@@ -1,12 +1,12 @@
 .site-header {
   --header-line: color-mix(in srgb, var(--text-dark) 25%, transparent);
 
-  position: fixed;
+  position: sticky;
   top: 0;
   left: 0;
   z-index: 1000;
   width: 100%;
-  min-height: 88px;
+  min-height: 80px;
   padding: 0 60px;
   box-sizing: border-box;
   display: flex;

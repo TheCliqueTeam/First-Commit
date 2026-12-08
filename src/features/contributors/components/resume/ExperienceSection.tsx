@@ -13,7 +13,7 @@ export function ExperienceSection({
 
   return (
     <section className="experience-section">
-      <h2>Experience & Learning</h2>
+      <h2>Experience</h2>
 
       <div className="experience-list">
         {experiences.map((experience, index) => (

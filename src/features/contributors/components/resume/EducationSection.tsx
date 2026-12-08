@@ -5,9 +5,7 @@ interface EducationSectionProps {
   education: Education[];
 }
 
-export function EducationSection({
-  education,
-}: EducationSectionProps) {
+export function EducationSection({ education }: EducationSectionProps) {
   if (!education.length) return null;
 
   return (
@@ -30,12 +28,6 @@ export function EducationSection({
               {formatDateRange(item.startDate, item.endDate)}
             </time>
           </div>
-
-          {item.location && (
-            <p className="education-location">
-              {item.location}
-            </p>
-          )}
 
           {item.description?.length ? (
             <ul className="education-description">

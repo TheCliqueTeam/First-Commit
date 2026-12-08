@@ -43,30 +43,27 @@
   "projects": [
     {
       "title": "Supermarket Web Application",
+      "image": "/resumes/project/supermarket.webp",
       "subtitle": "Educational project",
-      "description": [
-        "Developed and refined a supermarket interface with reusable React components and TypeScript.",
-        "Worked with API-based data fetching, cart-related UI, and application deployment configuration."
-      ],
-      "technologies": [
-        "React",
-        "TypeScript",
-        "Vite"
+      "startDate": "Sep 2026",
+      "endDate": "Nov 2026",
+      "tags": [
+        {
+          "label": "individually",
+          "authors": ["yasaman"]
+        }
       ]
     },
     {
-      "title": "First Commit – Projects Page",
+      "title": "First Commit",
+      "image": "/resumes/project/first-commit.webp",
       "subtitle": "Team project",
-      "description": [
-        "Implemented the projects section of a collaborative team website based on a shared design.",
-        "Used Git and GitHub branches and pull requests as part of the team workflow."
-      ],
-      "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "Git",
-        "GitHub"
+      "startDate": "Dec 2026",
+      "tags": [
+        {
+          "label": "with",
+          "authors": ["sara", "mahsa", "eleena"]
+        }
       ]
     }
   ],
@@ -123,5 +120,5 @@
     }
   ],
   "devLogs": [],
-  "resumeFile": "/assets/resumes/yasaman-nasiri.pdf"
+  "resumeFile": "/resumes/yasaman-nasiri.pdf"
 }

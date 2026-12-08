@@ -20,9 +20,8 @@
   "summary": "Computer Engineering student focused on Front-End Development and UI/UX Design. Hands-on experience building web applications using Next.js, React, JavaScript, HTML/CSS, and responsive web development. Experienced in collaborative software projects and working with REST APIs, Git, and modern development tools.",
   "education": [
     {
-      "institution": "Sharif University of Technology",
+      "institution": "Sharif University of Technology - Iran",
       "degree": "Bachelor of Science in Computer Engineering",
-      "location": "Tehran, Iran",
       "startDate": "2022",
       "endDate": "Present",
       "description": [
@@ -51,177 +50,77 @@
   "projects": [
     {
       "title": "Form Builder Platform",
-      "description": [
-        "Developed a full-stack web application as part of a 7-member team for a university web course project.",
-        "Used React for the frontend and Spring Boot for the backend to build a form-builder platform similar to Porsline and Google Forms."
-      ],
-      "technologies": [
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "React",
-        "Spring Boot",
-        "PostgreSQL"
-      ],
+      "image": "/resumes/project/eleena/form-builder.webp",
       "startDate": "Apr 2025",
       "endDate": "Jun 2026",
-      "links": [
+      "tags": [
         {
-          "label": "GitLab",
-          "url": "https://hamgit.ir/farnam1104/webproject404"
+          "label": "with",
+          "authors": ["group of 7 people"]
         }
       ]
     },
     {
       "title": "Lost & Found",
-      "subtitle": "University Lost-and-found Platform",
-      "description": [
-        "Developed the frontend of a university Lost & Found platform using React.",
-        "Designed and implemented an interactive campus map for location-based item reporting and visualization.",
-        "Implemented search and category-based filtering.",
-        "Collaborated in a 6-member Scrum team using Jira."
-      ],
-      "technologies": [
-        "React",
-        "HTML",
-        "CSS",
-        "Python",
-        "Django",
-        "PostgreSQL",
-        "Docker",
-        "Figma"
-      ],
+      "image": "/resumes/project/eleena/lost-found.webp",
+      "subtitle": "University Platform",
       "startDate": "Dec 2025",
       "endDate": "Feb 2026",
-      "links": [
+      "tags": [
         {
-          "label": "GitHub",
-          "url": "https://github.com/sadsquadteam"
-        },
-        {
-          "label": "Figma",
-          "url": "https://www.figma.com/design/811kEUQYdUHJxSCXLgWl1p/Lost-found-assets?node-id=0-1&t=gNvNiKwIcNI8SNWm-1"
+          "label": "with",
+          "authors": ["group of 6 people"]
         }
       ]
     },
     {
       "title": "Connecta",
+      "image": "/resumes/project/eleena/connecta.webp",
       "subtitle": "Professional Networking Platform",
-      "description": [
-        "Developed the frontend of a LinkedIn-inspired platform with profiles, posts, connections, messaging, and notifications.",
-        "Collaborated in a 5-member team using GitLab Board and Trello.",
-        "Applied DAD Lean practices and refactoring to improve code quality and maintainability."
-      ],
-      "technologies": [
-        "React",
-        "HTML",
-        "CSS",
-        "Python",
-        "Django",
-        "PostgreSQL",
-        "Docker",
-        "Figma"
-      ],
       "startDate": "Dec 2025",
       "endDate": "Feb 2026",
-      "links": [
+      "tags": [
         {
-          "label": "GitHub",
-          "url": "https://hamgit.ir/agileproject"
-        },
-        {
-          "label": "Figma",
-          "url": "https://www.figma.com/design/FIK0DTQXU2ZpTXF0TZC87l/Connecta?node-id=0-1&t=ChKxul8paT1zuyK6-1"
+          "label": "with",
+          "authors": ["group of 5 people"]
         }
       ]
     },
     {
       "title": "Arcadia",
+      "image": "/resumes/project/eleena/arcadia.webp",
       "subtitle": "Microservice-based Game Marketplace",
-      "description": [
-        "Developed a microservices-based game marketplace inspired by Steam, supporting game publishing, purchases, game items, promotions, festivals, and notifications.",
-        "Implemented game discovery, purchasing, forums, comments, and personalized recommendations.",
-        "Integrated an LLM-based recommendation system.",
-        "Implemented a mock payment service.",
-        "Used Apache Kafka, Docker, and Grafana.",
-        "Collaborated in a 6-member Scrum team using GitHub Projects."
-      ],
-      "technologies": [
-        "Next.js",
-        "TypeScript",
-        "Python",
-        "Kafka",
-        "Docker"
-      ],
       "startDate": "Jun 2026",
       "endDate": "Aug 2026",
-      "links": [
+      "tags": [
         {
-          "label": "GitHub",
-          "url": "https://github.com/MS-Arcadia"
+          "label": "with",
+          "authors": ["group of 5 people"]
         }
       ]
     },
     {
       "title": "Suprino",
+      "image": "/resumes/project/eleena/suprino.webp",
       "subtitle": "Online Supermarket",
-      "description": [
-        "Developed a responsive online supermarket using React and TypeScript, implementing product browsing, promotional banners, carousels, and shopping cart functionality.",
-        "Implemented UI animations using GSAP and integrated Notyf for notifications and feedback.",
-        "Used TanStack Router and maintained code quality through TypeScript type checking and OXLint."
-      ],
-      "technologies": [
-        "React",
-        "TypeScript",
-        "Vite",
-        "TanStack Router",
-        "GSAP",
-        "Notyf",
-        "OXLint"
-      ],
       "startDate": "Sep 2026",
       "endDate": "Nov 2026",
-      "links": [
+      "tags": [
         {
-          "label": "Live Demo",
-          "url": "https://premature-optimization-shop.vercel.app"
-        },
-        {
-          "label": "GitHub",
-          "url": "https://github.com/ElinaH83/premature-optimization-shop"
+          "label": "individually",
+          "authors": ["eleena"]
         }
       ]
     },
     {
       "title": "First Commit",
+      "image": "/resumes/project/first-commit.webp",
       "subtitle": "Team Portfolio",
-      "description": [
-        "Worked in a 4-member team to plan and develop a shared portfolio, coordinating contributions and responsibilities.",
-        "Created the UI/UX design in Figma and managed tasks, issues, and development progress using GitHub Projects.",
-        "Implemented reusable, interactive sections for individual resumes, project showcases, and technical devlogs documenting engineering decisions, bug fixes, and lessons learned."
-      ],
-      "technologies": [
-        "React",
-        "TypeScript",
-        "React Router",
-        "HTML",
-        "CSS",
-        "Figma",
-        "GitHub"
-      ],
       "startDate": "Dec 2026",
-      "links": [
+      "tags": [
         {
-          "label": "Live Demo",
-          "url": "https://theclique-firstcommit.vercel.app"
-        },
-        {
-          "label": "GitHub",
-          "url": "https://github.com/TheCliqueTeam/First-Commit"
-        },
-        {
-          "label": "Figma",
-          "url": "https://www.figma.com/design/s5s9E6X5eFdya9Jhp8k1ge/First-Commit?node-id=0-1&t=UBuLa0WnEOsQoR2A-1"
+          "label": "with",
+          "authors": ["sara", "mahsa", "yasaman"]
         }
       ]
     }
@@ -229,7 +128,6 @@
   "skills": [
     {
       "name": "Frontend",
-      "color": "red",
       "skills": [
         "JavaScript",
         "TypeScript",
@@ -243,7 +141,6 @@
     },
     {
       "name": "Backend",
-      "color": "blue",
       "skills": [
         "Java",
         "Spring Boot",
@@ -252,7 +149,6 @@
     },
     {
       "name": "Concepts",
-      "color": "teal",
       "skills": [
         "Agile Methodology",
         "Design Patterns",
@@ -261,7 +157,6 @@
     },
     {
       "name": "Tools",
-      "color": "blue",
       "skills": [
         "Git",
         "GitLab",
@@ -278,7 +173,6 @@
     },
     {
       "name": "Soft Skills",
-      "color": "red",
       "skills": [
         "Quick Learning",
         "Teamwork",
@@ -319,6 +213,11 @@
       "proficiency": "B2"
     }
   ],
-  "devLogs": [],
-  "resumeFile": "/assets/resumes/eleena-hozhabri.pdf"
+  "devLogs": [
+    {
+      "title": "Why we use Figma and Github?",
+      "date": "2026-16-09"
+    }
+  ],
+  "resumeFile": "/resumes/eleena-hozhabri.pdf"
 }
