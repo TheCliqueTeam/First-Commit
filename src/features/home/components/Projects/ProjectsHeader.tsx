@@ -1,4 +1,4 @@
-import { RightLineArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon.";
+import { RightLineArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon";
 
 export default function ProjectsHeader() {
   return (

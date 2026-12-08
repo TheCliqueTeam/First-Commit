@@ -1,0 +1,102 @@
+
+.resume-page > .header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+}
+
+.resume-page .back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-dark);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+.resume-page .back-button-icon {
+  flex-shrink: 0;
+  width: 17px;
+  height: 17px;
+  transform: rotate(180deg);
+  transition: transform 0.2s ease;
+}
+
+.resume-page .back-button:hover .back-button-icon,
+.resume-page .back-button:focus-visible .back-button-icon {
+  transform: rotate(180deg) translateX(3px);
+}
+
+.resume-page .back-button:hover .back-button-link {
+  color: var(--header-link-hover);
+}
+
+.resume-page .back-button-link {
+  transition: color 0.2s ease;
+}
+
+.resume-page .download-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 1px solid var(--resume-button-bg);
+  border-radius: 999px;
+  background: var(--resume-button-bg);
+  color: var(--resume-button-color);
+  font-size: 0.6875rem;
+  line-height: 1.4;
+  white-space: nowrap;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.resume-page .download-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.resume-page .download-button:hover,
+.resume-page .download-button:focus-visible {
+  transform: translateY(-1px);
+  background: var(--resume-button-bg-hover);
+  color: var(--resume-button-color-hover);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .resume-page .back-button-icon,
+  .resume-page .download-button {
+    transition: none;
+  }
+
+  .resume-page .download-button:hover {
+    transform: none;
+  }
+}
+.availability {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 6px 16px;
+  gap: 10px;
+  border-radius: 43.5754px;
+  font-size: 14px;
+}
+
+.availability--open {
+  background: var(--availability-open-bg);
+  border: 1px solid var(--availability-open-border);
+}
+
+.availability--closed {
+  background: var(--availability-close-bg);
+  border: 1px solid var(--availability-close-border);
+}
+.header-actions-right{
+  display: flex;
+  gap: 10px;
+}
