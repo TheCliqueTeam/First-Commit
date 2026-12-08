@@ -8,7 +8,7 @@ export const projects: Project[] = [
     author: 'Yasaman',
     description: 'An online Supermarket like snap-market using React.',
     previewUrl: 'https://supermarket-nine-opal.vercel.app/',
-    technologies: ['React', 'Java Script', 'HTML/CSS'],
+    technologies: ['React', 'JavaScript', 'HTML/CSS'],
     period: 'Oct - Nov 2026'
   },
   {
@@ -19,7 +19,7 @@ export const projects: Project[] = [
     author: 'Sara',
     description: 'An online Supermarket like snap-market using React.',
     previewUrl: 'https://broken-windows-shop.vercel.app/',
-    technologies: ['React', 'Java Script', 'HTML/CSS'],
+    technologies: ['React', 'JavaScript', 'HTML/CSS'],
     period: 'Oct - Nov 2026'
   },
   {
@@ -30,7 +30,7 @@ export const projects: Project[] = [
     author: 'Mahsa',
     description: 'An online Supermarket like snap-market using React.',
     previewUrl: 'https://code-smell-shop.vercel.app/',
-    technologies: ['React', 'Java Script', 'HTML/CSS'],
+    technologies: ['React', 'JavaScript', 'HTML/CSS'],
     period: 'Oct - Nov 2026'
   },
   {
@@ -38,10 +38,10 @@ export const projects: Project[] = [
     tone: 'blue',
     category: 'Supermarket Platform',
     name: 'Premature Optimization',
-    author: 'Eleena',
+    author: 'Elina',
     description: 'An online Supermarket like snap-market using React.',
     previewUrl: 'https://premature-optimization-shop.vercel.app/',
-    technologies: ['React', 'Java Script', 'HTML/CSS'],
+    technologies: ['React', 'JavaScript', 'HTML/CSS'],
     period: 'Oct - Nov 2026'
   }
 ];

@@ -4,7 +4,7 @@ import ProjectFilters from '../../features/projects/components/ProjectFilters';
 import ProjectsEmptyState from '../../features/projects/components/ProjectsEmptyState';
 import { projects } from '../../features/projects/projectsData';
 
-const authors = ['Eleena', 'Sara', 'Mahsa', 'Yasaman'];
+const authors = ['Elina', 'Sara', 'Mahsa', 'Yasaman'];
 const skills = ['React', 'TypeScript', 'JavaScript', 'HTML/CSS', 'Next.js'];
 const normalize = (value: string) => value.toLowerCase().replace(/\s/g, '');
 

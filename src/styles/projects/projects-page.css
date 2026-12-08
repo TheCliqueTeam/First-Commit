@@ -64,9 +64,9 @@
   align-items: center;
   gap: 14px;
   padding: 6px 18px;
-  border: 1px solid var(--red);
+  border: 1.5px solid var(--pink, var(--red));
   border-radius: 30px;
-  color: var(--red);
+  color: var(--pink, var(--red));
   background: var(--bg);
   min-width: 0;
 }
@@ -90,8 +90,7 @@
   color: var(--description);
 }
 .project-search:focus-within {
-  outline: 2px solid var(--red);
-  outline-offset: 3px;
+  box-shadow: 0 0 0 1px var(--pink, var(--red));
 }
 .project-search__label {
   position: absolute;
@@ -235,8 +234,9 @@
   color: var(--dark-blue);
 }
 .projects-empty__actions button {
-  background: var(--blue);
+  background: var(--bg-button-dark-blue, var(--dark-blue));
   color: var(--light-blue);
+  border-color: var(--bg-button-dark-blue, var(--dark-blue));
 }
 .projects-empty__actions a:hover,
 .projects-empty__actions button:hover {
