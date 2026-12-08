@@ -11,6 +11,7 @@ export const contributors: Contributor[] = [
     role: '@Projects',
     image: yasamanImage,
     tone: 'teal',
+    workStatus: 'open',
     skills: ['HTML/CSS', 'TypeScript', 'JavaScript', 'React'],
   },
   {
@@ -19,6 +20,7 @@ export const contributors: Contributor[] = [
     role: '@DevLogs',
     image: mahsaImage,
     tone: 'blue',
+    workStatus: 'open',
     skills: ['HTML/CSS', 'TypeScript', 'JavaScript', 'React'],
   },
   {
@@ -27,6 +29,7 @@ export const contributors: Contributor[] = [
     role: '@Design & Integration',
     image: eleenaImage,
     tone: 'red',
+    workStatus: 'closed',
     skills: ['HTML/CSS', 'TypeScript', 'JavaScript', 'React'],
   },
   {
@@ -35,6 +38,7 @@ export const contributors: Contributor[] = [
     role: '@Contributors',
     image: saraImage,
     tone: 'muted',
+    workStatus: 'open',
     skills: ['HTML/CSS', 'TypeScript', 'JavaScript', 'React'],
   },
 ];
