@@ -233,10 +233,15 @@
   gap: 8px;
   padding: 4px 8px;
   border-radius: 8px;
-  background: var(--muted-light);
-  color: var(--text-dark);
-  font-size: 12px;
+  background: rgba(241, 246, 249, 0.4);
+  color: var(--light-cream);
+  font-size: 14px;
+  
+ 
 }
+
+
+
 
 .project-page-detail-developers-image {
   width: 24px;
