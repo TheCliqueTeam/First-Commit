@@ -1,0 +1,55 @@
+
+.resume-page .skills-section {
+  --section-accent: var(--rp-skill-border);
+  --section-heading: var(--rp-skill-border);
+  background-color: var(--rp-card-bg);
+}
+
+.resume-page .skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.resume-page .skills-list > li {
+  --dot: var(--red);
+  position: relative;
+  padding-left: 17px;
+}
+
+.resume-page .skills-list > li:nth-child(5n + 2) { --dot: var(--rp-navy); }
+.resume-page .skills-list > li:nth-child(5n + 3) { --dot: var(--teal); }
+.resume-page .skills-list > li:nth-child(5n + 4) { --dot: var(--blue); }
+
+[data-theme="dark"] .resume-page .skills-list > li:nth-child(5n + 3) {
+  --dot: var(--pink);
+}
+[data-theme="dark"] .resume-page .skills-list > li:nth-child(5n + 4) {
+  --dot: var(--light-teal);
+}
+
+.resume-page .skills-list > li::before {
+  content: "";
+  position: absolute;
+  top: 0.35em;
+  left: 3px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--dot);
+}
+
+.resume-page .skill-title {
+  color: var(--text-dark);
+  font-size: 0.625rem;
+  font-weight: 600;
+  line-height: 1.65;
+}
+
+.resume-page .skill-description {
+  margin-left: 5px;
+  color: var(--rp-skill-description);
+  font-size: 0.5625rem;
+  font-weight: 400;
+  line-height: 1.65;
+}

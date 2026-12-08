@@ -1,4 +1,4 @@
-import type { TerminalLine } from "../../features/home/types/terminal";
+import type { TerminalLine } from "../../types/terminal";
 
 export const notFoundTitle = ">_ ~/first-commit - 404";
 

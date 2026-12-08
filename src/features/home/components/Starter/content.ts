@@ -1,4 +1,4 @@
-import type { TerminalLine } from "../../types/terminal";
+import type { TerminalLine } from "../../../../types/terminal";
 
 export const CONTRIBUTORS_COUNT = 4;
 
