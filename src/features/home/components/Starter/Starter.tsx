@@ -1,4 +1,3 @@
-import "../../../../styles/homepage/starter/starter.css";
 import { BranchIcon } from "../../../../assets/icons/pages/homepage/BranchIcon";
 import { ButtonLink } from "../../../../assets/icons/pages/homepage/ButtonLink";
 import { CONTRIBUTORS_COUNT, terminalLines, typingCommands } from "./content";
