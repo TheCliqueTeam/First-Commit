@@ -1,9 +1,9 @@
 import type { ProjectPageDetailData } from "../types/projectPageDetailTypes";
-import coverImage from "../../../assets/coverImage.svg";
-import elinaImage from "../../../assets/images/Elina.webp";
-import saraImage from "../../../assets/images/Sara.webp";
-import yasamanImage from "../../../assets/images/Yasaman.webp";
-import mahsaImage from "../../../assets/images/Mahsa.webp";
+import coverImage from "../../../../assets/coverImage.svg";
+import eleenaImage from "../../../../assets/images/Elina.webp";
+import saraImage from "../../../../assets/images/Sara.webp";
+import yasamanImage from "../../../../assets/images/Yasaman.webp";
+import mahsaImage from "../../../../assets/images/Mahsa.webp";
 
 export const projectPageDetailData: ProjectPageDetailData = {
   date: "SEP 2025 - DEC 2025",
@@ -26,14 +26,26 @@ export const projectPageDetailData: ProjectPageDetailData = {
     { name: "HTML/CSS", color: "teal" },
   ],
   developers: [
-    { name: "Elina Hozhabri", image: elinaImage },
+    { name: "Eleena Hozhabri", image: eleenaImage },
     { name: "Sara Moradkhani", image: saraImage },
     { name: "Yasaman Nasiri", image: yasamanImage },
     { name: "Mahsa Mousavinia", image: mahsaImage },
   ],
   lessons: [
-    { number: "01", title: "Teamwork", text: "We learn that we can use github and send pr and review and merge and etc..." },
-    { number: "02", title: "Teamwork", text: "We learn that we can use github and send pr and review and merge and etc..." },
-    { number: "03", title: "Teamwork", text: "We learn that we can use github and send pr and review and merge and etc..." },
+    {
+      number: "01",
+      title: "Teamwork",
+      text: "We learn that we can use github and send pr and review and merge and etc...",
+    },
+    {
+      number: "02",
+      title: "Teamwork",
+      text: "We learn that we can use github and send pr and review and merge and etc...",
+    },
+    {
+      number: "03",
+      title: "Teamwork",
+      text: "We learn that we can use github and send pr and review and merge and etc...",
+    },
   ],
 };

@@ -5,7 +5,7 @@ import ProjectPageDetailLessons from "./ProjectPageDetailLessons";
 import ProjectPageDetailTools from "./ProjectPageDetailTools";
 import ProjectPageDetailTop from "./ProjectPageDetailTop";
 import { projectPageDetailData } from "./projectPageDetailData";
-import "../../../styles/homepage/Project-Page-Detail/projectPageDetail.css";
+import "../../../../styles/homepage/Project-Page-Detail/projectPageDetail.css";
 
 export default function ProjectPageDetailSection(){
   const project = projectPageDetailData;

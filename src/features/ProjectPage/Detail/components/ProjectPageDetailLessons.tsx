@@ -5,7 +5,7 @@ type ProjectPageDetailLessonsProps = {
 
 export default function ProjectPageDetailLessons({
   lessons,
-}: ProjectPageDetailLessonsProps){
+}: ProjectPageDetailLessonsProps) {
   return (
     <div className="project-page-detail-lessons">
       <h2 className="project-page-detail-lessons-title">Things we learn</h2>

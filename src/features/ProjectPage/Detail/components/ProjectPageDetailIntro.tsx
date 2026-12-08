@@ -1,3 +1,6 @@
+import { WebsiteIcon } from "../../../../assets/icons/shared/WebsiteIcon";
+import { ExternalLinkIcon } from "../../../../assets/icons/arrows/ExternalLinkIcon";
+import { GithubIcon } from "../../../../assets/icons/social/GithubIcon";
 type ProjectPageDetailIntroProps = {
   image: string;
   tag: string;
@@ -13,7 +16,7 @@ export default function ProjectPageDetailIntro({
   title,
   description,
 
-}: ProjectPageDetailIntroProps){
+}: ProjectPageDetailIntroProps) {
   return (
     <div className="project-page-detail-intro">
       <img src={image} alt={`${title} cover`} className="project-page-detail-intro-image" />
@@ -28,7 +31,7 @@ export default function ProjectPageDetailIntro({
             rel="noreferrer"
             className="project-page-detail-intro-site-button"
           >
-            Link Site ↗
+             <WebsiteIcon className="website-icon" /> Link Site <ExternalLinkIcon />
           </a>
           <a
             href="https://github.com/TheCliqueTeam/"
@@ -36,7 +39,7 @@ export default function ProjectPageDetailIntro({
             rel="noreferrer"
             className="project-page-detail-intro-github-button"
           >
-            Github Repo ↗
+           <GithubIcon width={16} height={16} />Github Repo <ExternalLinkIcon />
           </a>
         </div>
       </div>

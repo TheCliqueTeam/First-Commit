@@ -1,5 +1,5 @@
-import ProjectPageDetailSection from "../../../features/Project-Page-Detail/components/ProjectPageDetailSection";
+import ProjectPageDetailSection from "../../../features/ProjectPage/Detail/components/ProjectPageDetailSection";
 
-export default function ProjectPageDetailPage(){
+export default function ProjectPageDetailPage() {
   return <ProjectPageDetailSection />;
 }

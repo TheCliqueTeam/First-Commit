@@ -9,7 +9,7 @@
   gap: 24px;
   padding: 120px clamp(24px, 9vw, 160px) 48px;
   min-height: 100vh;
-  font-family: 'Lilex', monospace;
+  font-family: "Lilex", monospace;
   color: var(--text-dark);
   background-image:
     linear-gradient(var(--grid) 1px, transparent 1px),
@@ -93,18 +93,23 @@
 .project-page-detail-intro-github-button {
   padding: 6px 20px;
   border-radius: 999px;
-  color: var(--light-cream);
-  font-size: 12px;
+  font-size: 14px;
   text-decoration: none;
   transition: transform 0.2s ease;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
 }
 
 .project-page-detail-intro-site-button {
-  background: var(--dark-blue);
+  background: var(--bg-site-button);
+  color: var(--color-site-button);
 }
 
 .project-page-detail-intro-github-button {
-  background: var(--red);
+  background: var(--bg-github-button);
+  color: var(--color-github-button);
 }
 
 .project-page-detail-intro-site-button:hover,
@@ -196,17 +201,17 @@
 }
 
 .project-page-detail-tools-item-teal {
-  border-color: var(--teal);
+  border-color: var(--tag-teal-border);
   background: var(--tag-teal);
 }
 
 .project-page-detail-tools-item-gray {
-  border-color: var(--blue);
+  border-color: var(--tag-blue-border);
   background: var(--tag-blue);
 }
 
 .project-page-detail-tools-item-red {
-  border-color: var(--red);
+  border-color: var(--tag-red-border);
   background: var(--tag-red);
 }
 
@@ -214,7 +219,6 @@
   flex: 3;
   background: var(--developer-card);
   color: var(--light-blue);
-  
 }
 
 .project-page-detail-developers-list {
@@ -244,8 +248,7 @@
   padding: 24px 32px 32px;
   border-radius: 24px;
   background: var(--lesson-card);
-  border:1px solid var(--lesson-item-card-border);
-
+  border: 1px solid var(--lesson-item-card-border);
 }
 
 .project-page-detail-lessons-list {
@@ -260,7 +263,6 @@
   border-radius: 12px;
   background: var(--lesson-item-card);
   color: var(--lesson-item-card-text);
-
 }
 
 .project-page-detail-lessons-item-title {
@@ -389,7 +391,7 @@
 }
 
 .project-page-detail-developers-item:hover
-.project-page-detail-developers-image {
+  .project-page-detail-developers-image {
   transform: scale(1.15);
 }
 
@@ -412,7 +414,7 @@
 }
 
 .project-page-detail-lessons-item:hover
-.project-page-detail-lessons-item-title {
+  .project-page-detail-lessons-item-title {
   color: var(--teal);
 }
 
@@ -421,8 +423,7 @@
   transition: transform 0.25s ease;
 }
 
-.project-page-detail-lessons-item:hover
-.project-page-detail-lessons-number {
+.project-page-detail-lessons-item:hover .project-page-detail-lessons-number {
   transform: scale(1.15);
 }
 
@@ -453,7 +454,12 @@
 }
 
 [data-theme="dark"] .project-page-detail-intro-image {
-  background-color: #F4ECDF;
+  background-color: #f4ecdf;
   border-radius: 12px;
   padding: 12px;
+}
+.website-icon {
+  width: 15px;
+  height: 15px;
+  color: var(--website-icon);
 }

@@ -6,7 +6,7 @@ type ProjectPageDetailDevelopersProps = {
 
 export default function ProjectPageDetailDevelopers({
   developers,
-}: ProjectPageDetailDevelopersProps){
+}: ProjectPageDetailDevelopersProps) {
   return (
     <div className="project-page-detail-developers">
       <h2 className="project-page-detail-developers-title">Developers</h2>
