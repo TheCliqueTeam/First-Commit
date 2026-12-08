@@ -8,6 +8,7 @@ import { ResumePage } from "./pages/ContributorsPage/ResumePage";
 import DevlogDetailsPage from "./pages/DevlogsPage/Details/DevlogDetailsPage";
 import DevlogPage from "./features/devlogs/components/DevlogPageSection";
 import NotFound from "./components/layout/NotFound";
+import ContributorsPage from "./pages/ContributorsPage";
 
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/email" element={<EmailPage />} />
+          <Route path="/contributors" element={<ContributorsPage />} />
           <Route path="/contributors/:slug" element={<ResumePage />} />
           <Route
           path="/devlogs/:slug"
