@@ -46,9 +46,6 @@ export default function MobileNav({ active, children }: MobileNavProps) {
                     <span className="nav-dot" />
                     {link.label}
                   </span>
-                  <span className="nav-path" aria-hidden="true">
-                    {link.path}
-                  </span>
                 </a>
               </li>
             ))}

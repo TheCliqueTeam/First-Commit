@@ -5,7 +5,6 @@ import ElinaImage from "../../../assets/images/Elina.webp";
 import MahsaImage from "../../../assets/images/Mahsa.webp";
 import SaraImage from "../../../assets/images/Sara.webp";
 import YasamanImage from "../../../assets/images/Yasaman.webp";
-import "../../../styles/DevlogsPage/devlog-details.css";
 
 const authorImages: Record<string, string> = {
   "Eleena Hozhabri": ElinaImage,

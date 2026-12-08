@@ -12,7 +12,6 @@
   color: var(--red);
 }
 .error-badge-text {
-  font-family: "Lilex", monospace;
   font-weight: 500;
   color: var(--dark-red);
   margin: 0;
@@ -25,7 +24,6 @@
 }
 .error-title {
   margin: 0;
-  font-family: "Lilex", monospace;
   font-style: normal;
   font-weight: 700;
   font-size: 38px;
@@ -39,7 +37,6 @@
 }
 .error-description {
   width: 499px;
-  font-family: "Lilex", monospace;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
@@ -59,7 +56,6 @@
   justify-content: center;
   padding: 20px 32px;
   border-radius: 16px;
-  font-family: "Lilex", monospace;
   font-weight: 500;
   font-size: 20px;
   line-height: 26px;
