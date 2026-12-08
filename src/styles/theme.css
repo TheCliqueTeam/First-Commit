@@ -58,6 +58,9 @@
 
   --page-title: var(--dark-blue);
   --contributors-name: var(--dark-blue);
+  --terminal-dot-red: var(--red);
+  --terminal-dot-yellow: var(--blue);
+  --terminal-dot-green:var(--teal);
 }
 
 .app[data-theme="dark"] {
@@ -75,7 +78,7 @@
   --pink: #f75375;
   --error-title: #f1f6f9;
   --error-description: #0189d2;
-  --bg-error: #FFE8ED;
+  --bg-error: #ffe8ed;
 
   --text-light: var(--dark-blue);
   --text-dark: var(--light-blue);
@@ -126,4 +129,7 @@
 
   --page-title: var(--blue);
   --contributors-name: var(--light-blue);
+  --terminal-dot-red: var(--red);
+  --terminal-dot-yellow: var(--error-description);
+  --terminal-dot-green:var(--light-teal);
 }
