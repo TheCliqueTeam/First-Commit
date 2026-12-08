@@ -5,4 +5,5 @@ export type Contributor = {
   image: string;
   tone: 'teal' | 'blue' | 'red' | 'muted';
   skills: string[];
+  workStatus: "open" | "closed";
 };

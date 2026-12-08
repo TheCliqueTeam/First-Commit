@@ -6,6 +6,11 @@ export default function MemberCard({ contributor }: MemberCardProps) {
   return (
     <article className="member-card" data-tone={contributor.tone}
       aria-labelledby={contributor.id + '-name'}>
+      <span
+        className={`member-card__availability member-card__availability--${contributor.workStatus}`}
+      >
+        {contributor.workStatus === "open" ? "Open To Work" : "Close To Work"}
+      </span>
       <img className="member-card__image" src={contributor.image}
         alt={contributor.name} />
       <h3 className="member-card__name" id={contributor.id + '-name'}>
