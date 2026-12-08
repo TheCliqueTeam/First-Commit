@@ -16,7 +16,6 @@ export type DevlogDetail = {
   author: {
     name: string;
     role: string;
-    image: string;
   };
   introduction: string[];
   sections: DevlogDetailSection[];

@@ -32,8 +32,7 @@ function isDevlogSummary(value: unknown): value is DevlogSummary {
     typeof value.accent === "string" &&
     ["blue", "teal", "red", "navy"].includes(value.accent) &&
     typeof value.author.name === "string" &&
-    typeof value.author.role === "string" &&
-    typeof value.author.image === "string"
+    typeof value.author.role === "string"
   );
 }
 

@@ -9,8 +9,7 @@
     "accent": "blue",
     "author": {
       "name": "Eleena Hozhabri",
-      "role": "Design & Integration",
-      "image": "/src/assets/images/Elina.webp"
+      "role": "Design & Integration"
     }
   },
   {
@@ -23,8 +22,7 @@
     "accent": "teal",
     "author": {
       "name": "Sara MoradKhani",
-      "role": "Frontend Developer",
-      "image": "/src/assets/images/Sara.webp"
+      "role": "Frontend Developer"
     }
   },
   {
@@ -37,8 +35,7 @@
     "accent": "red",
     "author": {
       "name": "Mahsa Mousavinia",
-      "role": "Frontend Developer",
-      "image": "/src/assets/images/Mahsa.webp"
+      "role": "Frontend Developer"
     }
   },
   {
@@ -51,8 +48,7 @@
     "accent": "navy",
     "author": {
       "name": "Yasaman Nasiri",
-      "role": "Frontend Developer",
-      "image": "/src/assets/images/Yasaman.webp"
+      "role": "Frontend Developer"
     }
   }
 ]

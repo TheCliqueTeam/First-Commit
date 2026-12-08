@@ -1,7 +1,7 @@
 export type DevlogAccent = "blue" | "teal" | "red" | "navy";
 
 export type DevlogItem = {
-  id: string | number;
+  id: number;
   category: string;
   dateTime: string;
   title: string;
@@ -9,6 +9,5 @@ export type DevlogItem = {
   accent: DevlogAccent;
   author: {
     name: string;
-    image: string;
   };
 };

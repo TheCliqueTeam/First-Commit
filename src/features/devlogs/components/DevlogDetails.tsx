@@ -1,13 +1,26 @@
 import { Link } from "react-router-dom";
 import { RightArrowIcon } from "../../../assets/icons/arrows/RightArrowsIcon..tsx";
 import type { DevlogDetail } from "../types/DevlogDetail";
+import ElinaImage from "../../../assets/images/Elina.webp";
+import MahsaImage from "../../../assets/images/Mahsa.webp";
+import SaraImage from "../../../assets/images/Sara.webp";
+import YasamanImage from "../../../assets/images/Yasaman.webp";
 import "../../../styles/DevlogsPage/devlog-details.css";
+
+const authorImages: Record<string, string> = {
+  "Eleena Hozhabri": ElinaImage,
+  "Mahsa Mousavinia": MahsaImage,
+  "Sara MoradKhani": SaraImage,
+  "Yasaman Nasiri": YasamanImage,
+};
 
 type DevlogDetailsProps = {
   devlog: DevlogDetail;
 };
 
 export function DevlogDetails({ devlog }: DevlogDetailsProps) {
+  const authorImage = authorImages[devlog.author.name];
+
   return (
     <div className="devlog-details">
       <Link
@@ -32,7 +45,7 @@ export function DevlogDetails({ devlog }: DevlogDetailsProps) {
         <h1 className="devlog-details__title">{devlog.title}</h1>
 
         <div className="devlog-details__author">
-          <img src={devlog.author.image} alt="" />
+          {authorImage && <img src={authorImage} alt="" />}
           <div>
             <p>{devlog.author.name}</p>
             <p>{devlog.author.role}</p>
