@@ -4,6 +4,16 @@
 @import url("./homepage/starter/terminal.css");
 @import url("./shared/grid.css");
 @import url("./layout/notFound.css");
+@import url("./contributors/resume/resumePage.css");
+@import url("./contributors/resume/headerActions.css");
+@import url("./contributors/resume/profileIntroduction.css");
+@import url("./contributors/resume/aboutSection.css");
+@import url("./contributors/resume/experienceSection.css");
+@import url("./contributors/resume/certificatesSection.css");
+@import url("./contributors/resume/devLogsSection.css");
+@import url("./contributors/resume/skillsSection.css");
+@import url("./contributors/resume/educationSection.css");
+@import url("./contributors/resume/projectsSection.css");
 
 :root {
   width: 100%;

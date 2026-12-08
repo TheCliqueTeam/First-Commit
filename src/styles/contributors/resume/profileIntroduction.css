@@ -1,0 +1,145 @@
+
+.resume-page .introduction {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: 22px;
+  row-gap: 12px;
+  min-height: 166px;
+  padding: 18px 42px;
+  border: 2px solid var(--rp-navy);
+  border-radius: var(--rp-radius);
+  background: var(--bg-card);
+}
+
+.resume-page .person-image {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  box-sizing: border-box;
+  width: clamp(88px, 10.3vw, 112px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 4px 5px 9px color-mix(in srgb, var(--blue) 40%, transparent);
+}
+
+.resume-page .person-title {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+  min-width: 0;
+}
+
+.resume-page .person-title h2 {
+  margin: 0;
+  color: var(--contributors-name);
+  font-size: clamp(1.35rem, 2.3vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.resume-page .person-title p {
+  margin-top: 5px;
+  color: var(--rp-muted);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+.resume-page .social-links {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+
+.resume-page .social-links > :is(a, div) {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 23px;
+  box-sizing: border-box;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: var(--rp-on-color);
+  font-size: 0.6875rem;
+  line-height: 1;
+  white-space: nowrap;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.resume-page .social-links svg {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+
+.resume-page .social-links .github-link { background: var(--dark-blue); }
+.resume-page .social-links .email-link { background: var(--red); }
+.resume-page .social-links .linkedin-link { background: var(--blue); }
+.resume-page .social-links .location-link { background: var(--teal); }
+
+[data-theme="dark"] .resume-page .social-links .github-link {
+  border-color: var(--blue);
+}
+
+[data-theme="dark"] .resume-page .social-links .linkedin-link {
+  background: #16476a;
+}
+
+.resume-page .social-links a:hover,
+.resume-page .social-links a:focus-visible {
+  transform: translateY(-2px);
+  filter: brightness(1.12);
+}
+
+.resume-page .interest {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  justify-self: end;
+  align-self: center;
+  max-width: 100%;
+  height: clamp(100px, 12vw, 140px);
+  width: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 760px) {
+  .resume-page .introduction {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    justify-items: center;
+    text-align: center;
+    row-gap: 12px;
+    padding: 22px 18px;
+  }
+
+  .resume-page .person-image,
+  .resume-page .person-title,
+  .resume-page .social-links,
+  .resume-page .interest {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .resume-page .person-image { width: 112px; }
+
+  .resume-page .social-links {
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .resume-page .interest {
+    justify-self: center;
+    height: 100px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .resume-page .social-links > * { transition: none; }
+  .resume-page .social-links a:hover { transform: none; }
+}

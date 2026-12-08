@@ -1,0 +1,67 @@
+
+.resume-page .education-section {
+  --section-accent: var(--dark-blue);
+  --section-heading: var(--rp-on-color);
+  background: #2c5778;
+  color: var(--rp-on-color);
+}
+
+[data-theme="dark"] .resume-page .education-section {
+  --section-accent: var(--blue);
+  background: #16476a;
+}
+
+.resume-page .education-item + .education-item {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid color-mix(in srgb, var(--rp-on-color) 25%, transparent);
+}
+
+.resume-page .education-title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px 16px;
+  flex-wrap: wrap;
+}
+
+.resume-page .education-title h3 {
+  color: var(--rp-on-color);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.resume-page .education-title p {
+  margin-top: 5px;
+  color: color-mix(in srgb, var(--rp-on-color) 85%, transparent);
+  font-size: 0.625rem;
+  line-height: 1.5;
+}
+
+.resume-page .education-date {
+  color: var(--light-teal, #15e5e5);
+  font-size: 0.5625rem;
+  white-space: nowrap;
+}
+
+.resume-page .education-location {
+  margin-top: 5px;
+  color: color-mix(in srgb, var(--rp-on-color) 70%, transparent);
+  font-size: 0.5625rem;
+}
+
+.resume-page .education-description {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-top: 9px;
+  padding-left: 16px;
+  list-style: disc;
+}
+
+.resume-page .education-description li {
+  color: color-mix(in srgb, var(--rp-on-color) 90%, transparent);
+  font-size: 0.625rem;
+  line-height: 1.5;
+}
