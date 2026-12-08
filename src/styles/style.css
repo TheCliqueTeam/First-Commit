@@ -5,6 +5,8 @@
 @import url("./shared/grid.css");
 @import url("./contributors/members.css");
 @import url("./layout/notFound.css");
+@import url("./ContributorsPage/OurStory.css");
+@import url("./ContributorsPage/contributors-page.css");
 
 :root {
   width: 100%;
