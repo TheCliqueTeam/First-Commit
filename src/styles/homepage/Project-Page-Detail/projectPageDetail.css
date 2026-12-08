@@ -471,3 +471,22 @@
 .project-page-detail-top-back-icon {
   transform: rotate(180deg);
 }
+.project-page-detail-skeleton-content {
+  flex: 1;
+}
+
+.project-page-detail-skeleton-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.project-page-detail-skeleton-content .project-page-detail-skeleton-lines {
+  max-width: 440px;
+}
+
+.project-page-detail-skeleton-card {
+  border: 1px solid var(--border-card);
+  background: var(--bg-card);
+}
