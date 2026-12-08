@@ -1,5 +1,5 @@
-import { Link } from 'react-router-dom';
-import { RightLineArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon.";
+import { Link } from "react-router-dom";
+import { RightLineArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon";
 
 export default function ProjectsHeader() {
   return (

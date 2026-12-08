@@ -1,0 +1,144 @@
+.compose {
+  overflow: hidden;
+  border: 2px solid var(--email-card-border);
+  border-radius: 1.5rem;
+  background-color: var(--email-card-bg);
+  box-shadow: 0 1.25rem 2.5rem color-mix(in srgb, var(--dark-blue) 15%, transparent);
+  color: var(--text-dark);
+}
+
+.compose__bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1.25rem;
+  font-size: 0.8rem;
+}
+
+.compose__dots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.compose__dots span {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+}
+
+.compose__dots > :nth-child(1) {
+  background-color: var(--red);
+}
+
+.compose__dots > :nth-child(2) {
+  background-color: var(--blue);
+}
+
+.compose__dots > :nth-child(3) {
+  background-color: var(--light-teal, var(--teal));
+}
+
+.compose__body {
+  display: grid;
+  gap: 1.1rem;
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.compose__topics {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.compose__label {
+  display: block;
+  margin-bottom: 0.4rem;
+  padding: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.compose__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.compose__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.1rem;
+}
+
+@media (min-width: 40rem) {
+  .compose__row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.compose__field {
+  min-width: 0;
+}
+
+.compose__input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--email-input-border);
+  border-radius: 0.4rem;
+  background-color: var(--email-input-bg);
+  color: var(--text-dark);
+  font: inherit;
+  font-size: 0.8rem;
+}
+
+.compose__input::placeholder {
+  color: color-mix(in srgb, var(--text-dark) 40%, transparent);
+}
+
+.compose__input:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+
+.compose__textarea {
+  min-height: 9rem;
+  resize: vertical;
+}
+
+.compose__send {
+  display: inline-flex;
+  justify-self: start;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border: 0;
+  border-radius: 0.4rem;
+  background: var(--bg-start-red-button);
+  color: var(--light-blue);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.compose__send:hover,
+.compose__send:focus-visible {
+  transform: translateY(-2px);
+}
+
+.compose__send:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .compose__send {
+    transition: none;
+  }
+
+  .compose__send:hover {
+    transform: none;
+  }
+}

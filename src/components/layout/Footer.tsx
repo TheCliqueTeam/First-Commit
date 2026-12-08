@@ -12,11 +12,10 @@ export default function Footer() {
       <div className="site-footer__links" aria-label="Contact and social links">
         <Link
           className="site-footer__item site-footer__email"
-          to="/"
-          onClick={(event) => event.preventDefault()}
+          to="/email"
         >
           <EmailIcon className="site-footer__icon" />
-          <span>email</span>
+          email
         </Link>
 
         <span className="site-footer__separator" aria-hidden="true">

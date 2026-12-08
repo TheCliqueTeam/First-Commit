@@ -3,26 +3,53 @@
 @import url("./projects/projects-page.css");
 @import url("./homepage/contributors.css");
 @import url("./homepage/starter/starter.css");
-@import url("./homepage/starter/terminal.css");
+@import url("./shared/terminal.css");
 @import url("./shared/grid.css");
 @import url("./layout/notFound.css");
+@import url("./contributors/resume/resumePage.css");
+@import url("./contributors/resume/headerActions.css");
+@import url("./contributors/resume/profileIntroduction.css");
+@import url("./contributors/resume/aboutSection.css");
+@import url("./contributors/resume/experienceSection.css");
+@import url("./contributors/resume/certificatesSection.css");
+@import url("./contributors/resume/devLogsSection.css");
+@import url("./contributors/resume/skillsSection.css");
+@import url("./contributors/resume/educationSection.css");
+@import url("./contributors/resume/projectsSection.css");
+@import url("./contributors/members.css");
+@import url("./ContributorsPage/OurStory.css");
+@import url("./ContributorsPage/contributors-page.css");
+@import url("./EmailPage/email-status.css");
+@import url("./EmailPage/email.css");
+@import url("./EmailPage/compose-form.css");
+@import url("./EmailPage/info-card.css");
+@import url("./EmailPage/status-pill.css");
+@import url("./EmailPage/topic-chip.css");
 
-:root {
+html,
+body,
+#root {
   width: 100%;
   margin: 0;
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
   font-family: 'Lilex Variable', monospace;
   font-weight: 400;
 }
+
+* {
+  box-sizing: border-box;
+}
+
 .app {
-  flex: 1;
-  min-height: 100svh;
+  --site-footer-height: clamp(2.75rem, 4vw, 3.5rem);
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
+  background-color: var(--bg);
 }
-* ,body {
-    margin: 0;
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
 }

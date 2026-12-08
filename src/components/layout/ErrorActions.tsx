@@ -1,12 +1,18 @@
 import { Link } from "react-router-dom";
-export default function ErrorActions(){
+
+type ErrorProps = {
+    link: [string, string];
+    buttonText: [string, string];
+}
+
+export default function ErrorActions({link, buttonText} : ErrorProps){
     return(
         <div className="error-actions">
-            <Link to="/" className="error-button error-button-primary">
-                Back to root
+            <Link to={link[0]} className="error-button error-button-primary">
+                {buttonText[0]}
             </Link>
-            <Link to="/projects" className="error-button error-button-secondary">
-                See our Projects
+            <Link to={link[1]} className="error-button error-button-secondary">
+                {buttonText[1]}
             </Link>
         </div>
     )
