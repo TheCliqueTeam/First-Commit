@@ -1,7 +1,8 @@
-import { RightArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon."; 
-import type { DevlogPagePost } from "../../types/devlogPageTypes"; 
-import { DevlogPageCategoryLabels } from "./devlogPageConstants"; 
-import "../../../../styles/homepage/devlog-page/devlogPageCard.css";
+import { RightArrowIcon } from "../../../assets/icons/arrows/RightArrowsIcon.";
+import type { DevlogPagePost } from "../../home/types/devlogPageTypes";
+import { DevlogPageCategoryLabels } from "../constants/devlogPageConstants";
+import "../../../styles/devlog-page/devlogPageCard.css";
+import { Link } from "react-router-dom";
 
 interface DevlogPageCardProps {
   post: DevlogPagePost;
@@ -29,10 +30,10 @@ export default function DevlogPageCard({ post }: DevlogPageCardProps) {
       <h2 className="devlog-page-card-title">{title}</h2>
       <div className="devlog-page-card-bottom">
         <p className="devlog-page-card-summary">{summary}</p>
-        <a href={`/devlogs/${slug}`} className="devlog-page-card-link">
+        <Link to={`/devlogs/${slug}`} className="devlog-page-card-link">
           Read more
           <RightArrowIcon aria-hidden="true" />
-        </a>
+        </Link>
       </div>
     </article>
   );

@@ -1,4 +1,4 @@
-import DevlogPageSection from "../../features/home/components/devlogs-page/DevlogPageSection";
+import DevlogPageSection from "../../features/devlogs/components/DevlogPageSection";
 export default function DevlogPage() {
     return <DevlogPageSection />;
 }

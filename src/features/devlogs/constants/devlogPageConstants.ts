@@ -1,4 +1,4 @@
-import type { DevlogPageCategory, DevlogPageFilter } from "../../types/devlogPageTypes";
+import type { DevlogPageCategory, DevlogPageFilter } from "../../home/types/devlogPageTypes";
 export const DevlogPageCategoryLabels: Record<DevlogPageCategory, string> = {
     "technical": "Technical",
     "bug-fix": "Bug Fix",

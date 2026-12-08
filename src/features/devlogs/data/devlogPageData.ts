@@ -1,8 +1,8 @@
-import type { DevlogPagePost } from "../../types/devlogPageTypes"; 
-import yasamanImage from "../../../../assets/images/Yasaman.webp"; 
-import elinaImage from "../../../../assets/images/Elina.webp"; 
-import saraImage from "../../../../assets/images/Sara.webp"; 
-import mahsaImage from "../../../../assets/images/Mahsa.webp"; 
+import type { DevlogPagePost } from "../../home/types/devlogPageTypes"; 
+import yasamanImage from "../../../assets/images/Yasaman.webp"; 
+import elinaImage from "../../../assets/images/Elina.webp"; 
+import saraImage from "../../../assets/images/Sara.webp"; 
+import mahsaImage from "../../../assets/images/Mahsa.webp"; 
 
 export const devlogPagePosts: DevlogPagePost[] = [
   {
