@@ -1,5 +1,10 @@
-import { OurStory } from "../../features/contributors";
+import { OurStory, ContributorsMembers } from "../../features/contributors";
 
 export default function ContributorsPage() {
-  return <OurStory />;
+  return (
+    <>
+    <OurStory />
+    <ContributorsMembers/>
+    </>
+  );
 }
