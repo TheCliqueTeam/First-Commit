@@ -5,6 +5,8 @@
 @import url("./shared/grid.css");
 @import url("./ContributorsPage/OurStory.css");
 @import url("./ContributorsPage/contributors-page.css");
+@import url("./EmailPage/email-status.css");
+@import url("./EmailPage/email.css");
 
 :root {
   width: 100%;

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { RightArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon.";
 import { EmailIconFill } from "../../../../assets/icons/social/EmailIcon";
 import type { ReactElement } from "react";
@@ -11,9 +12,9 @@ export default function ContactCard(): ReactElement {
                     <RightArrowIcon className="arrow-chatwoot-icon"/>
 
                 </button>
-                <button className="email-button">Email
+                <Link to="/email" className="email-button">Email
                     <EmailIconFill className="email-icon"/>
-                </button>
+                </Link>
             </div>
         </div>
     )

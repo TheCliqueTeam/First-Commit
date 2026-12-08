@@ -1,0 +1,35 @@
+.compose__send:disabled,
+.compose__send:disabled:hover {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.compose__status {
+  margin: 0;
+  font-size: 0.75rem;
+}
+
+.compose__status:empty {
+  display: none;
+}
+
+.compose__status--sending {
+  color: var(--description);
+}
+
+.compose__status--success {
+  color: var(--dark-teal);
+}
+
+.app[data-theme="dark"] .compose__status--success {
+  color: var(--light-teal);
+}
+
+.compose__status--error {
+  color: var(--red);
+}
+
+.app[data-theme="dark"] .compose__status--error {
+  color: var(--pink);
+}
