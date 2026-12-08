@@ -103,3 +103,26 @@
     animation: none;
   }
 }
+.terminal__window-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.terminal__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.terminal__dot--red {
+  background-color: var(--terminal-dot-red);
+}
+
+.terminal__dot--yellow {
+  background-color: var(--terminal-dot-yellow);
+}
+
+.terminal__dot--green {
+  background-color: var(--terminal-dot-green);
+}
