@@ -1,7 +1,5 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import "../../../../styles/theme.css";
-import "../../../../styles/homepage/devlogs.css";
 import { getDevlogs } from "../../../devlogs/services/devlogService";
 import DevlogCard from "./DevlogCard";
 import { RightLineArrowIcon, RightArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon";

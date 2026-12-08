@@ -9,7 +9,7 @@ import { ResumePage } from "./pages/ContributorsPage/ResumePage";
 import DevlogDetailsPage from "./pages/DevlogsPage/Details/DevlogDetailsPage";
 import DevlogPage from "./features/devlogs/components/DevlogPageSection";
 import NotFound from "./components/layout/NotFound";
-import ContributorsPage from "./pages/ContributorsPage";
+import ContributorsPage from "./pages/ContributorsPage/ContributorsPage";
 
 
 function App() {
@@ -29,7 +29,7 @@ function App() {
           path="/devlogs/:slug"
           element={<DevlogDetailsPage />}
         />
-        <Route path="/devlog-page" element={<DevlogPage />} />
+        <Route path="/devlogs" element={<DevlogPage />} />
           <Route
             path="*"
             element={

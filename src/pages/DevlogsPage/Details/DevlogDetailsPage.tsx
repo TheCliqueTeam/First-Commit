@@ -4,7 +4,6 @@ import Devlogs from "../../../features/home/components/Devlogs/Devlogs";
 import { DevlogDetails } from "../../../features/devlogs/components/DevlogDetails";
 import { getDevlogPageBySlug } from "../../../features/devlogs/services/devlogService";
 import type { DevlogPageData } from "../../../features/devlogs/types/DevlogSummary";
-import "../../../styles/DevlogsPage/devlog-details.css";
 
 type PageState = "loading" | "error" | "not-found" | "ready";
 

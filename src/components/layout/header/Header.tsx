@@ -1,5 +1,4 @@
 import { useLocation } from 'react-router-dom';
-import "../../../styles/layout/header.css";
 import { Logo } from "../../../assets/icons/shared/Logo";
 import { useMediaQuery } from "../../../hooks/useMediaQuery";
 import DesktopNav from "./DesktopNav";

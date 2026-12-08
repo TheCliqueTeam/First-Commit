@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import type { Contributor } from '../types/Contributor';
 
 type MemberCardProps = { contributor: Contributor };
@@ -20,7 +21,7 @@ export default function MemberCard({ contributor }: MemberCardProps) {
       <ul className="member-card__skills" aria-label={contributor.name + ' skills'}>
         {contributor.skills.map((skill) => <li key={skill}>{skill}</li>)}
       </ul>
-      <button className="member-card__resume" type="button">View Resume</button>
+      <Link to={`/contributors/${contributor.id}`} className="member-card__resume" type="button">View Resume</Link>
     </article>
   );
 }

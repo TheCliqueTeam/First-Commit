@@ -1,37 +1,17 @@
 @import url("./theme.css");
-@import url("./projects/cards.css");
-@import url("./projects/projects-page.css");
-@import url("./homepage/contributors.css");
-@import url("./homepage/starter/starter.css");
-@import url("./shared/terminal.css");
-@import url("./shared/grid.css");
-@import url("./layout/notFound.css");
-@import url("./contributors/resume/resumePage.css");
-@import url("./contributors/resume/headerActions.css");
-@import url("./contributors/resume/profileIntroduction.css");
-@import url("./contributors/resume/aboutSection.css");
-@import url("./contributors/resume/experienceSection.css");
-@import url("./contributors/resume/certificatesSection.css");
-@import url("./contributors/resume/devLogsSection.css");
-@import url("./contributors/resume/skillsSection.css");
-@import url("./contributors/resume/educationSection.css");
-@import url("./contributors/resume/projectsSection.css");
-@import url("./contributors/members.css");
-@import url("./ContributorsPage/OurStory.css");
-@import url("./ContributorsPage/contributors-page.css");
-@import url("./EmailPage/email-status.css");
+@import url("./homepage/homepage.css");
+@import url("./shared/shared.css");
+@import url("./layout/layout.css");
 @import url("./EmailPage/email.css");
-@import url("./EmailPage/compose-form.css");
-@import url("./EmailPage/info-card.css");
-@import url("./EmailPage/status-pill.css");
-@import url("./EmailPage/topic-chip.css");
+@import url("./ContributorsPage/contributors.css");
+
 
 html,
 body,
 #root {
   width: 100%;
   margin: 0;
-  font-family: 'Lilex Variable', monospace;
+  font-family: 'Lilex Variable', monospace, Consolas;
   font-weight: 400;
 }
 
