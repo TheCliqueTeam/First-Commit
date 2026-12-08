@@ -1,0 +1,7 @@
+[
+  { "id": 101, "slug": "first-commit", "title": "First Commit", "tag": "Team Portfolio" },
+  { "id": 102, "slug": "info-hiding-shop", "title": "Info Hiding", "tag": "Individual Portfolio" },
+  { "id": 103, "slug": "broken-window-shop", "title": "Broken Window", "tag": "Individual Portfolio" },
+  { "id": 104, "slug": "code-smell-shop", "title": "Code Smell", "tag": "Individual Portfolio" },
+  { "id": 105, "slug": "premature-optimization-shop", "title": "Premature Optimization", "tag": "Individual Portfolio" }
+]
