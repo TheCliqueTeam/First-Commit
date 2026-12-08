@@ -75,6 +75,7 @@ export interface DevLog {
 
 export interface Resume {
   slug: string;
+  availability: string;
   profile: Profile;
   summary: string;
   education: Education[];

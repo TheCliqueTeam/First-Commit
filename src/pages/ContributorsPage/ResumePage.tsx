@@ -51,6 +51,7 @@ export function ResumePage() {
 
   const { resume, loading, error } = useResume(slug);
 
+
   if (loading) {
     return <p className="resume-loading">Loading resume...</p>;
   }
@@ -69,7 +70,8 @@ export function ResumePage() {
   return (
     <div className="grid">
       <main className="resume-page">
-        <HeaderActions resumeFile={resume.resumeFile} />
+        <HeaderActions resumeFile={resume.resumeFile}
+         availability={resume.availability}  />
 
         <ProfileIntroduction
           profile={resume.profile}

@@ -5,9 +5,10 @@ import { DownloadIcon } from "../../../../assets/icons/pages/ContributorsPage/Do
 
 interface HeaderActionsProps {
   resumeFile: string;
+  availability: string;
 }
 
-export function HeaderActions({ resumeFile }: HeaderActionsProps) {
+export function HeaderActions({ resumeFile, availability }: HeaderActionsProps) {
   return (
     <div className="header-actions">
       <Link to="/contributors" className="back-button">
@@ -16,15 +17,25 @@ export function HeaderActions({ resumeFile }: HeaderActionsProps) {
           Back to Contributors
         </span>
       </Link>
+      <div className="header-actions-right">
+        <span
+          className={`availability ${availability.toLowerCase() === "open to work"
+            ? "availability--open"
+            : "availability--closed"
+            }`}
+        >
+          {availability}
+        </span>
+        <a
+          href={resumeFile}
+          download
+          className="download-button"
+        >
+          <span>Download Resume</span>
+          <DownloadIcon className="download-icon" />
+        </a>
+      </div>
 
-      <a
-        href={resumeFile}
-        download
-        className="download-button"
-      >
-        <span>Download Resume</span>
-        <DownloadIcon className="download-icon" />
-      </a>
     </div>
   );
 }

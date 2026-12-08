@@ -61,6 +61,15 @@
 
   --page-title: var(--dark-blue);
   --contributors-name: var(--dark-blue);
+    --availability-open-bg:rgba(59, 151, 151, 0.4);
+  --availability-open-border:#3B9797;
+  --availability-close-bg:rgba(191, 9, 47, 0.3);
+  --availability-close-border:#BF092F;
+  --resume-button-bg:#132440;
+  --resume-button-color:#F1F6F9;
+    --resume-button-bg-hover:#F1F6F9;
+  --resume-button-color-hover:#132440;
+
   --all:#16476A;
   --border-card:var(--dark-blue);
   --description-card: #132440;
@@ -137,6 +146,14 @@
 
   --page-title: var(--blue);
   --contributors-name: var(--light-blue);
+  --availability-open-bg:rgba(59, 151, 151, 0.4);
+  --availability-open-border:#3B9797;
+  --availability-close-bg:rgba(191, 9, 47, 0.3);
+  --availability-close-border:#BF092F;
+  --resume-button-bg:#5AB3E3;
+  --resume-button-color:#05142E;
+     --resume-button-bg-hover:#F1F6F9;
+  --resume-button-color-hover:#132440;
   --border-card:var(--light-blue);
   --description-card: #F1F6F9;
 --filter: #05142E;
