@@ -22,7 +22,7 @@ export default function ProjectFilters(props: ProjectFiltersProps) {
   return (
     <div className="project-filters" role="search" aria-label="Search and filter projects">
       <label className="project-search">
-        <SearchIcon />
+        <SearchIcon width={28} height={28} className='search-icon'/>
         <span className="project-search__label">Search projects by title</span>
         <input type="search" placeholder="Search projects by title..."
           value={props.query} onChange={(event) => props.onQueryChange(event.target.value)} />
