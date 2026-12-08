@@ -15,7 +15,7 @@ function App() {
       <main className="app-main">
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/resume/:slug" element={<ResumePage />} />
+          <Route path="/contributors/:slug" element={<ResumePage />} />
           <Route
             path="*"
             element={
