@@ -5,6 +5,7 @@ import Header from "./components/layout/header/Header";
 import Footer from "./components/layout/Footer";
 import DevlogDetailsPage from "./pages/DevlogsPage/Details/DevlogDetailsPage";
 import DevlogPage from "./features/devlogs/components/DevlogPageSection";
+import NotFound from "./components/layout/NotFound";
 
 
 function App() {
