@@ -4,25 +4,25 @@ import ProjectFilters from '../../features/projects/components/ProjectFilters';
 import ProjectsEmptyState from '../../features/projects/components/ProjectsEmptyState';
 import { projects } from '../../features/projects/projectsData';
 
-const authors = ['Elina', 'Sara', 'Mahsa', 'Yasaman'];
+const authors = ['Eleena', 'Sara', 'Mahsa', 'Yasaman'];
 const skills = ['React', 'TypeScript', 'JavaScript', 'HTML/CSS', 'Next.js'];
 const normalize = (value: string) => value.toLowerCase().replace(/\s/g, '');
 
 export default function ProjectsPage() {
   const [query, setQuery] = useState('');
-  const [author, setAuthor] = useState('');
-  const [skill, setSkill] = useState('');
+  const [selectedAuthors, setSelectedAuthors] = useState<string[]>([]);
+  const [selectedSkills, setSelectedSkills] = useState<string[]>([]);
   const search = query.trim().toLowerCase();
   const filteredProjects = projects.filter((project) =>
     project.name.toLowerCase().includes(search) &&
-    (!author || project.author === author) &&
-    (!skill || project.technologies.some((technology) => normalize(technology) === normalize(skill)))
+    (!selectedAuthors.length || selectedAuthors.includes(project.author)) &&
+    (!selectedSkills.length || selectedSkills.some((skill) => project.technologies.some((technology) => normalize(technology) === normalize(skill))))
   );
 
   function clearFilters() {
     setQuery('');
-    setAuthor('');
-    setSkill('');
+    setSelectedAuthors([]);
+    setSelectedSkills([]);
   }
 
   return (
@@ -36,9 +36,9 @@ export default function ProjectsPage() {
             <p role="status" aria-live="polite">{filteredProjects.length} {filteredProjects.length === 1 ? 'project' : 'projects'} found</p>
           </div>
         </header>
-        <ProjectFilters query={query} author={author} skill={skill}
+        <ProjectFilters query={query} selectedAuthors={selectedAuthors} selectedSkills={selectedSkills}
           authors={authors} skills={skills} onQueryChange={setQuery}
-          onAuthorChange={setAuthor} onSkillChange={setSkill} onClear={clearFilters} />
+          onAuthorsChange={setSelectedAuthors} onSkillsChange={setSelectedSkills} onClear={clearFilters} />
         {filteredProjects.length ? (
           <div className="projects-page__grid">
             {filteredProjects.map((project) => <ProjectCard key={project.id} project={project} />)}

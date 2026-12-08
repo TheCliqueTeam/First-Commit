@@ -38,7 +38,7 @@ export const projects: Project[] = [
     tone: 'blue',
     category: 'Supermarket Platform',
     name: 'Premature Optimization',
-    author: 'Elina',
+    author: 'Eleena',
     description: 'An online Supermarket like snap-market using React.',
     previewUrl: 'https://premature-optimization-shop.vercel.app/',
     technologies: ['React', 'JavaScript', 'HTML/CSS'],
