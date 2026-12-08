@@ -1,0 +1,162 @@
+{
+  "slug": "mahsa-mousavinia",
+  "profile": {
+    "name": "Mahsaossadat Mousavinia",
+    "role": "wordpress developer / Frontend Developer in Training",
+    "email": "mahsamousavi47@gmail.com",
+    "phone": "+989117436194",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/mahsa-mousavinia"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mahsa-mousavinia"
+      },
+      {
+        "label": "Portfolio",
+        "url": "https://mahsa-mousavi47.github.io"
+      }
+    ]
+  },
+  "summary": "Web designer with hands-on experience in WordPress, Elementor, responsive layouts, and website management. Currently developing frontend skills in HTML, CSS, JavaScript, TypeScript, and React through training and practical projects.",
+  "education": [
+    {
+      "institution": "Islamic Azad University, Ramsar Branch",
+      "degree": "B.Sc. in Aerospace Engineering",
+      "startDate": "2012",
+      "endDate": "2015",
+      "description": [
+        "GPA: 17/20",
+        "Thesis: Simulation, sensitivity analysis, and assessment of irreversibilities in a tubular solid oxide fuel cell."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "position": "wordpress developer & Graphic Designer",
+      "organization": "Freelance",
+      "startDate": "2025",
+      "endDate": "Present",
+      "description": [
+        "Design, develop, and customize responsive WordPress websites with a focus on usability and user experience.",
+        "Create digital graphics and visual assets for websites, branding, and marketing materials."
+      ]
+    },
+    {
+      "position": "wordpress developer & Graphic Designer",
+      "organization": "LecoCup, Lecoiran Company",
+      "startDate": "2022",
+      "endDate": "2025",
+      "description": [
+        "Updated and developed WordPress websites.",
+        "Designed graphics.",
+        "Supported event planning, coordination, and operations."
+      ]
+    },
+    {
+      "position": "MATLAB Project Developer",
+      "organization": "Freelance",
+      "startDate": "2019",
+      "endDate": "2022",
+      "description": [
+        "Worked on MATLAB-based software and analytical projects."
+      ]
+    },
+    {
+      "position": "SEO Content Review Specialist",
+      "organization": "RayaMarketing",
+      "startDate": "2019",
+      "endDate": "2021",
+      "description": [
+        "Reviewed web content for quality, structure, and basic SEO requirements."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "MAPS School Website",
+      "subtitle": "Private School Website – Muscat, Oman",
+      "startDate": "Ongoing",
+      "tags": [
+        {
+          "label": "individually",
+          "authors": ["mahsa"]
+        }
+      ]
+    },
+    {
+      "title": "Code smell",
+      "image": "/resumes/project/bad-code.webp",
+      "subtitle": "Supermarket Web Application",
+      "startDate": "Sep 2026",
+      "endDate": "Nov 2026",
+      "tags": [
+        {
+          "label": "individually",
+          "authors": ["mahsa"]
+        }
+      ]
+    },
+    {
+      "title": "First Commit",
+      "image": "/resumes/project/first-commit.webp",
+      "subtitle": "Team project",
+      "startDate": "Dec 2026",
+      "tags": [
+        {
+          "label": "with",
+          "authors": ["sara", "yasaman", "eleena"]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend",
+      "color": "red",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "React"
+      ]
+    },
+    {
+      "name": "Web & Design",
+      "color": "teal",
+      "skills": [
+        "WordPress",
+        "Elementor",
+        "Illustrator",
+        "Photoshop"
+      ]
+    },
+    {
+      "name": "Technical",
+      "color": "blue",
+      "skills": [
+        "MATLAB",
+        "TECPLOT",
+        "LaTeX",
+        "Fortran 90"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Frontend Development Bootcamp",
+      "institute": "Hamrah-e Aval Academy"
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "Intermediate"
+    }
+  ],
+  "devLogs": [],
+  "resumeFile": "/resumes/mahsa-mousavinia.pdf"
+}

@@ -76,7 +76,6 @@
   overflow: hidden;
 }
 
-/* new: text + cursor sit together with no flex gap between them */
 .terminal__typed {
   display: inline-flex;
   align-items: center;

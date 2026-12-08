@@ -3,6 +3,7 @@ import { useThemeStore } from "./hooks/useThemeStore";
 import HomePage from "./pages/HomePage/HomePage";
 import Header from "./components/layout/header/Header";
 import Footer from "./components/layout/Footer";
+import { ResumePage } from "./pages/ContributorsPage/ResumePage";
 import DevlogDetailsPage from "./pages/DevlogsPage/Details/DevlogDetailsPage";
 import DevlogPage from "./features/devlogs/components/DevlogPageSection";
 
@@ -13,15 +14,27 @@ function App() {
   return (
     <div className="app" data-theme={theme}>
       <Header />
-      <Routes>
-        <Route path="/" element={<HomePage />} />
-        <Route
+      <main className="app-main">
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/contributors/:slug" element={<ResumePage />} />
+          <Route
           path="/devlogs/:slug"
           element={<DevlogDetailsPage />}
         />
         <Route path="/devlog-page" element={<DevlogPage />} />
-        <Route path="*" element={<NotFound />} />
-      </Routes>
+          <Route
+            path="*"
+            element={
+              <NotFound
+                page="not found"
+                content="This route doesn't exist in our repository.
+                It may have been rebased, moved, or never committed."
+              />
+            }
+          />
+        </Routes>
+      </main>
       <Footer />
     </div>
   );

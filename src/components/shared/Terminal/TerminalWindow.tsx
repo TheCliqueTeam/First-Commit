@@ -1,7 +1,6 @@
 import type { TerminalLine } from "../../../types/terminal";
 import { TerminalLineView } from "./TerminalLineView";
 import { TerminalTypingPrompt } from "./TerminalTypingPrompt";
-import "../../../../../styles/homepage/starter/terminal.css";
 
 interface TerminalWindowProps {
   title: string;

@@ -1,0 +1,223 @@
+{
+  "slug": "eleena-hozhabri",
+  "profile": {
+    "name": "Eleena Hozhabri",
+    "role": "Front-end Developer",
+    "location": "Tehran, Iran",
+    "email": "hozhabri.elen@gmail.com",
+    "phone": "+989185815018",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/eleena-hozhabri"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/ElinaH83"
+      }
+    ]
+  },
+  "summary": "Computer Engineering student focused on Front-End Development and UI/UX Design. Hands-on experience building web applications using Next.js, React, JavaScript, HTML/CSS, and responsive web development. Experienced in collaborative software projects and working with REST APIs, Git, and modern development tools.",
+  "education": [
+    {
+      "institution": "Sharif University of Technology - Iran",
+      "degree": "Bachelor of Science in Computer Engineering",
+      "startDate": "2022",
+      "endDate": "Present",
+      "description": [
+        "Relevant coursework: Web Programming, Software Engineering, System Analysis and Design, Agile Software Development, Pattern in Software Engineering."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "position": "Frontend Developer Intern",
+      "organization": "Dana Solutions",
+      "type": "On-site",
+      "location": "Tehran, Iran",
+      "startDate": "Sep 2026",
+      "endDate": "Dec 2026",
+      "description": [
+        "Contributed to two company projects by implementing new pages, reusable components, and features based on business requirements and reported issues.",
+        "Explored the architecture and codebase of two company projects to understand their structure, development workflows, and implementation patterns.",
+        "Developed responsive and maintainable user interfaces using React, Next.js, and TypeScript, leveraging Tailwind CSS, TanStack Query, and MapLibre GL.",
+        "Built and enhanced reusable UI components, including data tables, forms, buttons, and input fields.",
+        "Implemented data filtering, search, sorting, pagination, and map-based interactions.",
+        "Worked with Git hooks, Husky, and lint-staged to automate pre-commit checks and maintain code quality."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Form Builder Platform",
+      "image": "/resumes/project/eleena/form-builder.webp",
+      "startDate": "Apr 2025",
+      "endDate": "Jun 2026",
+      "tags": [
+        {
+          "label": "with",
+          "authors": ["group of 7 people"]
+        }
+      ]
+    },
+    {
+      "title": "Lost & Found",
+      "image": "/resumes/project/eleena/lost-found.webp",
+      "subtitle": "University Platform",
+      "startDate": "Dec 2025",
+      "endDate": "Feb 2026",
+      "tags": [
+        {
+          "label": "with",
+          "authors": ["group of 6 people"]
+        }
+      ]
+    },
+    {
+      "title": "Connecta",
+      "image": "/resumes/project/eleena/connecta.webp",
+      "subtitle": "Professional Networking Platform",
+      "startDate": "Dec 2025",
+      "endDate": "Feb 2026",
+      "tags": [
+        {
+          "label": "with",
+          "authors": ["group of 5 people"]
+        }
+      ]
+    },
+    {
+      "title": "Arcadia",
+      "image": "/resumes/project/eleena/arcadia.webp",
+      "subtitle": "Microservice-based Game Marketplace",
+      "startDate": "Jun 2026",
+      "endDate": "Aug 2026",
+      "tags": [
+        {
+          "label": "with",
+          "authors": ["group of 5 people"]
+        }
+      ]
+    },
+    {
+      "title": "Suprino",
+      "image": "/resumes/project/eleena/suprino.webp",
+      "subtitle": "Online Supermarket",
+      "startDate": "Sep 2026",
+      "endDate": "Nov 2026",
+      "tags": [
+        {
+          "label": "individually",
+          "authors": ["eleena"]
+        }
+      ]
+    },
+    {
+      "title": "First Commit",
+      "image": "/resumes/project/first-commit.webp",
+      "subtitle": "Team Portfolio",
+      "startDate": "Dec 2026",
+      "tags": [
+        {
+          "label": "with",
+          "authors": ["sara", "mahsa", "yasaman"]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React.js",
+        "Next.js",
+        "HTML/CSS",
+        "Tailwind CSS",
+        "Responsive Web Design",
+        "REST API"
+      ]
+    },
+    {
+      "name": "Backend",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Python"
+      ]
+    },
+    {
+      "name": "Concepts",
+      "skills": [
+        "Agile Methodology",
+        "Design Patterns",
+        "Microservices"
+      ]
+    },
+    {
+      "name": "Tools",
+      "skills": [
+        "Git",
+        "GitLab",
+        "Docker",
+        "Figma",
+        "Jira",
+        "VS Code",
+        "IntelliJ",
+        "Ant Design",
+        "shadcn/ui",
+        "TanStack Query/Table/Router",
+        "ESLint"
+      ]
+    },
+    {
+      "name": "Soft Skills",
+      "skills": [
+        "Quick Learning",
+        "Teamwork",
+        "Flexibility",
+        "Problem-Solving",
+        "Responsibility"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Java Programming for Complete Beginners",
+      "institute": "Udemy",
+      "date": "Nov 2024",
+      "topics": [
+        "Java",
+        "Spring Boot"
+      ]
+    },
+    {
+      "title": "Frontend Development Bootcamp",
+      "institute": "Hamrah Aval",
+      "startDate": "Sep 2026",
+      "endDate": "Nov 2026",
+      "topics": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "React.js",
+        "Software Architecture"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "B2"
+    }
+  ],
+  "devLogs": [
+    {
+      "title": "Why we use Figma and Github?",
+      "date": "2026-16-09"
+    }
+  ],
+  "resumeFile": "/resumes/eleena-hozhabri.pdf"
+}
