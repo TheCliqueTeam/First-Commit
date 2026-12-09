@@ -1,8 +1,8 @@
 {
   "id": 104,
-  "slug": "More Than Finding Bugs",
+  "slug": "Code review is more than finding bugs",
   "introduction": [
-    "Code reviews are not just about finding mistakes or checking whether the code works. They are an opportunity to understand different approaches, exchange ideas, and learn from other developers."
+    "A look at how github pull requests helped our team share feedback, solve problems, improve code quality, and grow together as developers."
   ],
   "sections": [
     {
@@ -11,7 +11,7 @@
       "During our First Commit project, we used GitHub Pull Requests as a way to share our work and get feedback from other team members. Each contribution could be reviewed by others, who could leave comments, identify potential issues, and suggest improvements before the code was merged.",
       "Whenever we faced a challenge or felt unsure about an implementation, we could ask teammates for help, discuss different solutions, and learn from their experience. These discussions helped us understand the reasoning behind different approaches instead of simply accepting changes without understanding them.",
       "Reviewing each other's work also helped us notice details we might have missed when working alone. Sometimes, a small suggestion or a simple question led us to a better solution.",
-      "What made this process valuable was that feedback became a shared learning opportunity. We were not just checking each other's code; we were helping one another improve, make better decisions, and contribute more confidently to the project."
+      "Wee were not just checking each other's code; we were helping one another improve, make better decisions, and contribute more confidently to the project."
       ],
       "callout": {
         "title": "What we keep learning",
