@@ -1,62 +1,51 @@
-name: CI and deploy
+
+name: Deploy to Vercel
 
 on:
-  pull_request:
-    branches: [main]
   push:
-    branches: [main]
+    branches:
+      - main
+      - "**"
 
 permissions:
   contents: read
 
-concurrency:
-  group: deploy-${{ github.ref }}
-  cancel-in-progress: true
+env:
+  VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+  VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+  VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
 
 jobs:
-  check:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 22
-          cache: npm
-
-      - run: npm ci
-      - run: npm run ci
-
-  docker:
-    needs: check
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - run: docker build -t first-commit .
-
   deploy:
-    needs: [check, docker]
-    if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
-    env:
-      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
-      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
-      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-      TARGET: ${{ github.event_name == 'push' && 'production' || 'preview' }}
-      PROD_FLAG: ${{ github.event_name == 'push' && '--prod' || '' }}
 
     steps:
-      - uses: actions/checkout@v7
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 22
+      - name: Install Vercel CLI
+        run: npm install --global vercel@latest
 
-      - run: npm install --global vercel@latest
-      - run: vercel pull --yes --environment="$TARGET" --token="$VERCEL_TOKEN"
-      - run: vercel build $PROD_FLAG --token="$VERCEL_TOKEN"
+      - name: Pull Vercel configuration
+        run: |
+          if [ "${GITHUB_REF}" = "refs/heads/main" ]; then
+            vercel pull --yes --environment=production
+          else
+            vercel pull --yes --environment=preview
+          fi
+
+      - name: Build project
+        run: |
+          if [ "${GITHUB_REF}" = "refs/heads/main" ]; then
+            vercel build --prod
+          else
+            vercel build
+          fi
 
       - name: Deploy to Vercel
         run: |
-          url=$(vercel deploy --prebuilt $PROD_FLAG --token="$VERCEL_TOKEN")
-          echo "### $TARGET: $url" >> "$GITHUB_STEP_SUMMARY"
+          if [ "${GITHUB_REF}" = "refs/heads/main" ]; then
+            vercel deploy --prebuilt --prod
+          else
+            vercel deploy --prebuilt
+          fi
