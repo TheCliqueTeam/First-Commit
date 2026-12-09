@@ -1,6 +1,6 @@
 import ProjectCard from "../../../ProjectPage/components/ProjectCard";
 import ProjectsHeader from "./ProjectsHeader";
-import { projects } from "../../../ProjectPage/projectsData";
+import { projects } from "./projectsData";
 
 export default function Projects() {
   return (

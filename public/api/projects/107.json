@@ -2,10 +2,10 @@
   "id": 107,
   "slug": "lost-and-found",
   "date": "DEC 2025 - FEB 2026",
-  "tag": "Individual Portfolio",
+  "tag": "Team Project",
   "title": "Lost & Found",
   "description": "A university Lost & Found frontend with an interactive campus map, location-based reporting, search, and category filters.",
-  "image": null,
+  "image": "/resumes/project/eleena/lost-found.webp",
   "siteLink": null,
   "githubLink": "https://github.com/sadsquadteam",
   "problem": "Students need a way to report and find lost items across campus.",
@@ -21,7 +21,7 @@
     },
     {
       "name": "Python",
-      "color": "gray"
+      "color": "blue"
     },
     {
       "name": "Django",
@@ -29,11 +29,11 @@
     },
     {
       "name": "PostgreSQL",
-      "color": "gray"
+      "color": "blue"
     },
     {
       "name": "Docker",
-      "color": "gray"
+      "color": "red"
     },
     {
       "name": "Figma",
@@ -41,7 +41,7 @@
     },
     {
       "name": "Jira",
-      "color": "gray"
+      "color": "blue"
     }
   ],
   "developers": [

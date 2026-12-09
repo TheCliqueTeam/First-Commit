@@ -1,6 +1,7 @@
 import { Route, Routes } from "react-router-dom";
 import { useThemeStore } from "./hooks/useThemeStore";
 import ProjectsPage from "./features/ProjectPage/components/ProjectPage";
+import ProjectPageDetailPage from "./pages/ProjectPage/Detail/ProjectPageDetailPage";
 import HomePage from "./pages/HomePage/HomePage";
 import Header from "./components/layout/header/Header";
 import Footer from "./components/layout/Footer";
@@ -20,6 +21,7 @@ function App() {
       <main className="app-main">
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/projects/:slug" element={<ProjectPageDetailPage />} />
           <Route path="/projects" element={<ProjectsPage />} />
           <Route path="/email" element={<EmailPage />} />
           <Route path="/contributors" element={<ContributorsPage />} />

@@ -30,7 +30,7 @@ export const contributors: Contributor[] = [
     image: eleenaImage,
     tone: 'red',
     workStatus: 'closed',
-    skills: ['HTML/CSS', 'TypeScript', 'JavaScript', 'React'],
+    skills: ['HTML/CSS', 'JS/TS', 'React', 'Next.js'],
   },
   {
     id: 'sara',

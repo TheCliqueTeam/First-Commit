@@ -241,15 +241,18 @@
   font-weight: 700;
   line-height: 1.2;
   cursor: pointer;
+  text-decoration: none;
 }
 
 .contributors-members .member-card__resume:hover {
   background: var(--dark-red);
+  text-decoration: none;
 }
 
 .contributors-members .member-card__resume:focus-visible {
   outline: 2px solid var(--light-teal, var(--teal));
   outline-offset: 4px;
+  text-decoration: none;
 }
 
 /* Responsive Design */
