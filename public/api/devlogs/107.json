@@ -1,0 +1,23 @@
+
+{
+  "id": 107,
+  "slug": "how-we-built-a-custom-404-page-in-react",
+  "introduction": [
+    "Every website needs a way to handle pages that do not exist. When a user visits an invalid URL or tries to open a page that is not available, they should not see a blank screen or a confusing error message. That is why we decided to build a custom 404 page for our First-Commit project."
+  ],
+  "sections": [
+    {
+      "heading": "Building Our Custom 404 Page",
+      "paragraphs": [
+        "At first, creating a 404 page was something new for me. I had not built one before, so I wanted to understand how it works and find a simple way to implement it.",
+        "Since we were using React Router, we could handle unknown routes with a special route using the * path. This allowed us to show our custom Not Found page whenever a URL did not match any of our existing routes and that was very interesting for me.",
+        "We also wanted the page to match the design and style of the rest of our website. Instead of putting everything inside one large component, we divided the page into smaller components. We created separate components for the error content, error badge, and error actions. This made the code easier to read, manage, and update.",
+        "Another important part was giving users a clear way to continue using the website. We added actions that help them leave the error page and return to useful parts of the site. We also kept the error content in a separate file, so updating the messages would be easier without changing the main component."
+      ],
+      "callout": {
+        "title": "What We Learned",
+        "body": "Building this page taught us that even small details can make a difference in user experience. A 404 page is not just an error message. It is also an opportunity to help users understand what happened and guide them back to the website. In the end, creating our own 404 page helped us learn more about React Router, component structure, and user experience. It also reminded us that a good website should handle unexpected situations, not only the pages that work correctly.😊"
+      }
+    }
+  ]
+}

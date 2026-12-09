@@ -1,0 +1,24 @@
+{
+  "id": 105,
+  "slug": "why-we-chose-react-router-instead-of-tanstack-router",
+  "introduction": [
+    "When choosing a routing library for our project, we compared React Router and TanStack Router. Both are good tools and both can help us manage pages and navigation in a React application. However after looking at our project structure, needs, and future plans, we decided to use React Router.Our decision was based not only on technical features but also on our team's experience, learning time, and project deadline."
+  ],
+  "sections": [
+    {
+      "heading": "Why React Router Was the Right Fit for Our Team",
+
+      "paragraphs": [
+        "React Router supports all these needs in a simple and clear way. One of the main reasons for choosing React Router was its simplicity, me myself, had no experience for making a 404 page before so it was my priority to choose the way that i can undrstend it in a short time because of the deadline so i could say since we have a limited time to finish it, we also wanted to choose a tool that would not take too much time to learn and set up.",
+        "On the other hand i figured out our project does not need many advanced routing features right now. In fact we needed something that we could understand quickly and\nReact Router gives us all the features we need without adding unnecessary complexity to our code.",
+        "Another important reason is that React Router is widely used in React projects. There are many tutorials, examples, and learning resources available for it. This makes it easier for all team members to understand the code. Of course we also considered TanStack Router. It offers useful features, especially strong TypeScript support and better tools for working with URL search parameters. These features can be very helpful in larger applications with more complex routing needs. But like i said before we did not need that complexity in our project.",
+        "This does not mean that TanStack Router is a bad choice. It is a powerful library, and its features can be very useful in projects with more complex needs. We simply believe that React Router is a better match for the size, structure, and goals of our current project. React Router also gives us enough flexibility to improve the website later. We can add more pages, nested routes, dynamic routes, and URL-based filters as the project grows."
+      ],
+
+      "callout": {
+        "title": "Final Thoughts",
+        "body": " In the end, we chose React Router because it matches our current project needs, keeps the code simple, and makes development easier for the whole team. Our goal wasn't to choose the tool with the most features, but to choose the tool that works best for our project and I believe that was the best choice for the team."
+      }
+    }
+  ]
+}
