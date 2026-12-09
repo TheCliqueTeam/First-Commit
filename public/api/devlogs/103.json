@@ -1,20 +1,23 @@
 {
   "id": 103,
-  "slug": "learning-through-small-commits",
+  "slug": "in-praise-of-teamwork-the-story-of-the-clique",
   "introduction": [
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu."
+    "When we first started working together as The Clique, we knew we had a frontend project to build. What we didn’t know was how much we would enjoy working with one another."
   ],
   "sections": [
     {
-      "heading": "Making progress",
+      "heading": "More Than a Frontend Project",
       "paragraphs": [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu.",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu.",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu."
+        "From the very beginning, everything felt natural. We could share our opinions, ask questions, and laugh at our own mistakes. Whenever someone got stuck, someone else was there to help.",
+        "Of course, there were bugs, challenges, and moments when things didn’t go as planned. But figuring things out together made even those moments enjoyable.",
+        "I especially want to mention Eleena, who truly shone throughout this experience. She generously shared her knowledge and experience with us so warmly. No matter how many questions we asked, she always answered with patience and kindness. She never made us feel uncomfortable about not knowing something. I’m genuinely grateful for everything she taught us.",
+        "Working together taught us a lot about frontend development, but it also showed us how much more enjoyable work can be when you’re surrounded by good people.",
+        "Looking back, I’m grateful for every conversation, every little joke, every solved bug, and every moment we spent together.",
+        "Wherever our careers take us, I hope we’ll always remember The Clique and those days with a smile."
       ],
       "callout": {
-        "title": "Keep each change focused",
-        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu."
+        "title": "What I’m proudest of",
+        "body": "I’m proud of what we built, but I’m even happier about how we built it."
       }
     }
   ]
