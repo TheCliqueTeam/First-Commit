@@ -3,6 +3,7 @@ import { useParams } from "react-router-dom";
 import { getResume } from "../../features/contributors/api/resume-api";
 import type { Resume } from "../../features/contributors/types/resume-types";
 import { useSlugResource } from "../../hooks/useSlugResource";
+import ResumeSkeleton from "../../features/contributors/components/resume/ResumeSkeleton";
 
 import {
   HeaderActions,
@@ -59,7 +60,7 @@ export function ResumePage() {
   });
 
   if (state.status === "loading") {
-    return <p className="resume-loading">Loading resume...</p>;
+    return <ResumeSkeleton />;
   }
 
   if (state.status === "error") {

@@ -1,6 +1,6 @@
 import type { ReactElement, ReactNode } from "react";
 import Skeleton from "../../../../components/ui/Skeleton/Skeleton";
-import "../../../styles/skeleton/resumeSkeleton.css";
+import "../../../../styles/Skeleton/resumeSkeleton.css";
 
 const counters = [1, 2, 3, 4, 5, 6, 7, 8];
 const socialLinks = [1, 2, 3, 4];

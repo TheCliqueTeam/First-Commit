@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import "./skeleton.css";
+import "../../../styles/Skeleton/Skeleton.css"
 
 type SkeletonProps = {
   variant?: "text" | "rect" | "circle";

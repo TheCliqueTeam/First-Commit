@@ -1,5 +1,7 @@
 import type { ReactElement } from "react";
 import Skeleton from "../../../../components/ui/Skeleton/Skeleton";
+import "../../../../styles/homepage/projectPageDetail/projectPageDetail.css";
+import "../../../../styles/skeleton/projectPageDetailSkeleton.css";
 
 const boxes = [1, 2];
 const tools = [1, 2, 3, 4, 5];
