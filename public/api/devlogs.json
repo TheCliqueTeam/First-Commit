@@ -1,11 +1,11 @@
 [
   {
     "id": 101,
-    "slug": "feature-based-architecture",
+    "slug": "managing-light-and-dark-themes",
     "category": "Technical",
-    "dateTime": "2026-12-06",
-    "title": "Keeping filter state in the URL instead of global stores",
-    "excerpt": "A closer look at keeping filters shareable and predictable through URL state.",
+    "dateTime": "2026-12-09",
+    "title": "How We Managed Light and Dark Themes in React",
+    "excerpt": "A look at how we combined Zustand, persistent state, and CSS variables to build a reusable theme system.",
     "accent": "blue",
     "author": {
       "name": "Eleena Hozhabri",
@@ -49,6 +49,19 @@
     "author": {
       "name": "Yasaman Nasiri",
       "role": "Frontend Developer"
+    }
+  },
+  {
+    "id": 106,
+    "slug": "organizing-frontend-team-workflow",
+    "category": "Technical",
+    "dateTime": "2026-12-09",
+    "title": "How We Divided Tasks in Our Frontend Team",
+    "excerpt": "How we used GitHub and a shared project board to divide responsibilities, track progress, and collaborate.",
+    "accent": "teal",
+    "author": {
+      "name": "Eleena Hozhabri",
+      "role": "Design & Integration"
     }
   }
 ]

@@ -1,0 +1,33 @@
+{
+  "id": 106,
+  "slug": "organizing-frontend-team-workflow",
+  "introduction": [
+    "Building First Commit wasn't a one-person project. We were four frontend bootcamp students working together, each with different ideas and areas of focus. One of the first things we had to figure out was how to divide the work without losing track of what everyone else was doing. We decided to use GitHub for version control and a shared project board to organize our tasks. It wasn't about creating a complicated workflow; we just wanted everyone to know what they were responsible for and how the project was progressing."
+  ],
+  "sections": [
+    {
+      "heading": "Dividing the Work Before Writing Code",
+      "paragraphs": [
+        "We started by breaking the website into smaller features and tasks. This made it easier to distribute responsibilities instead of having everyone work on the same components or trying to build everything at once. Each person could focus on their assigned part while still knowing how it connected to the rest of the website.",
+        "To keep everything visible, we used a shared board to track our tasks and their progress. It gave us a quick overview of what needed to be done, what was already in progress, and what had been completed. We didn't have to rely on scattered messages or remember every task from our discussions.",
+        "Of course, dividing tasks didn't mean we could work completely independently. Sometimes one feature depended on another, or we needed to agree on a shared component or design decision. Having the tasks organized made those conversations easier because we could see where our work overlapped."
+      ],
+      "callout": {
+        "title": "A Shared View of the Project",
+        "body": "The board helped us see the project as a whole, not just as four separate assignments. It made responsibilities clearer and helped us notice unfinished work before it became a last-minute problem."
+      }
+    },
+    {
+      "heading": "Bringing Our Work Together with GitHub",
+      "paragraphs": [
+        "For the code itself, we used a shared GitHub repository. Each contributor could work on their own branch, make changes, and push their progress without directly changing the main branch. This gave us room to develop different features in parallel while keeping the main codebase more stable.",
+        "We also used commits and pull requests to make our changes easier to follow and review. Instead of putting all our work into one big update, we could see what had changed and understand how each feature was introduced. It also helped us catch issues when different parts of the application came together.",
+        "Working this way taught us that collaboration takes a little planning. A task might seem straightforward when you're working on it alone, but in a shared project, naming, folder structure, component interfaces, and timing can affect everyone. We had to communicate, coordinate, and sometimes adjust our plans as the project grew."
+      ],
+      "callout": {
+        "title": "Four Contributors, One Shared Goal",
+        "body": "Our workflow wasn't about making everything perfect from day one. It was about finding a practical way to keep moving, stay aware of each other's progress, and bring individual contributions into one project. GitHub helped us manage the code, and the board helped us manage the work behind it."
+      }
+    }
+  ]
+}

@@ -1,20 +1,54 @@
 {
   "id": 101,
-  "slug": "feature-based-architecture",
+  "slug": "managing-light-and-dark-themes",
   "introduction": [
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu."
+    "One of the things we wanted for First Commit was to let visitors choose between light and dark themes. It sounds like a small feature, but we didn't want to end up managing theme changes separately in different components or passing theme props through the entire application. We decided to use Zustand for shared theme state and CSS variables for the actual styling. This gave us a simple way to keep the appearance consistent across the website."
   ],
   "sections": [
     {
-      "heading": "Why URLSearchParams wins",
+      "heading": "Keeping the Theme State in One Place",
       "paragraphs": [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu.",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu.",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu."
+        "We already knew that the theme would affect almost every part of the website, from the background and text colors to buttons, cards, and icons. So instead of creating separate theme states in different components, we created a small Zustand store that handles the selected theme and the function for switching between them.",
+        "Here is what our store looks like:"
+      ],
+      "codeBlocks": [
+        {
+          "language": "tsx",
+          "code": "import { create } from \"zustand\";\nimport { persist } from \"zustand/middleware\";\n\ntype Theme = \"light\" | \"dark\";\ntype ThemeState = {\n  theme: Theme;\n  toggle: () => void;\n};\n\nexport const useThemeStore = create<ThemeState>()(\n  persist(\n    (set) => ({\n      theme: \"light\",\n      toggle: () =>\n        set((s) => ({\n          theme: s.theme === \"light\" ? \"dark\" : \"light\",\n        })),\n    }),\n    { name: \"first-commit-theme\" },\n  ),\n);"
+        }
+      ],
+      "paragraphsAfterCode": [
+        "There isn't much code here, which is exactly what we wanted. The store starts with light mode, and the toggle function simply checks the current theme and switches to the other one. We also used Zustand's persist middleware, so the selected theme is saved in localStorage. That way, visitors don't have to select their preferred theme again every time they come back."
       ],
       "callout": {
-        "title": "Guardrails we add",
-        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu."
+        "title": "A Small Detail That Makes a Difference",
+        "body": "We used the name first-commit-theme for the persisted state. Keeping the theme in localStorage means the preference survives a page refresh, without us having to build a separate saving mechanism."
+      }
+    },
+    {
+      "heading": "Connecting Zustand to the React App",
+      "paragraphs": [
+        "Having the store was only half of the job. We also needed the rest of the application to know which theme was currently selected. In our App component, we read the theme from Zustand and use it as a data attribute on the main application wrapper."
+      ],
+      "codeBlocks": [
+        {
+          "language": "tsx",
+          "code": "function App() {\n  const theme = useThemeStore((state) => state.theme);\n\n  return (\n    <div className=\"app\" data-theme={theme}>\n      {/* Application content */}\n    </div>\n  );\n}"
+        }
+      ],
+      "paragraphsAfterCode": [
+        "This makes it possible for our CSS to react to the selected theme without adding conditional styling to every component. We defined our color variables in theme.css under .app[data-theme=\"light\"] and .app[data-theme=\"dark\"]. When the theme changes, the active set of variables changes too.",
+        "We also kept the theme toggle itself quite simple. It reads the current theme and the toggle function from the store, then displays a moon or sun icon depending on the current mode. The same component can be used without worrying about how the rest of the application manages its colors."
+      ],
+      "codeBlocks": [
+        {
+          "language": "tsx",
+          "code": "const isDark = useThemeStore((s) => s.theme === \"dark\");\nconst toggle = useThemeStore((s) => s.toggle);\nconst ThemeIcon = isDark ? SunIcon : MoonIcon;\n\nreturn (\n  <button type=\"button\" onClick={toggle}>\n    <ThemeIcon className=\"toggle-icon\" />\n  </button>\n);"
+        }
+      ],
+      "callout": {
+        "title": "What Worked Well for Us",
+        "body": "The best part of this approach is that each piece has one responsibility: Zustand manages the selected theme, React connects it to the application, and CSS variables handle the appearance. We didn't need a complicated theme system, and adding new theme-aware components became much easier."
       }
     }
   ]
