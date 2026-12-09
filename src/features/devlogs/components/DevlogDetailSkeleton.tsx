@@ -1,6 +1,6 @@
 import type { ReactElement } from "react";
 import Skeleton from "../../../components/ui/Skeleton/Skeleton";
-import "../../../styles/skeleton/devlogDetailSkeleton.css";
+import "../../../styles/Skeleton/devlogDetailSkeleton.css";
 
 const introLines = [1, 2, 3];
 const sectionLines = [1, 2, 3, 4];
