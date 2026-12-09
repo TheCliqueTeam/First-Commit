@@ -1,9 +1,24 @@
+import { useState } from "react";
 import { ChatIcon } from "../../../assets/icons/pages/email/ChatIcon";
 import { RightArrowIcon } from "../../../assets/icons/arrows/RightArrowsIcon";
-import { openChatwoot } from "../utils/openChatwoot";
 import InfoCard from "./InfoCard";
 
+const linkedinProfiles = [
+  { name: "Yasaman", url: "https://www.linkedin.com/in/yasaman-nasiripey" },
+  { name: "Sara", url: "https://linkedin.com/in/sara-moradkhani" },
+  { name: "Mahsa", url: "https://linkedin.com/in/mahsa-mousavinia" },
+  { name: "Eleena", url: "https://linkedin.com/in/eleena-hozhabri" },
+];
+
 export default function ChatwootCard() {
+  const [selectedProfile, setSelectedProfile] = useState("");
+
+  const handleMessage = () => {
+    if (!selectedProfile) return;
+
+    window.open(selectedProfile, "_blank", "noopener,noreferrer");
+  };
+
   return (
     <InfoCard
       variant="chat"
@@ -11,20 +26,33 @@ export default function ChatwootCard() {
       labelId="quick-chat-label"
       icon={<ChatIcon className="info-card__icon" />}
     >
-      <h2 className="info-card__heading">Try Chatwoot</h2>
+      <h2 className="info-card__heading">Connect on LinkedIn</h2>
       <p className="info-card__text">
-        Have a quick question about a repo
-        <br />
-        or want to brainstorm in real time?
+        Want to talk in a professional environment? Choose a contributor!
       </p>
 
       <div className="info-card__actions">
+        <select
+          className="info-button info-button--light"
+          value={selectedProfile}
+          onChange={(e) => setSelectedProfile(e.target.value)}
+          aria-label="Choose a contributor"
+        >
+          <option value="">Choose a contributor</option>
+          {linkedinProfiles.map((profile) => (
+            <option key={profile.name} value={profile.url}>
+              {profile.name}
+            </option>
+          ))}
+        </select>
+
         <button
           className="info-button info-button--light"
           type="button"
-          onClick={openChatwoot}
+          onClick={handleMessage}
+          disabled={!selectedProfile}
         >
-          Start Live Chat
+          Message
           <RightArrowIcon width={12} height={12} aria-hidden="true" />
         </button>
       </div>
