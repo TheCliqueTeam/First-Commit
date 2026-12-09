@@ -4,6 +4,6 @@
   width: 100%;
   max-width: 90rem;
   margin-inline: auto;
-  padding: clamp(7rem, 7vw, 8rem) clamp(1rem, 4vw, 3.75rem) 1.5rem;
+  padding: clamp(3rem, 3vw, 5rem) clamp(1rem, 4vw, 3.75rem) 1.5rem;
   gap: clamp(1.25rem, 2vw, 2rem);
 }

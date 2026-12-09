@@ -24,18 +24,6 @@
   margin-bottom: clamp(1rem, 1.4vw, 1.25rem);
 }
 
-.devlogs__eyebrow,
-.devlogs__description,
-.devlogs__heading,
-.devlogs__card-meta,
-.devlogs__card-title,
-.devlogs__card-excerpt,
-.devlogs__author,
-.devlogs__article-link,
-.devlogs__see-all {
-  font-family: var(--mono);
-}
-
 .devlogs__eyebrow {
   margin: 0 0 0.25rem;
   color: var(--teal);

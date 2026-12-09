@@ -5,7 +5,7 @@
   max-width: 1440px;
   min-height: 100vh;
   margin: 0 auto;
-  padding: 120px 4.2% 48px;
+  padding: 80px 4.2% 48px;
   display: flex;
   flex-direction: column;
   gap: 54px;
@@ -30,10 +30,9 @@
   align-items: center;
   gap: 8px;
   margin: 0;
-  font-family: "Lilex", monospace;
   font-size: 16px;
   line-height: 21px;
-  color: var(--light-teal);
+  color: var(--header-link-hover);
 }
 
 .devlog-page-title-dot {
@@ -46,7 +45,6 @@
 
 .devlog-page-title-heading {
   margin: 0;
-  font-family: "Lilex", monospace;
   font-size: 32px;
   line-height: 42px;
   font-weight: 700;
@@ -55,7 +53,6 @@
 
 .devlog-page-title-description {
   margin: 0;
-  font-family: "Lilex", monospace;
   font-size: 16px;
   line-height: 21px;
   color: var(--description);
@@ -76,7 +73,6 @@
   border-radius: 30px;
   background: var(--teal);
   color: var(--light-cream);
-  font-family: "Lilex", monospace;
   font-size: 12px;
   line-height: 1.4;
   cursor: pointer;
@@ -107,7 +103,6 @@
   padding: 32px;
   text-align: center;
   color: var(--description);
-  font-family: "Lilex", monospace;
 }
 
 .devlog-page-filter-all {

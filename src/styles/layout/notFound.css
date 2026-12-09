@@ -12,7 +12,6 @@
   color: var(--red);
 }
 .error-badge-text {
-  font-family: "Lilex", monospace;
   font-weight: 500;
   color: var(--dark-red);
   margin: 0;
@@ -25,7 +24,6 @@
 }
 .error-title {
   margin: 0;
-  font-family: "Lilex", monospace;
   font-style: normal;
   font-weight: 700;
   font-size: 38px;
@@ -39,7 +37,6 @@
 }
 .error-description {
   width: 499px;
-  font-family: "Lilex", monospace;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
@@ -57,9 +54,8 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 20px 32px;
+  padding: 16px 24px;
   border-radius: 16px;
-  font-family: "Lilex", monospace;
   font-weight: 500;
   font-size: 20px;
   line-height: 26px;
@@ -92,7 +88,7 @@
   grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: 64px;
-  padding: clamp(6.95rem, 7vw, 13rem) clamp(1.25rem, 4vw, 4rem);
+  padding: clamp(7.96rem, 7vw, 15rem) clamp(1.25rem, 4vw, 4rem);
   background-image:inherit;
   background-size: 60px 60px;
   overflow: hidden;

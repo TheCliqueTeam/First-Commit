@@ -1,7 +1,6 @@
 import { RightArrowIcon } from "../../../assets/icons/arrows/RightArrowsIcon";
 import type { DevlogPagePost } from "../../home/types/devlogPageTypes";
 import { DevlogPageCategoryLabels } from "../constants/devlogPageConstants";
-import "../../../styles/devlog-page/devlogPageCard.css";
 import { Link } from "react-router-dom";
 
 interface DevlogPageCardProps {

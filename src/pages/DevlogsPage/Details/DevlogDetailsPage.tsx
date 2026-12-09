@@ -1,53 +1,23 @@
-import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
+
 import Devlogs from "../../../features/home/components/Devlogs/Devlogs";
 import { DevlogDetails } from "../../../features/devlogs/components/DevlogDetails";
 import { getDevlogPageBySlug } from "../../../features/devlogs/services/devlogService";
 import type { DevlogPageData } from "../../../features/devlogs/types/DevlogSummary";
-import "../../../styles/DevlogsPage/devlog-details.css";
 
-type PageState = "loading" | "error" | "not-found" | "ready";
+import NotFound from "../../../components/layout/NotFound";
+import { ErrorPage } from "../../../components/layout/Error";
+import { useSlugResource } from "../../../hooks/useSlugResource";
+
 
 export default function DevlogDetailsPage() {
-  const { slug } = useParams();
-  const [pageData, setPageData] = useState<DevlogPageData | null>(null);
-  const [pageState, setPageState] = useState<PageState>("loading");
+  const { slug = "" } = useParams();
 
-  useEffect(() => {
-    const controller = new AbortController();
+  const state = useSlugResource<DevlogPageData>(slug, getDevlogPageBySlug, {
+    errorMessage: "Could not load this article. Please try again.",
+  });
 
-    if (!slug) {
-      setPageState("not-found");
-      return () => controller.abort();
-    }
-
-    setPageData(null);
-    setPageState("loading");
-
-    void getDevlogPageBySlug(slug, controller.signal)
-      .then((result) => {
-        if (controller.signal.aborted) {
-          return;
-        }
-
-        if (!result) {
-          setPageState("not-found");
-          return;
-        }
-
-        setPageData(result);
-        setPageState("ready");
-      })
-      .catch(() => {
-        if (!controller.signal.aborted) {
-          setPageState("error");
-        }
-      });
-
-    return () => controller.abort();
-  }, [slug]);
-
-  if (pageState === "loading") {
+  if (state.status === "loading") {
     return (
       <main className="devlogs-page">
         <p role="status">Loading article…</p>
@@ -55,27 +25,28 @@ export default function DevlogDetailsPage() {
     );
   }
 
-  if (pageState === "error") {
-    return (
-      <main className="devlogs-page">
-        <p role="alert">Could not load this article. Please try again.</p>
-      </main>
-    );
+  if (state.status === "error") {
+    return <ErrorPage/>;
   }
 
-  if (pageState === "not-found" || !pageData) {
+  if (state.status === "not-found") {
     return (
-      <main className="devlogs-page">
-        <p role="status">Devlog not found.</p>
-      </main>
+      <NotFound
+        title="Devlog"
+        content="This devlog does not exist."
+        buttons={[
+          { link: "/Devlogs", text: "See other Devlogs", variant: "secondary" },
+        ]}
+      />
     );
   }
 
   return (
     <main className="devlogs-page">
-      <DevlogDetails devlog={pageData.article} />
+      <DevlogDetails devlog={state.data.article} />
+
       <Devlogs
-        items={pageData.relatedDevlogs}
+        items={state.data.relatedDevlogs}
         heading="Other Devlogs"
         showIntro={false}
         variant="related"

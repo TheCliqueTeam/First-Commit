@@ -1,6 +1,18 @@
 .home-projects {
-  max-width: 1280px;
   margin-inline: auto;
+  color: var(--text-dark);
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1440px;
+  padding: 64px 60px;
+  font-family: "Lilex", Consolas, monospace;
+  letter-spacing: normal;
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 46px 46px;
+  border-block: 1px solid var(--grid);
 }
 .home-projects .projects-section-heading {
   display: flex;
@@ -64,9 +76,6 @@
   gap: 26px 24px;
 }
 @media (max-width: 750px) {
-  .home-projects {
-    max-width: 580px;
-  }
   .home-projects .projects-grid {
     grid-template-columns: 1fr;
   }
@@ -103,12 +112,6 @@
   }
 }
 
-.home-projects {
-  color: var(--text-dark);
-}
-[data-theme="dark"] .home-projects {
-  color: var(--text-light);
-}
 
 .home-projects .project-card {
   --card-header: var(--dark-blue);
@@ -333,7 +336,6 @@
   width: 100%;
   max-width: 1440px;
   padding: 64px 60px;
-  font-family: "Lilex", Consolas, monospace;
   letter-spacing: normal;
   background-color: var(--bg);
   background-image:
@@ -347,16 +349,12 @@
 .home-projects *::after {
   box-sizing: border-box;
 }
-[data-theme="dark"] .home-projects {
-  background-color: var(--dark-blue);
-}
 .home-projects .projects-section-heading h2 {
-  font-family: inherit;
   font-weight: 700;
   letter-spacing: normal;
 }
 .home-projects .see-all-button {
-  font-family: inherit;
+  text-decoration: none;
   border: 0;
   cursor: pointer;
 }

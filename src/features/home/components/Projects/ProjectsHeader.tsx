@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { RightLineArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon";
 
 export default function ProjectsHeader() {
@@ -10,10 +11,10 @@ export default function ProjectsHeader() {
           A glimpse into what each of us builds along the way.
         </p>
       </div>
-      <button className="see-all-button" type="button">
+      <Link className="see-all-button" to="/projects">
         See all
         <RightLineArrowIcon className="arrow-icon"/>
-      </button>
+      </Link>
     </div>
   );
 }

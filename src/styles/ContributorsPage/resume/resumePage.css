@@ -20,7 +20,6 @@
   --rp-experience-border: var(--red);
   --rp-skill-border: var(--dark-blue);
 
-  font-family: inherit;
   color: var(--text-dark);
   --rp-position: var(--teal);
   --rp-description: color-mix(in srgb, var(--dark-blue) 50%, transparent);

@@ -7,7 +7,6 @@
   padding: 44px 60px 48px;
   background: var(--bg);
   color: var(--text-dark);
-  font-family: 'Lilex Variable', monospace;
 }
 
 .contributors-members *,
@@ -46,7 +45,6 @@
   border-radius: 50px;
   background: transparent;
   color: var(--text-dark);
-  font-family: inherit;
   font-size: 13px;
   line-height: 1.2;
   cursor: pointer;

@@ -1,6 +1,6 @@
-import type { Project } from '../../types/Project';
+import type { Project } from '../types/Project';
 import ProjectPreview from './ProjectPreview';
-import { RightLineArrowIcon } from '../../../../assets/icons/arrows/RightArrowsIcon';
+import { RightLineArrowIcon } from '../../../assets/icons/arrows/RightArrowsIcon';
 type ProjectCardProps = { project: Project };
 export default function ProjectCard({ project }: ProjectCardProps) {
   return (

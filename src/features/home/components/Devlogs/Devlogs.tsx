@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import "../../../../styles/theme.css";
-import "../../../../styles/homepage/devlogs.css";
 import { getDevlogs } from "../../../devlogs/services/devlogService";
 import DevlogCard from "./DevlogCard";
-import { RightLineArrowIcon, RightArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon";
+import {
+  RightLineArrowIcon,
+  RightArrowIcon,
+} from "../../../../assets/icons/arrows/RightArrowsIcon";
 import type { DevlogItem } from "../../types/Devlog";
 type LoadState = "loading" | "error" | "ready";
 
@@ -23,33 +24,29 @@ export default function Devlogs({
 }: DevlogsProps) {
   const viewportRef = useRef<HTMLDivElement>(null);
   const [apiItems, setApiItems] = useState<DevlogItem[]>([]);
-  const [loadState, setLoadState] = useState<LoadState>(
-    items === undefined ? "loading" : "ready",
-  );
+  const [apiLoadState, setApiLoadState] = useState<LoadState>("loading");
+
+  const loadState: LoadState = items !== undefined ? "ready" : apiLoadState;
   const [canGoPrevious, setCanGoPrevious] = useState(false);
   const [canGoNext, setCanGoNext] = useState(true);
   const carouselItems = items ?? apiItems;
   const slideCount = carouselItems.length + 1;
 
   useEffect(() => {
-    if (items !== undefined) {
-      setLoadState("ready");
-      return;
-    }
+    if (items !== undefined) return;
 
     const controller = new AbortController();
-    setLoadState("loading");
 
     void getDevlogs(controller.signal)
       .then((devlogs) => {
         if (!controller.signal.aborted) {
           setApiItems(devlogs);
-          setLoadState("ready");
+          setApiLoadState("ready");
         }
       })
       .catch(() => {
         if (!controller.signal.aborted) {
-          setLoadState("error");
+          setApiLoadState("error");
         }
       });
 
