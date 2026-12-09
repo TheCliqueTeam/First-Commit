@@ -1,14 +1,14 @@
 import { useState } from 'react';
-import ProjectCard from '../../features/projects/components/ProjectCard';
-import ProjectFilters from '../../features/projects/components/ProjectFilters';
-import ProjectsEmptyState from '../../features/projects/components/ProjectsEmptyState';
-import { projects } from '../../features/projects/projectsData';
+import ProjectCard from './ProjectCard';
+import ProjectFilters from './ProjectFilters';
+import ProjectsEmptyState from './ProjectsEmptyState';
+import { projects } from '../projectsData';
 
 const authors = ['Eleena', 'Sara', 'Mahsa', 'Yasaman'];
 const skills = ['React', 'TypeScript', 'JavaScript', 'HTML/CSS', 'Next.js'];
 const normalize = (value: string) => value.toLowerCase().replace(/\s/g, '');
 
-export default function ProjectsPage() {
+export default function ProjectPage() {
   const [query, setQuery] = useState('');
   const [selectedAuthors, setSelectedAuthors] = useState<string[]>([]);
   const [selectedSkills, setSelectedSkills] = useState<string[]>([]);

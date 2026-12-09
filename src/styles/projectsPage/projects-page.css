@@ -15,7 +15,7 @@
 .projects-page__content {
   max-width: 1440px;
   margin-inline: auto;
-  padding: 160px 60px 72px;
+  padding: 50px 60px 72px;
 }
 .projects-page__command {
   font-size: 14px;
@@ -183,10 +183,15 @@
 .projects-empty__icon {
   display: grid;
   place-items: center;
-  width: 56px;
-  height: 56px;
-  margin: 0 auto 20px;
+  margin: 0 auto;
+  color: var(--red);
+  border: 1px solid var(--red);
+  background-color: var(--tag-red);
+  border-radius: 50px;
+  width: 32px;
+  height: 32px;
 }
+
 .projects-empty .projects-empty__code {
   color: var(--pink, var(--red));
   font-size: 11px;
@@ -238,6 +243,11 @@
 .projects-empty__actions button:hover {
   text-decoration: underline;
 }
+
+.search-icon{
+  color: var(--red);
+}
+
 @media (max-width: 1100px) {
   .projects-page__content {
     padding: 140px 32px 48px;

@@ -1,6 +1,6 @@
 import { Route, Routes } from "react-router-dom";
 import { useThemeStore } from "./hooks/useThemeStore";
-import ProjectsPage from "./pages/ProjectsPage/ProjectsPage";
+import ProjectsPage from "./features/ProjectPage/components/ProjectPage";
 import HomePage from "./pages/HomePage/HomePage";
 import Header from "./components/layout/header/Header";
 import Footer from "./components/layout/Footer";
