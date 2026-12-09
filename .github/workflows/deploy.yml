@@ -1,40 +1,62 @@
-name: First-Commit Pipeline
+name: CI and deploy
 
 on:
-  push:
-    branches:
-      - "**"
   pull_request:
-    branches:
-      - main
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   check:
-    name: check
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
 
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Run checks
-        run: npm run ci
+      - run: npm ci
+      - run: npm run ci
 
   docker:
-    name: docker
     needs: check
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+      - run: docker build -t first-commit .
 
-      - name: Build Docker image
-        run: docker build -t first-commit .
+  deploy:
+    needs: [check, docker]
+    if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    env:
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      TARGET: ${{ github.event_name == 'push' && 'production' || 'preview' }}
+      PROD_FLAG: ${{ github.event_name == 'push' && '--prod' || '' }}
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - run: npm install --global vercel@latest
+      - run: vercel pull --yes --environment="$TARGET" --token="$VERCEL_TOKEN"
+      - run: vercel build $PROD_FLAG --token="$VERCEL_TOKEN"
+
+      - name: Deploy to Vercel
+        run: |
+          url=$(vercel deploy --prebuilt $PROD_FLAG --token="$VERCEL_TOKEN")
+          echo "### $TARGET: $url" >> "$GITHUB_STEP_SUMMARY"
