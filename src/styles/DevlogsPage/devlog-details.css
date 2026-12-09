@@ -1,7 +1,7 @@
 .devlogs-page {
   box-sizing: border-box;
   width: 100%;
-  padding: clamp(0.5rem, 1vw, 2rem) clamp(1rem, 5vw, 4rem);
+  padding: clamp(0.5rem, 1vw, 1rem) clamp(0.5rem, 3vw, 3rem);
   background-image: inherit;
   background-size: 60px 60px;
 }
@@ -11,6 +11,7 @@
   justify-items: center;
   gap: 1.5rem;
   width: 100%;
+  min-width: 0;
 }
 
 .devlog-details__back,
@@ -18,7 +19,8 @@
   width: calc(
     100% - var(--devlogs-inline-padding) - var(--devlogs-inline-padding)
   );
-  max-width: none;
+  max-width: 72rem;
+  min-width: 0;
 }
 
 .devlog-details__back {
@@ -55,6 +57,8 @@
 
 .devlog-details__article {
   box-sizing: border-box;
+  min-width: 0;
+  overflow-wrap: anywhere;
   padding: clamp(1.25rem, 3vw, 2rem);
   color: var(--text-dark);
   background: #fff9f4;
@@ -125,6 +129,8 @@
 }
 
 .devlog-details__content {
+  min-width: 0;
+  max-width: 100%;
   color: var(--description);
   line-height: 1.65;
 }
@@ -135,6 +141,10 @@
 
 .devlog-details__content > p {
   margin: 0 0 1rem;
+}
+
+.devlog-details__section {
+  min-width: 0;
 }
 
 .devlog-details__section h2 {
@@ -169,7 +179,10 @@
 }
 
 .devlog-details__code-window {
+  box-sizing: border-box;
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
   margin: 1.25rem 0 1.5rem;
   overflow: hidden;
 
@@ -231,8 +244,11 @@
 }
 
 .devlog-details__code {
+  display: block;
   box-sizing: border-box;
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
   max-height: 32rem;
   margin: 0;
   padding: 1.25rem;
@@ -296,5 +312,36 @@
 
   .devlog-details__code-header {
     padding: 0.6rem 0.8rem;
+  }
+}
+
+/* Keep long code lines scrollable inside their own window on narrow screens. */
+.devlog-details__code {
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+}
+
+@media (max-width: 40rem) {
+  .devlogs-page {
+    padding-inline: 1rem;
+  }
+
+  .devlog-details,
+  .devlog-details__article,
+  .devlog-details__content,
+  .devlog-details__section {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .devlog-details__back,
+  .devlog-details__article {
+    width: 100%;
+  }
+
+  .devlog-details__code {
+    padding: 0.75rem;
+    font-size: 0.68rem;
+    line-height: 1.65;
   }
 }
