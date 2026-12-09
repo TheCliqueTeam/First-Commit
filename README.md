@@ -1,385 +1,138 @@
-# ساختار پروژه (Project Structure)
+# First Commit | پورتفولیوی تیم The Clique
 
-در این پروژه از معماری **Feature-Based Architecture** استفاده می‌کنیم. هدف این معماری، تقسیم کدها بر اساس قابلیت‌ها و بخش‌های مختلف پروژه است تا توسعه، نگهداری و گسترش پروژه ساده‌تر باشد.
+**First Commit** پورتفولیوی آنلاین تیم The Clique است. این وب‌سایت اعضای تیم و رزومه‌ی آن‌ها را معرفی می‌کند و پروژه‌ها و نوشته‌های فنی را به نمایش می‌گذارد.
+- **وب‌سایت:** https://the-clique-first-commit.vercel.app/
+- **فیگما:** https://www.figma.com/design/s5s9E6X5eFdya9Jhp8k1ge/First-Commit?node-id=0-1&t=M850sbCs8tJbIy0q-1
+- **گروه گیت‌هاب:** https://github.com/TheCliqueTeam
+- **مخزن گیت‌هاب:** https://github.com/TheCliqueTeam/First-Commit
+- **پروژه‌های گیت‌هاب:** https://github.com/orgs/TheCliqueTeam/projects
+- **ایمیل تیم:** theclique.firstcommit@gmail.com
+- **فناوری‌ها و ابزارها:** React، TypeScript، Vite، React Router، CSS، Git، GitHub، Docker و GitHub Actions
+## معرفی تیم 
 
-هر توسعه‌دهنده باید فایل‌ها و کامپوننت‌های مربوط به هر بخش را در پوشه مشخص‌شده قرار دهد و از قرار دادن کدهای نامرتبط در پوشه‌های عمومی خودداری کند.
+- الینا هژبری
+- مهسا موسوی نیا
+- یاسمن نصیری پی
+- سارا مرادخانی
 
-## ساختار کلی پروژه
 
-```text
-src/
-│
-├── pages/
-│   ├── HomePage/
-│   │   └── index.tsx
-│   ├── ContributorsPage/
-│   │   └── index.tsx
-│   ├── ProjectsPage/
-│   │   ├── index.tsx
-│   │   └── Details/
-│   │       └── index.tsx
-│   └── DevlogsPage/
-│       ├── index.tsx
-│       └── Details/
-│           └── index.tsx
-│
-├── features/
-│   ├── home/
-│   │   ├── components/
-│   │   │   ├── Starter/
-│   │   │   ├── Contributors/
-│   │   │   ├── Projects/
-│   │   │   └── Devlogs/
-│   │   ├── hooks/
-│   │   ├── services/
-│   │   ├── types/
-│   │   └── index.ts
-│   │
-│   ├── contributors/
-│   │   ├── components/
-│   │   ├── hooks/
-│   │   ├── services/
-│   │   ├── types/
-│   │   └── index.ts
-│   │
-│   ├── projects/
-│   │   ├── components/
-│   │   ├── hooks/
-│   │   ├── services/
-│   │   ├── types/
-│   │   └── index.ts
-│   │
-│   └── devlogs/
-│       ├── components/
-│       ├── hooks/
-│       ├── services/
-│       ├── types/
-│       └── index.ts
-│
-├── components/
-│   ├── ui/
-│   ├── layout/
-│   └── shared/
-│
-├── hooks/
-├── lib/
-├── assets/
-│   ├── images/
-│   └── icons/
-│
-├── styles/
-│   ├── theme.css
-│   ├── globals.css
-│   ├── style.css
-│   ├── layout/
-│   │   ├── header.css
-│   │   ├── main.css
-│   │   └── footer.css
-│   └── homepage/
-│       ├── starter.css
-│       ├── contributors.css
-│       ├── projects.css
-│       └── devlogs.css
-│  
-├── types/
-│
-├── App.tsx
-└── main.tsx
+## اجرا در محیط توسعه
+
+پیش‌نیاز: نصب Node.js و npm.
+
+```bash
+git clone https://github.com/TheCliqueTeam/First-Commit.git
+cd First-Commit
+npm install
+npm run dev
 ```
 
----
+آدرس محلی اجراشده را در خروجی Vite ببینید؛ معمولاً `http://localhost:5173` است.
 
-## ۱. پوشه pages/
+برای ساخت نسخه‌ی نهایی و پیش‌نمایش آن:
 
-این پوشه شامل کامپوننت‌های اصلی صفحات پروژه است. هر صفحه‌ای که مسیر (Route) مستقلی در برنامه دارد، باید در این پوشه قرار بگیرد.
-
-**وظایف:**
-- مشخص کردن ساختار کلی هر صفحه
-- کنار هم قرار دادن کامپوننت‌ها و بخش‌های موردنیاز صفحه
-- مدیریت محتوای سطح صفحه
-
-**نکته:** منطق اصلی هر قابلیت و کامپوننت‌های داخلی آن نباید مستقیما در این پوشه پیاده‌سازی شوند. این مسئولیت بر عهده پوشه features است.
-
-مثال:
-
-<div dir='rtl' align='right'>
-
-- ‏ `HomePage`: صفحه اصلی
-- ‏ `ContributorsPage`: صفحه نمایش تمام اعضای تیم
-- ‏ `ContributorsPage/Members`: صفحه نمایش هر عضو تیم
-- ‏ `ProjectsPage`: صفحه نمایش پروژه‌ها
-- ‏ `ProjectsPage/Details`: صفحه جزئیات یک پروژه
-- ‏ `DevlogsPage`: صفحه نمایش مطالب وبلاگ
-- ‏ `DevlogsPage/Details`: صفحه نمایش جزئیات یک مطلب
-
-</div>
-
----
-
-## ۲. پوشه features/
-
-این پوشه بخش اصلی معماری پروژه است. هر Feature نشان‌دهنده یک قابلیت یا حوزه مستقل از پروژه است.
-
-هر Feature باید کدها و کامپوننت‌های مرتبط با خودش را نگهداری کند.
-
-### ۲.۱. ‏ home/
-
-مخصوص کامپوننت‌هایی است که فقط در صفحه اصلی استفاده می‌شوند.
-
-```text
-home/
-├── components/
-│   ├── Starter/
-│   ├── Contributors/
-│   ├── Projects/
-│   └── Devlogs/
-└── index.ts
+```bash
+npm run build
+npm run preview
 ```
 
-هر یک از این پوشه‌ها شامل کامپوننت‌های مربوط به همان بخش از صفحه اصلی است.
-
-<div dir='rtl' align='right'>
-
-- ‏ **Starter:** بخش معرفی اولیه پروژه، عنوان، توضیحات و دکمه‌ها
-- ‏ **Contributors:** بخش معرفی اعضای تیم در صفحه اصلی
-- ‏ **Projects:** بخش نمایش خلاصه و پیش‌نمایش پروژه‌ها
-- ‏ **Devlogs:** بخش نمایش آخرین مطالب وبلاگ
-
-</div>
-
-فایل `index.ts` برای Export کردن کامپوننت‌های اصلی این Feature استفاده می‌شود.
-
-**توجه:** این بخش‌ها فقط نسخه نمایشی و خلاصه‌ای از محتوای صفحه اصلی هستند. کامپوننت‌ها و قابلیت‌های اصلی هر حوزه باید در Feature مربوط به خودشان قرار بگیرند.
-
-### ۲.۲. ‏ contributors/
-
-شامل تمام کامپوننت‌ها، منطق و فایل‌های مرتبط با اعضای تیم است.
-
-| کاربرد | پوشه |
-|---:|---:|
-| Members Code | components/ |
-| هوک‌های اختصاصی مرتبط با اعضا | hooks/ |
-| توابع ارتباط با API و دریافت اطلاعات اعضا | services/ |
-| کد Interfaceها و Typeهای مربوط به اعضا | types/ |
-| برای Export کردن بخش‌های موردنیاز Feature | index.ts |
-
-### ۲.۳. ‏ projects/
-
-تمام قابلیت‌ها و کامپوننت‌های مرتبط با پروژه‌ها در این پوشه قرار می‌گیرند.
-
-| کاربرد | پوشه |
-|---:|---:|
-| Project Codes | components/ |
-| هوک‌های مرتبط با مدیریت و دریافت پروژه‌ها | hooks/ |
-| توابع ارتباط با API و دریافت اطلاعات پروژه‌ها | services/ |
-| کد Typeها و Interfaceهای مربوط به پروژه‌ها | types/ |
-| برای Export کردن بخش‌های موردنیاز Feature | index.ts |
-
-### ۲.۴. ‏ devlogs/
-
-تمام قابلیت‌ها و کامپوننت‌های مربوط به وبلاگ و مطالب فنی پروژه در این پوشه قرار می‌گیرند.
-
-| کاربرد | پوشه |
-|---:|---:|
-| Devlog codes | components/ |
-| هوک‌های اختصاصی مطالب وبلاگ | hooks/ |
-| توابع ارتباط با API و دریافت مطالب | services/ |
-| کد Typeها و Interfaceهای مربوط به مطالب | types/ |
-| برای Export کردن بخش‌های موردنیاز Feature | index.ts |
----
-
-## ۳. پوشه components/
-
-این پوشه شامل کامپوننت‌هایی است که در بخش‌های مختلف پروژه قابل استفاده مجدد هستند و به یک Feature خاص وابستگی ندارند.
-
-### ۳.۱. ‏ui/
-
-شامل کامپوننت‌های کوچک و عمومی رابط کاربری است.
-
-مثال:
-- Button
-- Input
-- Badge
-- Modal
-- Avatar
-- Tooltip
-- Card
-
-این کامپوننت‌ها نباید منطق اختصاصی مربوط به پروژه‌ها، اعضا یا وبلاگ داشته باشند.
-
-### ۳.۲. ‏ layout/
-
-شامل کامپوننت‌هایی است که ساختار کلی و چارچوب صفحات را تشکیل می‌دهند.
-
-مثال:
-- Header
-- Footer
-- MainLayout
-
-### ۳.۳. ‏ shared/
-
-شامل کامپوننت‌های قابل استفاده مجدد است که نسبت به کامپوننت‌های ui سطح بالاتری دارند و به Feature خاصی وابسته نیستند.
-
-مثال:
-- EmptyState
-- LoadingState
-
----
-
-## ۴. پوشه hooks/
-
-شامل Custom Hookهایی است که در چند Feature مختلف استفاده می‌شوند و کاربرد عمومی دارند.
-
-مثال:
-
-<div dir='rtl' align='right'>
-
-- ‏ `useTheme`: مدیریت تم روشن و تاریک
-
-</div>
-
-**نکته:** اگر یک Hook فقط در یک Feature استفاده می‌شود، باید داخل پوشه hooks همان Feature قرار بگیرد.
-
----
-
-## ۵. پوشه lib/
-
-شامل توابع کمکی، تنظیمات و ابزارهای عمومی پروژه است که به Feature خاصی وابسته نیستند.
-
-ساختار پیشنهادی:
-
-```text
-lib/
-├── utils/
-├── constants/
-└── config/
-```
-
-<div dir='rtl' align='right'>
-
-- ‏ **utils:** توابع کمکی مانند فرمت تاریخ و متن
-- ‏ **constants:** مقادیر ثابت مانند مسیر صفحات و اطلاعات ثابت برنامه
-- ‏ **config:** تنظیمات عمومی پروژه
-
-</div>
-
----
-
-## ۶. پوشه assets/
-
-شامل فایل‌های استاتیک موردنیاز پروژه است.
-
-```text
-assets/
-├── images/
-├── icons/
-└── fonts/
-```
-
-مثال:
-- لوگوی First Commit
-- تصاویر و آواتارها
-- تصاویر پروژه‌ها
-- آیکون‌های اختصاصی
-- فونت‌های محلی
-
----
-
-## ۷. پوشه styles/
-
-شامل استایل‌های عمومی و تنظیمات مربوط به ظاهر کلی پروژه است.
-
-مثال:
-
-<div dir='rtl' align='right'>
-
-- ‏ `globals.css`: استایل‌های عمومی و Reset
-- ‏ `themes.css`: متغیرهای مربوط به تم روشن و تاریک
-
-</div>
-
-استایل اختصاصی هر کامپوننت بهتر است در کنار فایل همان کامپوننت قرار بگیرد.
-
----
-
-
-## ۸. پوشه types/
-
-این پوشه شامل Typeها و Interfaceهایی است که در چند بخش مختلف پروژه استفاده می‌شوند و محدود به یک Feature خاص نیستند.
-
-ساختار پیشنهادی:
-
-```text
-types/
-├── common-types.ts
-├── navigation-types.ts
-├── api-types.ts
-└── index.ts
-```
-
-<div dir='rtl' align='right'>
-
-| کاربرد | فایل |
-|---:|---:|
-| ‏ Typeها و Interfaceهای عمومی و مشترک | common-types.ts |
-| ‏ Typeهای مربوط به مسیریابی و منوی ناوبری | navigation-types.ts |
-| ‏ Typeهای عمومی مربوط به پاسخ API | api.types.ts |
-| ‏ Export کردن Typeهای عمومی | index.ts |
-
-
-</div>
-
-
-
-**نکته مهم:**
-
-<div dir='rtl' align='right'>
-
-- ‏ Typeهایی که فقط مربوط به یک Feature هستند، باید داخل پوشه `types/` همان Feature قرار بگیرند.
-- ‏ Typeهایی که در چند Feature مختلف استفاده می‌شوند یا کاربرد عمومی دارند، باید در پوشه `src/types/` قرار بگیرند.
-
-</div>
-
-هدف این است که از انتقال غیرضروری Typeهای اختصاصی به پوشه عمومی جلوگیری شود.
-
----
-
-## خلاصه معماری
-
-| مسئولیت اصلی | بخش |
-|---:|---:|
-| تعریف و ترکیب صفحات | pages |
-| پیاده‌سازی قابلیت‌های اصلی پروژه | features |
-| کامپوننت‌های پایه رابط کاربری | components/ui |
-| ساختار کلی صفحات | components/layout |
-| کامپوننت‌های عمومی و قابل استفاده مجدد | components/shared |
-| هوک‌های عمومی | hooks |
-| توابع کمکی و تنظیمات | lib |
-| کد Typeها و Interfaceهای مشترک | types |
-| فایل‌های استاتیک | assets |
-| استایل‌های عمومی پروژه | styles |
-
-**هدف نهایی:** کدها باید به شکلی سازمان‌دهی شوند که هر توسعه‌دهنده بتواند بدون نیاز به بررسی کل پروژه، محل مناسب برای اضافه کردن یا تغییر یک قابلیت را پیدا کند و توسعه بخش‌های مختلف تا حد امکان مستقل از یکدیگر انجام شود.
-
----
-
-## اجرای پروژه با Docker
-
-برای ساخت image:
+## اجرا با Docker
 
 ```bash
 docker build -t first-commit .
-```
-
-برای اجرای سایت روی پورت `8080`:
-
-```bash
 docker run -d -p 8080:80 --name first-commit first-commit
 ```
 
-سایت را در `http://localhost:8080` باز کنید. برای توقف و حذف کانتینر:
+سپس [http://localhost:8080](http://localhost:8080) را باز کنید. برای توقف و حذف کانتینر:
 
 ```bash
 docker stop first-commit
 docker rm first-commit
 ```
+
+## سهم اعضای تیم
+
+سهم‌ها بر اساس درخواست‌های ادغام‌شده در مخزن ثبت شده‌اند.
+
+| درخواست‌های ادغام | بخش‌های ساخته‌شده | عضو تیم |
+| ---: | ---: | ---: |
+| [#۱۲۷](https://github.com/TheCliqueTeam/First-Commit/pull/127)، [#۱۲۴](https://github.com/TheCliqueTeam/First-Commit/pull/124)، [#۱۲۳](https://github.com/TheCliqueTeam/First-Commit/pull/123)، [#۱۱۵](https://github.com/TheCliqueTeam/First-Commit/pull/115)، [#۱۰۴](https://github.com/TheCliqueTeam/First-Commit/pull/104)، [#۱۰۲](https://github.com/TheCliqueTeam/First-Commit/pull/102)، [#۱۰۱](https://github.com/TheCliqueTeam/First-Commit/pull/101)، [#۹۳](https://github.com/TheCliqueTeam/First-Commit/pull/93)، [#۹۱](https://github.com/TheCliqueTeam/First-Commit/pull/91)، [#۸۰](https://github.com/TheCliqueTeam/First-Commit/pull/80)، [#۷۴](https://github.com/TheCliqueTeam/First-Commit/pull/74)، [#۷۰](https://github.com/TheCliqueTeam/First-Commit/pull/70)، [#۱۵](https://github.com/TheCliqueTeam/First-Commit/pull/15) | راه‌اندازی اولیه؛ معرفی اعضا در صفحه‌ی اصلی؛ مسیریابی و صفحه‌های «پیدا نشد» و «وبلاگ فنی»؛صفحه جزئیات پروژه؛ وضعیت کاری اعضا؛ کنترل‌های ترمینال و حالت‌های بارگذاری؛ افزودن محتوا و نماد سایت؛ فایل README؛ بهبود سئوی سایت | [سارا مرادخانی](https://github.com/saramoradkhanii) |
+| [#۱۳۰](https://github.com/TheCliqueTeam/First-Commit/pull/130)، [#۱۲۹](https://github.com/TheCliqueTeam/First-Commit/pull/129)، [#۱۲۸](https://github.com/TheCliqueTeam/First-Commit/pull/128)، [#۱۲۵](https://github.com/TheCliqueTeam/First-Commit/pull/125)، [#۱۲۲](https://github.com/TheCliqueTeam/First-Commit/pull/122)، [#۱۲۱](https://github.com/TheCliqueTeam/First-Commit/pull/121)، [#۱۲۰](https://github.com/TheCliqueTeam/First-Commit/pull/120)، [#۱۱۹](https://github.com/TheCliqueTeam/First-Commit/pull/119)، [#۱۱۶](https://github.com/TheCliqueTeam/First-Commit/pull/116)، [#۱۱۴](https://github.com/TheCliqueTeam/First-Commit/pull/114)، [#۱۱۲](https://github.com/TheCliqueTeam/First-Commit/pull/112)، [#۱۰۶](https://github.com/TheCliqueTeam/First-Commit/pull/106)، [#۱۰۵](https://github.com/TheCliqueTeam/First-Commit/pull/105)، [#۹۸](https://github.com/TheCliqueTeam/First-Commit/pull/98)، [#۹۶](https://github.com/TheCliqueTeam/First-Commit/pull/96)، [#۷۹](https://github.com/TheCliqueTeam/First-Commit/pull/79)، [#۷۵](https://github.com/TheCliqueTeam/First-Commit/pull/75)، [#۷۱](https://github.com/TheCliqueTeam/First-Commit/pull/71)، [#۲۹](https://github.com/TheCliqueTeam/First-Commit/pull/29) | سربرگ و بخش آغازین؛ یکپارچه‌سازی صفحه‌ی اصلی؛ صفحه‌های معرفی اعضا، رزومه و تماس؛ اتصال صفحه‌های پروژه و وبلاگ فنی؛ پالایه‌ی وضعیت کاری؛ افزودن پالایه‌ی وضعیت آماده‌به‌کار برای کار در صفحه‌ی اعضا؛ ساختار پوشه‌ها و رنگ‌بندی؛ واکنش‌گرا کردن صفحه‌ی وبلاگ فنی؛ افزودن مستندات استفاده از هوش مصنوعی؛ اتصال صفحه‌های پروژه به API؛ افزودن چت آنلاین؛ جایگزین کردن Chatwoot با صفحه‌ی لینکدین؛ اصلاح مسیر تصویر در رزومه‌ها (مواردی که برای آن‌ها Pull Request ثبت نشده: طراحی و دیزاین تمام صفحه‌های سایت با فیگما؛ ساخت لوگو) | [الینا هژبری](https://github.com/ElinaH83) |
+| [#۱۱۱](https://github.com/TheCliqueTeam/First-Commit/pull/111)، [#۹۴](https://github.com/TheCliqueTeam/First-Commit/pull/94)، [#۸۴](https://github.com/TheCliqueTeam/First-Commit/pull/84)، [#۷۳](https://github.com/TheCliqueTeam/First-Commit/pull/73) | بخش پروژه‌ها در صفحه‌ی اصلی و صفحه‌ی پروژه‌ها با جست‌وجو و پالایش؛ معرفی اعضا؛ محتوای وبلاگ فنی | [یاسمن نصیری](https://github.com/nasiriyasaman) |
+| [#۱۲۴](https://github.com/TheCliqueTeam/First-Commit/pull/124)، [#۱۱۸](https://github.com/TheCliqueTeam/First-Commit/pull/118)، [#۱۱۷](https://github.com/TheCliqueTeam/First-Commit/pull/117)، [#۱۱۳](https://github.com/TheCliqueTeam/First-Commit/pull/113)، [#۱۰۳](https://github.com/TheCliqueTeam/First-Commit/pull/103)، [#۹۵](https://github.com/TheCliqueTeam/First-Commit/pull/95)، [#۹۲](https://github.com/TheCliqueTeam/First-Commit/pull/92)، [#۸۵](https://github.com/TheCliqueTeam/First-Commit/pull/85)، [#۷۲](https://github.com/TheCliqueTeam/First-Commit/pull/72)، [#۶۴](https://github.com/TheCliqueTeam/First-Commit/pull/64) | ساختار پوشه‌ها، زیرساخت Docker و یکپارچه‌سازی پیوسته؛ وبلاگ فنی و پاصفحه؛ بخش داستان ما؛ داده‌ها و رابط‌های برنامه‌نویسی پروژه و وبلاگ؛ نشان وضعیت کاری اعضا؛ فایل README | [مهسا موسوی نیا](https://github.com/mahsa-mousavinia) |
+
+## درخت ساختار پروژه
+
+```text
+First-Commit/
+├── .github/
+│   └── workflows/
+├── docs/
+├── public/
+│   ├── api/
+│   │   ├── devlogs/
+│   │   ├── projects/
+│   │   └── *.json
+│   └── resumes/
+├── src/
+│   ├── assets/
+│   │   ├── icons/
+│   │   └── images/
+│   ├── components/
+│   │   ├── layout/
+│   │   ├── shared/
+│   │   └── ui/
+│   ├── features/
+│   │   ├── contributors/
+│   │   ├── devlogs/
+│   │   ├── email/
+│   │   ├── home/
+│   │   └── ProjectPage/
+│   ├── hooks/
+│   ├── libs/
+│   ├── pages/
+│   │   ├── ContributorsPage/
+│   │   ├── DevlogsPage/
+│   │   ├── EmailPage/
+│   │   ├── HomePage/
+│   │   └── ProjectPage/
+│   ├── styles/
+│   └── types/
+├── Dockerfile
+├── index.html
+├── nginx.conf
+├── package.json
+├── tsconfig.json
+├── vercel.json
+└── vite.config.ts
+
+```
+
+# lighthouse
+
+## دسکتاب لایت مود
+
+![Desktop Light](docs/lighthouse/DesktopLight.png)
+
+
+
+
+## دسکتاپ دارک مود
+
+![Desktop Dark](docs/lighthouse/DesktopDark.png)
+
+
+
+
+## موبایل لایت مود
+
+![Mobile Light](docs/lighthouse/MobileLight.png)
+
+
+
+
+
+## موبایل دارک مود 
+
+
+![Mobile Dark](docs/lighthouse/MobileDark.png)
