@@ -69,6 +69,33 @@ export function DevlogDetails({ devlog }: DevlogDetailsProps) {
                 </p>
               ))}
 
+              {section.codeBlocks?.map((block, codeIndex) => (
+                <div
+                  className="devlog-details__code-window"
+                  key={`${devlog.slug}-${sectionIndex}-code-${codeIndex}`}
+                >
+                  <div className="devlog-details__code-header">
+                    <div className="devlog-details__code-dots">
+                      <span className="devlog-details__code-dot devlog-details__code-dot--red" />
+                      <span className="devlog-details__code-dot devlog-details__code-dot--yellow" />
+                      <span className="devlog-details__code-dot devlog-details__code-dot--green" />
+                    </div>
+
+                    <span className="devlog-details__code-language">
+                      {block.language}
+                    </span>
+                  </div>
+
+                  <pre className="devlog-details__code">
+                    <code>{block.code}</code>
+                  </pre>
+                </div>
+              ))}
+
+              {section.paragraphsAfterCode?.map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))}
+
               {section.callout && (
                 <div className="devlog-details__callout">
                   <h3>{section.callout.title}</h3>
