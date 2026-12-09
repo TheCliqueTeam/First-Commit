@@ -9,7 +9,6 @@ import NotFound from "../../../components/layout/NotFound";
 import { ErrorPage } from "../../../components/layout/Error";
 import { useSlugResource } from "../../../hooks/useSlugResource";
 
-
 export default function DevlogDetailsPage() {
   const { slug = "" } = useParams();
 
@@ -26,7 +25,7 @@ export default function DevlogDetailsPage() {
   }
 
   if (state.status === "error") {
-    return <ErrorPage/>;
+    return <ErrorPage />;
   }
 
   if (state.status === "not-found") {
@@ -35,22 +34,24 @@ export default function DevlogDetailsPage() {
         title="Devlog"
         content="This devlog does not exist."
         buttons={[
-          { link: "/Devlogs", text: "See other Devlogs", variant: "secondary" },
+          { link: "/devlogs", text: "See other Devlogs", variant: "secondary" },
         ]}
       />
     );
   }
 
   return (
-    <main className="devlogs-page">
-      <DevlogDetails devlog={state.data.article} />
+    <div className="grid">
+      <main className="devlogs-page">
+        <DevlogDetails devlog={state.data.article} />
 
-      <Devlogs
-        items={state.data.relatedDevlogs}
-        heading="Other Devlogs"
-        showIntro={false}
-        variant="related"
-      />
-    </main>
+        <Devlogs
+          items={state.data.relatedDevlogs}
+          heading="Other Devlogs"
+          showIntro={false}
+          variant="related"
+        />
+      </main>
+    </div>
   );
 }

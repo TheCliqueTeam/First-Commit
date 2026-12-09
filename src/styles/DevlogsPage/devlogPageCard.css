@@ -77,12 +77,9 @@
   background: var(--tag-teal);
 }
 
-.devlog-page-card-tag-bug-fix {
-  background: var(--bug-filter);
-}
 
-.devlog-page-card-tag-learn {
-  background: var(--tag-blue);
+.devlog-page-card-tag-teamwork {
+  background: var(--tag-red);
 }
 
 .devlog-page-card-title {

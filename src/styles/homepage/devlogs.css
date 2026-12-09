@@ -12,7 +12,6 @@
   order: 3;
   margin-inline: auto;
   padding: clamp(2rem, 4.45vw, 3.55rem) var(--devlogs-inline-padding);
-  background: var(--bg);
   text-align: left;
 }
 
