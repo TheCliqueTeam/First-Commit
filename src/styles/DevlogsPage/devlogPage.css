@@ -1,14 +1,15 @@
-
 .devlog-page-section {
   box-sizing: border-box;
   width: 100%;
   max-width: 1440px;
   min-height: 100vh;
   margin: 0 auto;
-  padding: 80px 4.2% 48px;
+  padding: 60px 4.2% 56px;
   display: flex;
   flex-direction: column;
   gap: 54px;
+  background-image: inherit;
+  background-size: 60px 60px;
 }
 
 .devlog-page-header {
@@ -84,8 +85,8 @@
 }
 
 .devlog-page-filter-active {
-  border-color: var(--blue);
-  box-shadow: 0 0 0 2px var(--bg-card);
+  border-color: 2px solid var(--text-dark);
+  box-shadow: 0 0 4px 2px var(--text-dark);
 }
 
 .devlog-page-list {

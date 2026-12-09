@@ -61,12 +61,11 @@ export default function DevlogCard({
 
           <Link
             className="devlogs__article-link"
-            to="/"
-            onClick={(event) => event.preventDefault()}
+            to={`/devlogs/${devlog.slug}`}
             aria-label={`Read this article: ${devlog.title}.`}
           >
             <span>Read this article</span>
-            <RightLineArrowIcon className="rotated-arrow-icon"/>
+            <RightLineArrowIcon className="rotated-arrow-icon" />
           </Link>
         </div>
       </article>

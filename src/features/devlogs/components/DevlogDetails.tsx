@@ -24,8 +24,7 @@ export function DevlogDetails({ devlog }: DevlogDetailsProps) {
     <div className="devlog-details">
       <Link
         className="devlog-details__back"
-        to="/"
-        onClick={(event) => event.preventDefault()}
+        to="/devlogs"
       >
         <span className="devlog-details__back-icon" aria-hidden="true">
           <RightArrowIcon />

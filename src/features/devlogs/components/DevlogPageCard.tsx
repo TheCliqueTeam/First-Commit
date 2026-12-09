@@ -14,7 +14,9 @@ export default function DevlogPageCard({ post }: DevlogPageCardProps) {
     <article className="devlog-page-card">
       <div className="devlog-page-card-top">
         <div className="devlog-page-card-author">
-          <img src={authorImage} alt="" className="devlog-page-card-avatar" />
+          {authorImage && (
+            <img src={authorImage} alt="" className="devlog-page-card-avatar" />
+          )}
           <div className="devlog-page-card-author-info">
             <p className="devlog-page-card-author-name">{authorName}</p>
             <time className="devlog-page-card-date" dateTime={date}>
