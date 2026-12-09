@@ -27,11 +27,11 @@
   },
   {
     "id": 103,
-    "slug": "learning-through-small-commits",
-    "category": "Technical",
+    "slug": "in-praise-of-teamwork-the-story-of-the-clique",
+    "category": "Teamwork",
     "dateTime": "2026-12-06",
-    "title": "Learning through small commits",
-    "excerpt": "A placeholder article about making progress through small, reviewable changes.",
+    "title": "In Praise of Teamwork: The Story of The Clique",
+    "excerpt": "A reflection on teamwork, shared learning, and the kindness Elina showed while building The Clique’s frontend project.",
     "accent": "red",
     "author": {
       "name": "Mahsa Mousavinia",
