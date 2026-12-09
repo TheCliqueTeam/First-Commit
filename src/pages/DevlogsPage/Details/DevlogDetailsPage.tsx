@@ -8,6 +8,7 @@ import type { DevlogPageData } from "../../../features/devlogs/types/DevlogSumma
 import NotFound from "../../../components/layout/NotFound";
 import { ErrorPage } from "../../../components/layout/Error";
 import { useSlugResource } from "../../../hooks/useSlugResource";
+import DevlogDetailSkeleton from "../../../features/devlogs/components/DevlogDetailSkeleton";
 
 export default function DevlogDetailsPage() {
   const { slug = "" } = useParams();
@@ -19,7 +20,7 @@ export default function DevlogDetailsPage() {
   if (state.status === "loading") {
     return (
       <main className="devlogs-page">
-        <p role="status">Loading article…</p>
+        <DevlogDetailSkeleton />
       </main>
     );
   }

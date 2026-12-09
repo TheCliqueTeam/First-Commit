@@ -1,0 +1,218 @@
+.devlog-detail-skeleton {
+  --devlog-detail-skeleton-padding: clamp(1rem, 4.6vw, 4.125rem);
+  --devlog-detail-skeleton-gap: clamp(0.75rem, 1.4vw, 1.11rem);
+  position: relative;
+}
+
+.devlog-detail-skeleton-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.devlog-detail-skeleton-page {
+  display: grid;
+  justify-items: center;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.devlog-detail-skeleton-back,
+.devlog-detail-skeleton-article {
+  width: calc(100% - 2 * var(--devlog-detail-skeleton-padding));
+}
+
+.devlog-detail-skeleton-back {
+  align-self: start;
+  margin-top: clamp(4rem, 5vw, 5rem);
+}
+
+.devlog-detail-skeleton-article {
+  box-sizing: border-box;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 2px solid var(--command-border);
+  border-radius: 1rem;
+  background: var(--bg-card);
+  box-shadow: 0 0.25rem 0.75rem rgba(19, 36, 64, 0.2);
+}
+
+.devlog-detail-skeleton-article-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.devlog-detail-skeleton .devlog-detail-skeleton-pill {
+  border-radius: 999px;
+}
+
+.devlog-detail-skeleton-title {
+  --title-size: clamp(1.5rem, 3vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--title-size) * 0.5);
+  margin-bottom: 1rem;
+}
+
+.devlog-detail-skeleton-title > .skeleton {
+  width: 85%;
+  height: var(--title-size);
+}
+
+.devlog-detail-skeleton-title > .skeleton:last-child {
+  width: 55%;
+}
+
+.devlog-detail-skeleton-author {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 2.8rem;
+  margin-bottom: 1.25rem;
+}
+
+.devlog-detail-skeleton-author-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.devlog-detail-skeleton-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.devlog-detail-skeleton-lines > .skeleton {
+  height: 1rem;
+}
+
+.devlog-detail-skeleton-lines > .skeleton:last-child {
+  width: 60%;
+}
+
+.devlog-detail-skeleton .devlog-detail-skeleton-heading {
+  margin: 1.5rem 0 1rem;
+}
+
+.devlog-detail-skeleton-callout {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  border: 1px solid var(--command-border);
+  border-radius: 0.75rem;
+}
+
+.devlog-detail-skeleton-callout .devlog-detail-skeleton-lines {
+  margin-bottom: 0;
+}
+
+.devlog-detail-skeleton-related {
+  padding: clamp(2rem, 4.45vw, 3.55rem) var(--devlog-detail-skeleton-padding);
+}
+
+.devlog-detail-skeleton-related-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: clamp(1rem, 1.4vw, 1.25rem);
+}
+
+.devlog-detail-skeleton-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--devlog-detail-skeleton-gap);
+}
+
+.devlog-detail-skeleton-card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-height: clamp(14rem, 16.4vw, 14.75rem);
+  overflow: hidden;
+  border: 1px solid var(--command-border);
+  border-radius: 1.33rem;
+  background: var(--bg-card);
+}
+
+.devlog-detail-skeleton-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: clamp(0.75rem, 1.6vw, 1.5rem);
+}
+
+.devlog-detail-skeleton-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.devlog-detail-skeleton .devlog-detail-skeleton-card-title {
+  width: 70%;
+  margin: 1rem 0 0.45rem;
+}
+
+.devlog-detail-skeleton-card-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.devlog-detail-skeleton-card-lines > .skeleton {
+  height: 0.75rem;
+}
+
+.devlog-detail-skeleton-card-lines > .skeleton:last-child {
+  width: 60%;
+}
+
+.devlog-detail-skeleton-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  border-top: 1px solid var(--command-border);
+}
+
+.devlog-detail-skeleton-card-author {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media (max-width: 64rem) {
+  .devlog-detail-skeleton {
+    --devlog-detail-skeleton-padding: clamp(1rem, 3vw, 2rem);
+  }
+}
+
+@media (max-width: 42.5rem) {
+  .devlog-detail-skeleton {
+    --devlog-detail-skeleton-padding: 1rem;
+    --devlog-detail-skeleton-gap: 0.67rem;
+  }
+
+  .devlog-detail-skeleton-related {
+    padding-block: 2rem;
+  }
+
+  .devlog-detail-skeleton-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .devlog-detail-skeleton-card:nth-child(2) {
+    display: none;
+  }
+}
