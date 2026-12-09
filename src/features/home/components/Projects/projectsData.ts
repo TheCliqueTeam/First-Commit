@@ -1,0 +1,62 @@
+import type { Project } from '../../../ProjectPage/types/Project';
+
+const technologyTags = [
+  { name: 'React', color: 'blue' },
+  { name: 'JavaScript', color: 'teal' },
+  { name: 'HTML/CSS', color: 'red' },
+] as const;
+
+export const projects: Project[] = [
+  {
+    id: 101,
+    slug: 'info-hiding-shop',
+    tone: 'navy',
+    category: 'Supermarket Platform',
+    name: 'Info Hiding',
+    author: 'Yasaman',
+    description: 'An online supermarket platform inspired by Snapp Market, built with React.',
+    previewImage: '/resumes/project/supermarket.webp',
+    technologies: ['React', 'JavaScript', 'HTML/CSS'],
+    technologyTags: [...technologyTags],
+    period: 'Oct - Nov 2026',
+  },
+  {
+    id: 102,
+    slug: 'broken-window-shop',
+    tone: 'teal',
+    category: 'Supermarket Platform',
+    name: 'Broken Window',
+    author: 'Sara',
+    description: 'An online supermarket platform inspired by Snapp Market, built with React.',
+    previewImage: '/resumes/project/broken-window.webp',
+    technologies: ['React', 'JavaScript', 'HTML/CSS'],
+    technologyTags: [...technologyTags],
+    period: 'Oct - Nov 2026',
+  },
+  {
+    id: 103,
+    slug: 'code-smell-shop',
+    tone: 'red',
+    category: 'Supermarket Platform',
+    name: 'Code Smell',
+    author: 'Mahsa',
+    description: 'An online supermarket platform inspired by Snapp Market, built with React.',
+    previewImage: '/resumes/project/bad-code.webp',
+    technologies: ['React', 'JavaScript', 'HTML/CSS'],
+    technologyTags: [...technologyTags],
+    period: 'Oct - Nov 2026',
+  },
+  {
+    id: 104,
+    slug: 'premature-optimization-shop',
+    tone: 'blue',
+    category: 'Supermarket Platform',
+    name: 'Premature Optimization',
+    author: 'Eleena',
+    description: 'An online supermarket platform inspired by Snapp Market, built with React.',
+    previewImage: '/resumes/project/eleena/suprino.webp',
+    technologies: ['React', 'JavaScript', 'HTML/CSS'],
+    technologyTags: [...technologyTags],
+    period: 'Oct - Nov 2026',
+  },
+];

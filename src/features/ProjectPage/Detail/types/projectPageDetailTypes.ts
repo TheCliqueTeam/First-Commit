@@ -1,4 +1,4 @@
-export type ProjectPageDetailToolColor = "teal" | "gray" | "red";
+export type ProjectPageDetailToolColor = "teal" | "blue" | "red";
 
 export type ProjectPageDetailTool = {
   name: string;
@@ -17,13 +17,15 @@ export type ProjectPageDetailLesson = {
 };
 
 export type ProjectPageDetailData = {
+  id: number;
+  slug: string;
   date: string;
   tag: string;
   title: string;
   description: string;
-  image: string;
-  siteLink: string;
-  githubLink: string;
+  image: string | null;
+  siteLink: string | null;
+  githubLink: string | null;
   problem: string;
   solution: string;
   tools: ProjectPageDetailTool[];

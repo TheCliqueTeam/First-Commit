@@ -2,12 +2,12 @@
   "id": 106,
   "slug": "form-builder-platform",
   "date": "APR 2025 - JUN 2026",
-  "tag": "Individual Portfolio",
+  "tag": "Team Project",
   "title": "Form Builder Platform",
   "description": "A full-stack form-builder platform developed by a seven-member university team, similar to Porsline and Google Forms.",
-  "image": null,
+  "image": "/resumes/project/eleena/form-builder.webp",
   "siteLink": null,
-  "githubLink": null,
+  "githubLink": "https://hamgit.ir/farnam1104/webproject404",
   "problem": "Creating and managing online forms can require a custom front end and back end.",
   "solution": "The team built a form-builder application with a React frontend, Spring Boot backend, and PostgreSQL database.",
   "tools": [
@@ -17,7 +17,7 @@
     },
     {
       "name": "JavaScript",
-      "color": "gray"
+      "color": "blue"
     },
     {
       "name": "HTML/CSS",
@@ -29,7 +29,7 @@
     },
     {
       "name": "PostgreSQL",
-      "color": "gray"
+      "color": "blue"
     }
   ],
   "developers": [

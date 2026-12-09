@@ -2,10 +2,10 @@
   "id": 105,
   "slug": "premature-optimization-shop",
   "date": "OCT - NOV 2026",
-  "tag": "Individual Portfolio",
+  "tag": "Individual Project",
   "title": "Premature Optimization",
   "description": "A responsive online supermarket with product browsing, promotional banners, carousels, and shopping cart functionality.",
-  "image": null,
+  "image": "/resumes/project/eleena/suprino.webp",
   "siteLink": "https://premature-optimization-shop.vercel.app/",
   "githubLink": "https://github.com/ElinaH83/premature-optimization-shop.git",
   "problem": "Shoppers need an uncluttered catalog and a straightforward way to find products.",
@@ -17,7 +17,7 @@
     },
     {
       "name": "TypeScript",
-      "color": "gray"
+      "color": "blue"
     },
     {
       "name": "Vite",
@@ -33,11 +33,11 @@
     },
     {
       "name": "Notyf",
-      "color": "gray"
+      "color": "blue"
     },
     {
       "name": "OXLint",
-      "color": "gray"
+      "color": "red"
     }
   ],
   "developers": [
@@ -48,18 +48,18 @@
   "lessons": [
     {
       "number": "01",
-      "title": "Planning",
-      "text": "Organizing the product flow before building each screen."
+      "title": "AI Usage",
+      "text": "how to code with AI to keep up with deadlines."
     },
     {
       "number": "02",
-      "title": "Reusable components",
-      "text": "Keeping repeated product UI consistent with shared components."
+      "title": "Review Code",
+      "text": "Review and Understand AI coding."
     },
     {
       "number": "03",
-      "title": "Responsive design",
-      "text": "Making the store usable across different screen sizes."
+      "title": "Difference between vibe coding and coding",
+      "text": "Learn React, JS and TS by each step of implementation and migrate from vibe coding to coding with AI."
     }
   ]
 }

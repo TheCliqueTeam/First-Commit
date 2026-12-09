@@ -2,10 +2,10 @@
   "id": 103,
   "slug": "broken-window-shop",
   "date": "OCT - NOV 2026",
-  "tag": "Individual Portfolio",
+  "tag": "Individual Project",
   "title": "Broken Window",
   "description": "An online supermarket like Snap Market, built with React.",
-  "image": null,
+  "image": "/resumes/project/broken-window.webp",
   "siteLink": "https://broken-windows-shop.vercel.app/",
   "githubLink": "https://github.com/saramoradkhanii/broken-windows-shop",
   "problem": "A grocery storefront needs a simple shopping flow that helps users find products quickly.",
@@ -17,7 +17,7 @@
     },
     {
       "name": "JavaScript",
-      "color": "gray"
+      "color": "blue"
     },
     {
       "name": "HTML/CSS",
