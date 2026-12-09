@@ -2,10 +2,10 @@
   "id": 101,
   "slug": "first-commit",
   "date": "SEP 2025 - DEC 2025",
-  "tag": "Team Portfolio",
+  "tag": "Team Project",
   "title": "First Commit",
   "description": "A shared portfolio and developer-editorial platform built by four frontend engineers, bringing together individual portfolios, project showcases, and technical DevLogs.",
-  "image": null,
+  "image": "/resumes/project/firstcommit.webp",
   "siteLink": "https://the-clique-first-commit.vercel.app/",
   "githubLink": "https://github.com/TheCliqueTeam/First-Commit",
   "problem": "As four bootcamp engineers building projects in parallel, we needed a unified, fast-loading home for our resumes, technical DevLogs, and open-source tools without relying on generic SaaS templates.",
@@ -17,7 +17,7 @@
     },
     {
       "name": "TypeScript",
-      "color": "gray"
+      "color": "blue"
     },
     {
       "name": "Vite",
@@ -54,8 +54,8 @@
     },
     {
       "number": "02",
-      "title": "Reusable UI",
-      "text": "Shared React components kept the project pages consistent and made changes easier to maintain."
+      "title": "React coding",
+      "text": "Learn React by coding and overcome challenges."
     },
     {
       "number": "03",

@@ -6,20 +6,23 @@
 .project-page-detail {
   display: flex;
   flex-direction: column;
-  gap: 24px;
-  padding: 120px clamp(24px, 9vw, 160px) 48px;
+  gap: 28px;
+  width: 100%;
+  max-width: 1440px;
   min-height: 100vh;
+  margin-inline: auto;
+  padding: 80px clamp(24px, 6vw, 88px) 56px;
   font-family: "Lilex", monospace;
   color: var(--text-dark);
-  background-image:
-    linear-gradient(var(--grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-image: inherit;
   background-size: 60px 60px;
 }
+
 .project-page-detail-top {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 16px;
   font-size: 14px;
 }
 
@@ -29,28 +32,50 @@
   gap: 8px;
   color: inherit;
   text-decoration: none;
-  transition: color 0.2s ease;
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
 }
 
 .project-page-detail-top-back-link:hover {
   color: var(--teal);
+  transform: translateX(-5px);
 }
 
 .project-page-detail-top-date {
   margin: 0;
+  text-align: right;
 }
+
+.project-page-detail-top-back-icon {
+  transform: rotate(180deg);
+}
+
 .project-page-detail-intro {
-  display: flex;
-  height: 300px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: stretch;
+  min-width: 0;
+  min-height: 360px;
   overflow: hidden;
   border-radius: 20px;
   background: var(--lesson-card);
 }
 
 .project-page-detail-intro-image {
-  width: 38%;
-  flex-shrink: 0;
-  object-fit: cover;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  padding: 12px;
+  object-fit: contain;
+  object-position: center;
+  background: var(--lesson-card);
+  transition: transform 0.5s ease;
+}
+
+.project-page-detail-intro:hover .project-page-detail-intro-image {
+  transform: scale(1.025);
 }
 
 .project-page-detail-intro-content {
@@ -59,11 +84,13 @@
   align-items: flex-start;
   justify-content: center;
   gap: 16px;
-  padding: 24px 48px;
+  min-width: 0;
+  padding: 36px clamp(24px, 4vw, 56px);
 }
 
 .project-page-detail-intro-tag {
-  padding: 4px 16px;
+  margin: 0;
+  padding: 5px 16px;
   border: 1px solid var(--blue);
   border-radius: 999px;
   background: var(--tag-blue);
@@ -72,34 +99,42 @@
 
 .project-page-detail-intro-title {
   margin: 0;
-  font-size: 32px;
+  font-size: clamp(25px, 3vw, 36px);
+  line-height: 1.25;
   font-weight: 700;
+  overflow-wrap: anywhere;
 }
 
 .project-page-detail-intro-text {
-  max-width: 440px;
-  font-size: 14px;
-  line-height: 1.6;
+  max-width: 520px;
+  margin: 0;
   color: var(--description-card);
+  font-size: 14px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
 }
 
 .project-page-detail-intro-buttons {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 12px;
+  margin-top: 4px;
 }
 
 .project-page-detail-intro-site-button,
 .project-page-detail-intro-github-button {
-  padding: 6px 20px;
-  border-radius: 999px;
-  font-size: 14px;
-  text-decoration: none;
-  transition: transform 0.2s ease;
-  display: flex;
-  gap: 8px;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 13px;
+  text-decoration: none;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    filter 0.25s ease;
 }
 
 .project-page-detail-intro-site-button {
@@ -114,18 +149,50 @@
 
 .project-page-detail-intro-site-button:hover,
 .project-page-detail-intro-github-button:hover {
-  transform: translateY(-2px);
+  transform: translateY(-3px);
+  filter: brightness(1.1);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
 }
+
+.website-icon {
+  width: 15px;
+  height: 15px;
+  color: var(--website-icon);
+}
+
+.project-page-detail-intro .project-card-no-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 360px;
+  padding: 20px;
+  border: 1px dashed var(--rp-navy, var(--blue));
+  background: var(--bg);
+  color: var(--rp-muted, var(--description));
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  text-align: center;
+}
+
+/* Problem and solution */
+
 .project-page-detail-row {
   display: flex;
+  align-items: stretch;
   gap: 24px;
+  min-width: 0;
 }
 
 .project-page-detail-box {
   flex: 1;
-  padding: 24px 32px;
+  min-width: 0;
+  padding: 26px 30px;
   border-radius: 20px;
   color: var(--light-cream);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .project-page-detail-box-red {
@@ -136,6 +203,11 @@
   background: var(--teal);
 }
 
+.project-page-detail-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+}
+
 .project-page-detail-box-title {
   display: flex;
   align-items: center;
@@ -143,11 +215,12 @@
   margin: 0 0 16px;
   padding-bottom: 12px;
   border-bottom: 1px solid rgba(255, 254, 253, 0.5);
-  font-size: 24px;
+  font-size: 22px;
   font-weight: 700;
 }
 
 .project-page-detail-box-dot {
+  flex-shrink: 0;
   width: 14px;
   height: 14px;
   border-radius: 50%;
@@ -155,20 +228,24 @@
 }
 
 .project-page-detail-box-text {
+  margin: 0;
   font-size: 14px;
-  line-height: 1.7;
-  text-align: justify;
+  line-height: 1.8;
+  text-align: left;
+  overflow-wrap: anywhere;
 }
+
 .project-page-detail-tools,
 .project-page-detail-developers {
-  padding: 24px 32px;
+  min-width: 0;
+  padding: 24px 30px;
   border-radius: 20px;
 }
 
 .project-page-detail-tools-title,
 .project-page-detail-developers-title,
 .project-page-detail-lessons-title {
-  margin: 0 0 16px;
+  margin: 0 0 18px;
   font-size: 20px;
   font-weight: 500;
 }
@@ -194,10 +271,14 @@
 }
 
 .project-page-detail-tools-item {
-  padding: 4px 16px;
+  padding: 5px 15px;
   border: 1px solid transparent;
   border-radius: 999px;
   font-size: 12px;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
 }
 
 .project-page-detail-tools-item-teal {
@@ -205,7 +286,7 @@
   background: var(--tag-teal);
 }
 
-.project-page-detail-tools-item-gray {
+.project-page-detail-tools-item-blue {
   border-color: var(--tag-blue-border);
   background: var(--tag-blue);
 }
@@ -213,6 +294,12 @@
 .project-page-detail-tools-item-red {
   border-color: var(--tag-red-border);
   background: var(--tag-red);
+}
+
+.project-page-detail-tools-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+  border-color: var(--teal);
 }
 
 .project-page-detail-developers {
@@ -223,7 +310,7 @@
 
 .project-page-detail-developers-list {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px 16px;
 }
 
@@ -231,155 +318,13 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 4px 8px;
+  min-width: 0;
+  padding: 6px 8px;
   border-radius: 8px;
   background: rgba(241, 246, 249, 0.4);
   color: var(--light-cream);
-  font-size: 14px;
-  
- 
-}
-
-
-
-
-.project-page-detail-developers-image {
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  object-fit: cover;
-}
-.project-page-detail-lessons {
-  padding: 24px 32px 32px;
-  border-radius: 24px;
-  background: var(--lesson-card);
-  border: 1px solid var(--lesson-item-card-border);
-}
-
-.project-page-detail-lessons-list {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-}
-
-.project-page-detail-lessons-item {
-  padding: 12px 16px;
-  border: 1px solid var(--border-card);
-  border-radius: 12px;
-  background: var(--lesson-item-card);
-  color: var(--lesson-item-card-text);
-}
-
-.project-page-detail-lessons-item-title {
-  margin: 0 0 8px;
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.project-page-detail-lessons-number {
-  color: var(--red);
-}
-
-.project-page-detail-lessons-text {
-  font-size: 12px;
-  line-height: 1.6;
-}
-@media (max-width: 900px) {
-  .project-page-detail-lessons-list {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 768px) {
-  .project-page-detail-intro {
-    flex-direction: column;
-    height: auto;
-  }
-
-  .project-page-detail-intro-image {
-    width: 100%;
-    height: 220px;
-  }
-
-  .project-page-detail-intro-content {
-    padding: 24px;
-  }
-
-  .project-page-detail-row {
-    flex-direction: column;
-  }
-
-  .project-page-detail-box,
-  .project-page-detail-tools,
-  .project-page-detail-developers {
-    flex: none;
-  }
-
-  .project-page-detail-developers-list {
-    grid-template-columns: 1fr;
-  }
-}
-
-.project-page-detail-top-back-link {
-  transition:
-    color 0.25s ease,
-    transform 0.25s ease;
-}
-
-.project-page-detail-top-back-link:hover {
-  color: var(--teal);
-  transform: translateX(-5px);
-}
-
-.project-page-detail-intro-image {
-  transition: transform 0.5s ease;
-}
-
-.project-page-detail-intro:hover .project-page-detail-intro-image {
-  transform: scale(1.04);
-}
-
-.project-page-detail-intro-site-button,
-.project-page-detail-intro-github-button {
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease,
-    filter 0.25s ease;
-}
-
-.project-page-detail-intro-site-button:hover,
-.project-page-detail-intro-github-button:hover {
-  transform: translateY(-4px);
-  filter: brightness(1.1);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
-}
-
-.project-page-detail-box {
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
-}
-
-.project-page-detail-box:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
-}
-
-.project-page-detail-tools-item {
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease,
-    border-color 0.25s ease;
-  cursor: default;
-}
-
-.project-page-detail-tools-item:hover {
-  transform: translateY(-4px) scale(1.04);
-  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
-  border-color: var(--teal);
-}
-
-.project-page-detail-developers-item {
+  font-size: 13px;
+  overflow-wrap: anywhere;
   transition:
     transform 0.25s ease,
     box-shadow 0.25s ease,
@@ -387,34 +332,60 @@
 }
 
 .project-page-detail-developers-item:hover {
-  transform: translateX(5px);
+  transform: translateX(4px);
   box-shadow: 0 5px 14px rgba(0, 0, 0, 0.14);
 }
 
 .project-page-detail-developers-image {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  object-fit: cover;
   transition: transform 0.3s ease;
 }
 
 .project-page-detail-developers-item:hover
   .project-page-detail-developers-image {
-  transform: scale(1.15);
+  transform: scale(1.1);
+}
+
+.project-page-detail-lessons {
+  padding: 26px 30px 30px;
+  border: 1px solid var(--lesson-item-card-border);
+  border-radius: 24px;
+  background: var(--lesson-card);
+}
+
+.project-page-detail-lessons-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
 }
 
 .project-page-detail-lessons-item {
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--border-card);
+  border-radius: 12px;
+  background: var(--lesson-item-card);
+  color: var(--lesson-item-card-text);
   transition:
     transform 0.3s ease,
     border-color 0.3s ease,
-    box-shadow 0.3s ease,
-    background-color 0.3s ease;
+    box-shadow 0.3s ease;
 }
 
 .project-page-detail-lessons-item:hover {
-  transform: translateY(-5px);
+  transform: translateY(-4px);
   border-color: var(--teal);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
 .project-page-detail-lessons-item-title {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 700;
   transition: color 0.25s ease;
 }
 
@@ -425,17 +396,218 @@
 
 .project-page-detail-lessons-number {
   display: inline-block;
+  color: var(--red);
   transition: transform 0.25s ease;
 }
 
 .project-page-detail-lessons-item:hover .project-page-detail-lessons-number {
-  transform: scale(1.15);
+  transform: scale(1.1);
+}
+
+.project-page-detail-lessons-text {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.7;
 }
 
 .project-page-detail a:focus-visible {
   outline: 3px solid var(--teal);
   outline-offset: 4px;
   border-radius: 6px;
+}
+
+@media (max-width: 1000px) {
+  .project-page-detail {
+    gap: 22px;
+    padding-inline: 32px;
+  }
+
+  .project-page-detail-intro {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    min-height: 320px;
+  }
+
+  .project-page-detail-intro-image,
+  .project-page-detail-intro .project-card-no-image {
+    min-height: 320px;
+  }
+
+  .project-page-detail-intro-content {
+    padding: 26px;
+  }
+
+  .project-page-detail-row {
+    gap: 18px;
+  }
+
+  .project-page-detail-box,
+  .project-page-detail-tools,
+  .project-page-detail-developers {
+    padding: 22px;
+  }
+
+  .project-page-detail-lessons-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .project-page-detail {
+    gap: 18px;
+    padding: 112px 18px 36px;
+  }
+
+  .project-page-detail-top {
+    align-items: flex-start;
+    font-size: 12px;
+  }
+
+  .project-page-detail-top-back-link {
+    gap: 6px;
+  }
+
+  .project-page-detail-top-date {
+    max-width: 48%;
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .project-page-detail-intro {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    border-radius: 16px;
+  }
+
+  .project-page-detail-intro-image {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    padding: 10px;
+    object-fit: contain;
+  }
+
+  .project-page-detail-intro .project-card-no-image {
+    width: 100%;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    padding: 16px;
+  }
+
+  .project-page-detail-intro-content {
+    gap: 12px;
+    padding: 22px 18px 24px;
+  }
+
+  .project-page-detail-intro-tag {
+    font-size: 11px;
+  }
+
+  .project-page-detail-intro-title {
+    font-size: 25px;
+  }
+
+  .project-page-detail-intro-text {
+    font-size: 13px;
+  }
+
+  .project-page-detail-intro-buttons {
+    gap: 10px;
+  }
+
+  .project-page-detail-intro-site-button,
+  .project-page-detail-intro-github-button {
+    padding: 8px 13px;
+    font-size: 12px;
+  }
+
+  .project-page-detail-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .project-page-detail-box,
+  .project-page-detail-tools,
+  .project-page-detail-developers {
+    flex: none;
+    width: 100%;
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .project-page-detail-box-title {
+    font-size: 20px;
+  }
+
+  .project-page-detail-box-text {
+    font-size: 13px;
+  }
+
+  .project-page-detail-tools-title,
+  .project-page-detail-developers-title,
+  .project-page-detail-lessons-title {
+    font-size: 18px;
+  }
+
+  .project-page-detail-developers-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .project-page-detail-developers-item {
+    font-size: 11px;
+  }
+
+  .project-page-detail-lessons {
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .project-page-detail-lessons-list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 400px) {
+  .project-page-detail {
+    padding-inline: 14px;
+  }
+
+  .project-page-detail-top {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .project-page-detail-top-date {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .project-page-detail-intro-title {
+    font-size: 22px;
+  }
+
+  .project-page-detail-intro-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .project-page-detail-intro-site-button,
+  .project-page-detail-intro-github-button {
+    width: 100%;
+  }
+
+  .project-page-detail-developers-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+[data-theme="dark"] .project-page-detail-intro-image {
+  background-color: #f4ecdf;
+  border-radius: 12px;
 }
 
 @media (hover: none) {
@@ -456,18 +628,4 @@
     transition: none !important;
     scroll-behavior: auto !important;
   }
-}
-
-[data-theme="dark"] .project-page-detail-intro-image {
-  background-color: #f4ecdf;
-  border-radius: 12px;
-  padding: 12px;
-}
-.website-icon {
-  width: 15px;
-  height: 15px;
-  color: var(--website-icon);
-}
-.project-page-detail-top-back-icon {
-  transform: rotate(180deg);
 }
