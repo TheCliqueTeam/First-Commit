@@ -1,0 +1,69 @@
+{
+  "id": 107,
+  "slug": "lost-and-found",
+  "date": "DEC 2025 - FEB 2026",
+  "tag": "Individual Portfolio",
+  "title": "Lost & Found",
+  "description": "A university Lost & Found frontend with an interactive campus map, location-based reporting, search, and category filters.",
+  "image": null,
+  "siteLink": null,
+  "githubLink": "https://github.com/sadsquadteam",
+  "problem": "Students need a way to report and find lost items across campus.",
+  "solution": "The frontend uses a campus map to show reports and includes search and category-based filtering.",
+  "tools": [
+    {
+      "name": "React",
+      "color": "teal"
+    },
+    {
+      "name": "HTML/CSS",
+      "color": "teal"
+    },
+    {
+      "name": "Python",
+      "color": "gray"
+    },
+    {
+      "name": "Django",
+      "color": "red"
+    },
+    {
+      "name": "PostgreSQL",
+      "color": "gray"
+    },
+    {
+      "name": "Docker",
+      "color": "gray"
+    },
+    {
+      "name": "Figma",
+      "color": "teal"
+    },
+    {
+      "name": "Jira",
+      "color": "gray"
+    }
+  ],
+  "developers": [
+    {
+      "name": "Eleena Hozhabri"
+    }
+  ],
+  "lessons": [
+    {
+      "number": "01",
+      "title": "Location-based UI",
+      "text": "An interactive campus map was used for location-based item reporting and visualization."
+    },
+    {
+      "number": "02",
+      "title": "Search and filters",
+      "text": "Search and category filtering help narrow down reported items."
+    },
+    {
+      "number": "03",
+      "title": "Scrum teamwork",
+      "text": "The six-member team collaborated using Scrum and Jira."
+    }
+  ]
+}

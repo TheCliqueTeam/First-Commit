@@ -1,0 +1,61 @@
+{
+  "id": 109,
+  "slug": "arcadia",
+  "date": "JUN 2026 - AUG 2026",
+  "tag": "Individual Portfolio",
+  "title": "Arcadia",
+  "description": "A Steam-inspired marketplace supporting game publishing, purchases, game items, promotions, festivals, and notifications.",
+  "image": null,
+  "siteLink": null,
+  "githubLink": "https://github.com/MS-Arcadia",
+  "problem": "Players need one place to discover games, make purchases, discuss titles, and find recommendations.",
+  "solution": "The marketplace combines game discovery, purchasing, forums, comments, personalized recommendations, and a mock payment service.",
+  "tools": [
+    {
+      "name": "Next.js",
+      "color": "teal"
+    },
+    {
+      "name": "TypeScript",
+      "color": "gray"
+    },
+    {
+      "name": "Python",
+      "color": "gray"
+    },
+    {
+      "name": "Kafka",
+      "color": "red"
+    },
+    {
+      "name": "Docker",
+      "color": "gray"
+    },
+    {
+      "name": "Grafana",
+      "color": "teal"
+    }
+  ],
+  "developers": [
+    {
+      "name": "Eleena Hozhabri"
+    }
+  ],
+  "lessons": [
+    {
+      "number": "01",
+      "title": "Microservices",
+      "text": "The marketplace was developed with a microservices-based architecture."
+    },
+    {
+      "number": "02",
+      "title": "Recommendations",
+      "text": "An LLM-based recommendation system was integrated into the project."
+    },
+    {
+      "number": "03",
+      "title": "Team delivery",
+      "text": "A six-member Scrum team used GitHub Projects to coordinate the work."
+    }
+  ]
+}

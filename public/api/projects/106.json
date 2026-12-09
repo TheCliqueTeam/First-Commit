@@ -1,0 +1,57 @@
+{
+  "id": 106,
+  "slug": "form-builder-platform",
+  "date": "APR 2025 - JUN 2026",
+  "tag": "Individual Portfolio",
+  "title": "Form Builder Platform",
+  "description": "A full-stack form-builder platform developed by a seven-member university team, similar to Porsline and Google Forms.",
+  "image": null,
+  "siteLink": null,
+  "githubLink": null,
+  "problem": "Creating and managing online forms can require a custom front end and back end.",
+  "solution": "The team built a form-builder application with a React frontend, Spring Boot backend, and PostgreSQL database.",
+  "tools": [
+    {
+      "name": "React",
+      "color": "teal"
+    },
+    {
+      "name": "JavaScript",
+      "color": "gray"
+    },
+    {
+      "name": "HTML/CSS",
+      "color": "teal"
+    },
+    {
+      "name": "Spring Boot",
+      "color": "red"
+    },
+    {
+      "name": "PostgreSQL",
+      "color": "gray"
+    }
+  ],
+  "developers": [
+    {
+      "name": "Eleena Hozhabri"
+    }
+  ],
+  "lessons": [
+    {
+      "number": "01",
+      "title": "Teamwork",
+      "text": "The project was developed as part of a seven-member university team."
+    },
+    {
+      "number": "02",
+      "title": "Full-stack development",
+      "text": "The frontend used React and the backend used Spring Boot."
+    },
+    {
+      "number": "03",
+      "title": "Data storage",
+      "text": "PostgreSQL was part of the application stack."
+    }
+  ]
+}
