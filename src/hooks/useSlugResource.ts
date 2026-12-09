@@ -15,47 +15,42 @@ interface UseSlugResourceOptions {
   errorMessage?: string;
 }
 
+interface StoredResource<T> {
+  slug: string;
+  state: ResourceState<T>;
+}
+
 export function useSlugResource<T>(
   slug: string,
   fetcher: ResourceFetcher<T>,
   options?: UseSlugResourceOptions,
 ): ResourceState<T> {
-  const [state, setState] = useState<ResourceState<T>>({
-    status: "loading",
-  });
+  const [resource, setResource] = useState<StoredResource<T> | null>(null);
 
   useEffect(() => {
-    if (!slug) {
-      setState({ status: "not-found" });
-      return;
-    }
+    if (!slug) return;
 
     const controller = new AbortController();
 
     async function fetchResource() {
-      setState({ status: "loading" });
-
       try {
         const data = await fetcher(slug, controller.signal);
 
-        if (controller.signal.aborted) {
-          return;
-        }
+        if (controller.signal.aborted) return;
 
-        if (data === null) {
-          setState({ status: "not-found" });
-          return;
-        }
-
-        setState({
-          status: "ready",
-          data,
+        setResource({
+          slug,
+          state:
+            data === null ? { status: "not-found" } : { status: "ready", data },
         });
       } catch {
         if (!controller.signal.aborted) {
-          setState({
-            status: "error",
-            message: options?.errorMessage ?? "Unable to load this resource.",
+          setResource({
+            slug,
+            state: {
+              status: "error",
+              message: options?.errorMessage ?? "Unable to load this resource.",
+            },
           });
         }
       }
@@ -66,5 +61,13 @@ export function useSlugResource<T>(
     return () => controller.abort();
   }, [slug, fetcher, options?.errorMessage]);
 
-  return state;
+  if (!slug) {
+    return { status: "not-found" };
+  }
+
+  if (!resource || resource.slug !== slug) {
+    return { status: "loading" };
+  }
+
+  return resource.state;
 }

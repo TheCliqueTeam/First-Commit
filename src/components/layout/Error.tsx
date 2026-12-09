@@ -39,7 +39,7 @@ export function ErrorPage({
           <h1>
             Error <span>500</span> —
             <br />
-            Something went wrong
+            {title}
           </h1>
 
           <p>{description}</p>
