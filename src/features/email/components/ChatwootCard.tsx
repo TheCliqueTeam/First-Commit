@@ -5,9 +5,9 @@ import InfoCard from "./InfoCard";
 
 const linkedinProfiles = [
   { name: "Yasaman", url: "https://www.linkedin.com/in/yasaman-nasiripey" },
-  { name: "Sara", url: "https://linkedin.com/in/sara-moradkhani" },
-  { name: "Mahsa", url: "https://linkedin.com/in/mahsa-mousavinia" },
-  { name: "Eleena", url: "https://linkedin.com/in/eleena-hozhabri" },
+  { name: "Sara", url: "https://www.linkedin.com/in/sara-moradkhani-40809224a/" },
+  { name: "Mahsa", url: "https://www.linkedin.com/in/mahsa-mousavinia/" },
+  { name: "Eleena", url: "https://www.linkedin.com/in/eleena-hozhabri-07aa50367/" },
 ];
 
 export default function ChatwootCard() {
