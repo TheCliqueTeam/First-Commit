@@ -64,7 +64,7 @@
 }
 
 .terminal__prompt {
-  color: var(--accent);
+  color: var(--header-link-hover);
 }
 
 .terminal__string {

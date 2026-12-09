@@ -7,36 +7,27 @@ import {
   notFoundLines,
   notFoundTypingCommands,
 } from "./notFoundContent";
+import type { ErrorButton, NotFoundProps } from "../../types/error-types";
 
-type notFoundProps = {
-  page: string;
-  content: string;
-};
+export default function NotFound({ title, content, buttons }: NotFoundProps) {
+  const allButtons: ErrorButton[] = [
+    {
+      link: "/",
+      text: "Back to root",
+      variant: "primary",
+    },
+    ...(buttons ?? []),
+  ];
 
-export default function NotFound({ page, content }: notFoundProps) {
   return (
     <div className="grid">
       <section className="not-found">
         <div className="not-found-text">
           <ErrorBadge />
-          {page === "not found" ? (
-            <>
-              <ErrorContent title="Commit" content={content} />
-              <ErrorActions
-                link={["/", "/projects"]}
-                buttonText={["Back to root", "See our projects"]}
-              />
-            </>
-          ) : (
-            <>
-              <ErrorContent title="Resume" content={content} />
-              <ErrorActions
-                link={["/", "/contributors"]}
-                buttonText={["Back to root", "See contributors"]}
-              />
-            </>
-          )}
+          <ErrorContent title={title} content={content} />
+          <ErrorActions buttons={allButtons} />
         </div>
+
         <div className="not-found-terminal">
           <TerminalWindow
             title={notFoundTitle}

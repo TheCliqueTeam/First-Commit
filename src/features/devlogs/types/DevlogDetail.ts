@@ -1,6 +1,11 @@
 export type DevlogDetailSection = {
   heading?: string;
   paragraphs: string[];
+  codeBlocks?: {
+    language: string;
+    code: string;
+  }[];
+  paragraphsAfterCode?: string[];
   callout?: {
     title: string;
     body: string;

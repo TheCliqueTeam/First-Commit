@@ -1,19 +1,22 @@
 import { Link } from "react-router-dom";
+import type { ErrorButton } from "../../types/error-types";
 
-type ErrorProps = {
-    link: [string, string];
-    buttonText: [string, string];
-}
+type ErrorActionsProps = {
+  buttons: ErrorButton[];
+};
 
-export default function ErrorActions({link, buttonText} : ErrorProps){
-    return(
-        <div className="error-actions">
-            <Link to={link[0]} className="error-button error-button-primary">
-                {buttonText[0]}
-            </Link>
-            <Link to={link[1]} className="error-button error-button-secondary">
-                {buttonText[1]}
-            </Link>
-        </div>
-    )
+export default function ErrorActions({ buttons }: ErrorActionsProps) {
+  return (
+    <div className="error-actions">
+      {buttons.map(({ link, text, variant = "secondary" }) => (
+        <Link
+          key={link}
+          to={link}
+          className={`error-button error-button-${variant}`}
+        >
+          {text}
+        </Link>
+      ))}
+    </div>
+  );
 }

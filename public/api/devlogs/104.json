@@ -1,20 +1,21 @@
 {
   "id": 104,
-  "slug": "building-as-the-clique",
+  "slug": "Code review is more than finding bugs",
   "introduction": [
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu."
+    "A look at how github pull requests helped our team share feedback, solve problems, improve code quality, and grow together as developers."
   ],
   "sections": [
     {
-      "heading": "Learning together",
+      "heading": "Learning from Each Other",
       "paragraphs": [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu.",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu.",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu."
+      "During our First Commit project, we used GitHub Pull Requests as a way to share our work and get feedback from other team members. Each contribution could be reviewed by others, who could leave comments, identify potential issues, and suggest improvements before the code was merged.",
+      "Whenever we faced a challenge or felt unsure about an implementation, we could ask teammates for help, discuss different solutions, and learn from their experience. These discussions helped us understand the reasoning behind different approaches instead of simply accepting changes without understanding them.",
+      "Reviewing each other's work also helped us notice details we might have missed when working alone. Sometimes, a small suggestion or a simple question led us to a better solution.",
+      "Wee were not just checking each other's code; we were helping one another improve, make better decisions, and contribute more confidently to the project."
       ],
       "callout": {
         "title": "What we keep learning",
-        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu."
+        "body": "Working with GitHub Pull Requests taught us that collaboration is an essential part of becoming better developers. Through reviewing, discussing, and sharing feedback, we learned to approach problems from different perspectives and improve the quality of our code. The First Commit project showed us that teamwork is not only about completing tasks together, but also about learning from one another, building confidence, and growing as developers. Ultimately, every review and discussion became an opportunity to improve, both individually and as a team."
       }
     }
   ]
