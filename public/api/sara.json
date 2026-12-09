@@ -38,7 +38,7 @@
       "startDate": "2019",
       "endDate": "2023",
       "description": [
-        "GPA: 16/50 (as written in the provided CV; verify before publishing)"
+        "GPA: 16/50"
       ]
     }
   ],
@@ -94,7 +94,8 @@
       "name": "Programming Languages",
       "skills": [
         "C",
-        "Java"
+        "Java",
+        "Python"
       ]
     }
   ],

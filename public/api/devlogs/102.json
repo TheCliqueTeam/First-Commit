@@ -1,20 +1,20 @@
 {
   "id": 102,
-  "slug": "designing-a-shared-workflow",
+"slug": "how-we-worked-with-git-branches-and-pull-requests",
   "introduction": [
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu."
+    "Working with Git was an important part of our project. Since all of us were working on the same project at the same time, we needed a clear way to manage our code and avoid conflicts. We decided to use branches and Pull Requests to make our teamwork easier and more organized.",
+        "Instead of making changes directly on the main branch, each team member created a separate branch from main for their task. For example, when we wanted to build a new page or add a feature, we created a branch with a name related to that task. This helped us keep different parts of the project separate and made it easier to work on multiple tasks at the same time.",
+        "After finishing a task, we committed our changes and pushed the branch to GitHub. Then, we opened a PR to merge our work into the main branch. Other team members could review the changes, leave comments, and approve  the code before it was merged. This process helped us find problems and keep the main branch more stable."
   ],
   "sections": [
     {
-      "heading": "Working together",
+      "heading": "",
       "paragraphs": [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu.",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu.",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu."
+        
       ],
       "callout": {
-        "title": "A simple team habit",
-        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu."
+        "title": "When Things Go Wrong with Git",
+        "body": "I must admit that working with Git was not always easy. One of the challenges I faced was accidentally making a commit on the wrong branch. I had to find a way to move that commit to the correct branch without losing it and I did. I used git cherry-pick to apply the commit to the right branch and then removed it from the wrong branch. This experience helped me understand what a privilege it is to use Git cause almost every mistake can be fixed. \n\n And this is how Git has become a good friend of mine.Thanks to our First Commit project💞"
       }
     }
   ]

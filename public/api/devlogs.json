@@ -14,11 +14,11 @@
   },
   {
     "id": 102,
-    "slug": "designing-a-shared-workflow",
+    "slug": "How We Worked with Git Branches and Pull Requests",
     "category": "Technical",
-    "dateTime": "2026-12-06",
-    "title": "Designing a shared workflow for a small team",
-    "excerpt": "A placeholder article about organizing work and sharing decisions.",
+    "dateTime": "2026-12-08",
+    "title": "How We Worked with Git Branches and Pull Requests",
+    "excerpt": "The story of how Git has become a good friend of mine.",
     "accent": "teal",
     "author": {
       "name": "Sara MoradKhani",
@@ -51,6 +51,19 @@
       "role": "Frontend Developer"
     }
   },
+   {
+    "id": 105,
+    "slug": "why-we-chose-react-router-instead-of-tanstack-router",
+    "category": "Technical",
+    "dateTime": "2026-12-09",
+    "title": " Why We Chose React Router Instead of TanStack Router",
+    "excerpt": "Why we chose React Router over TanStack Router for our team project, considering our project needs, team experience, learning time, and deadline. We wanted a simple and familiar solution that was easy to understand and offered all the routing features we needed without unnecessary complexity.",
+    "accent": "blue",
+    "author": {
+      "name": "Sara MoradKhani",
+      "role": "Frontend Developer"
+    }
+  },
   {
     "id": 106,
     "slug": "organizing-frontend-team-workflow",
@@ -62,6 +75,19 @@
     "author": {
       "name": "Eleena Hozhabri",
       "role": "Design & Integration"
+    }
+  },
+    {
+    "id": 107,
+    "slug": "how-we-built-a-custom-404-page-in-react",
+    "category": "Technical",
+    "dateTime": "2026-12-09",
+    "title": "How We Built a Custom 404 Page in React",
+    "excerpt": "How we built a custom 404 page for our First-Commit project using React Router, divided it into smaller components, and made it easier for users to navigate when they visit an invalid URL.",
+    "accent": "red",
+    "author": {
+      "name": "Sara MoradKhani",
+      "role": "Frontend Developer"
     }
   }
 ]
