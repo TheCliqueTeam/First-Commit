@@ -4,23 +4,62 @@
   "date": "OCT - NOV 2026",
   "tag": "Individual Portfolio",
   "title": "Premature Optimization",
-  "description": "An online supermarket like Snap Market, built with React.",
+  "description": "A responsive online supermarket with product browsing, promotional banners, carousels, and shopping cart functionality.",
   "image": null,
   "siteLink": "https://premature-optimization-shop.vercel.app/",
   "githubLink": "https://github.com/ElinaH83/premature-optimization-shop.git",
   "problem": "Shoppers need an uncluttered catalog and a straightforward way to find products.",
-  "solution": "Premature Optimization builds the supermarket experience as a responsive React storefront.",
+  "solution": "The store uses React and TypeScript for its shopping experience, TanStack Router for navigation, GSAP for animations, and Notyf for notifications.",
   "tools": [
-    { "name": "React", "color": "teal" },
-    { "name": "JavaScript", "color": "gray" },
-    { "name": "HTML/CSS", "color": "teal" }
+    {
+      "name": "React",
+      "color": "teal"
+    },
+    {
+      "name": "TypeScript",
+      "color": "gray"
+    },
+    {
+      "name": "Vite",
+      "color": "red"
+    },
+    {
+      "name": "TanStack Router",
+      "color": "red"
+    },
+    {
+      "name": "GSAP",
+      "color": "teal"
+    },
+    {
+      "name": "Notyf",
+      "color": "gray"
+    },
+    {
+      "name": "OXLint",
+      "color": "gray"
+    }
   ],
   "developers": [
-    { "name": "Eleena Hozhabri", "image": "/api/images/Elina.webp" }
+    {
+      "name": "Eleena Hozhabri"
+    }
   ],
   "lessons": [
-    { "number": "01", "title": "Planning", "text": "Organizing the product flow before building each screen." },
-    { "number": "02", "title": "Reusable components", "text": "Keeping repeated product UI consistent with shared components." },
-    { "number": "03", "title": "Responsive design", "text": "Making the store usable across different screen sizes." }
+    {
+      "number": "01",
+      "title": "Planning",
+      "text": "Organizing the product flow before building each screen."
+    },
+    {
+      "number": "02",
+      "title": "Reusable components",
+      "text": "Keeping repeated product UI consistent with shared components."
+    },
+    {
+      "number": "03",
+      "title": "Responsive design",
+      "text": "Making the store usable across different screen sizes."
+    }
   ]
 }

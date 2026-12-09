@@ -1,0 +1,73 @@
+{
+  "id": 108,
+  "slug": "connecta",
+  "date": "DEC 2025 - FEB 2026",
+  "tag": "Individual Portfolio",
+  "title": "Connecta",
+  "description": "A LinkedIn-inspired platform with profiles, posts, connections, messaging, and notifications.",
+  "image": null,
+  "siteLink": null,
+  "githubLink": "https://hamgit.ir/agileproject",
+  "problem": "Professional networking involves profiles, posts, connections, and messaging that need to work together.",
+  "solution": "The frontend brings these networking features together in one LinkedIn-inspired platform.",
+  "tools": [
+    {
+      "name": "React",
+      "color": "teal"
+    },
+    {
+      "name": "HTML/CSS",
+      "color": "teal"
+    },
+    {
+      "name": "Python",
+      "color": "gray"
+    },
+    {
+      "name": "Django",
+      "color": "red"
+    },
+    {
+      "name": "PostgreSQL",
+      "color": "gray"
+    },
+    {
+      "name": "Docker",
+      "color": "gray"
+    },
+    {
+      "name": "Figma",
+      "color": "teal"
+    },
+    {
+      "name": "GitLab Board",
+      "color": "red"
+    },
+    {
+      "name": "Trello",
+      "color": "gray"
+    }
+  ],
+  "developers": [
+    {
+      "name": "Eleena Hozhabri"
+    }
+  ],
+  "lessons": [
+    {
+      "number": "01",
+      "title": "Team planning",
+      "text": "The five-member team coordinated its work with GitLab Board and Trello."
+    },
+    {
+      "number": "02",
+      "title": "Lean practices",
+      "text": "The team applied DAD Lean practices during development."
+    },
+    {
+      "number": "03",
+      "title": "Maintainability",
+      "text": "Refactoring was used to improve code quality and maintainability."
+    }
+  ]
+}

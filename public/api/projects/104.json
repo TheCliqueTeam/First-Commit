@@ -11,16 +11,39 @@
   "problem": "Customers need a predictable way to browse grocery items and move through the store.",
   "solution": "Code Smell provides a responsive supermarket storefront built from maintainable React components.",
   "tools": [
-    { "name": "React", "color": "teal" },
-    { "name": "JavaScript", "color": "gray" },
-    { "name": "HTML/CSS", "color": "teal" }
+    {
+      "name": "React",
+      "color": "teal"
+    },
+    {
+      "name": "JavaScript",
+      "color": "gray"
+    },
+    {
+      "name": "HTML/CSS",
+      "color": "teal"
+    }
   ],
   "developers": [
-    { "name": "Mahsa Mousavinia" }
+    {
+      "name": "Mahsa Mousavinia"
+    }
   ],
   "lessons": [
-    { "number": "01", "title": "Planning", "text": "Organizing the product flow before building each screen." },
-    { "number": "02", "title": "Reusable components", "text": "Keeping repeated product UI consistent with shared components." },
-    { "number": "03", "title": "Responsive design", "text": "Making the store usable across different screen sizes." }
+    {
+      "number": "01",
+      "title": "Planning",
+      "text": "Organizing the product flow before building each screen."
+    },
+    {
+      "number": "02",
+      "title": "Reusable components",
+      "text": "Keeping repeated product UI consistent with shared components."
+    },
+    {
+      "number": "03",
+      "title": "Responsive design",
+      "text": "Making the store usable across different screen sizes."
+    }
   ]
 }

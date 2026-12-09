@@ -4,23 +4,46 @@
   "date": "OCT - NOV 2026",
   "tag": "Individual Portfolio",
   "title": "Info Hiding",
-  "description": "An online supermarket like Snap Market, built with React.",
+  "description": "An educational supermarket app built with reusable React components and TypeScript, using API-based product data and cart-related UI.",
   "image": null,
   "siteLink": "https://supermarket-nine-opal.vercel.app/",
   "githubLink": "https://github.com/nasiriyasaman/Supermarket.git",
   "problem": "Shoppers need a clear way to browse products and understand the store without a confusing interface.",
-  "solution": "Info Hiding presents the supermarket catalog in a responsive React storefront with reusable product components.",
+  "solution": "The app combines reusable React components with API-based product data, cart-related UI, and deployment configuration.",
   "tools": [
-    { "name": "React", "color": "teal" },
-    { "name": "JavaScript", "color": "gray" },
-    { "name": "HTML/CSS", "color": "teal" }
+    {
+      "name": "React",
+      "color": "teal"
+    },
+    {
+      "name": "TypeScript",
+      "color": "gray"
+    },
+    {
+      "name": "Vite",
+      "color": "red"
+    }
   ],
   "developers": [
-    { "name": "Yasaman Nasiri" }
+    {
+      "name": "Yasaman Nasiri"
+    }
   ],
   "lessons": [
-    { "number": "01", "title": "Planning", "text": "Organizing the product flow before building each screen." },
-    { "number": "02", "title": "Reusable components", "text": "Keeping repeated product UI consistent with shared components." },
-    { "number": "03", "title": "Responsive design", "text": "Making the store usable across different screen sizes." }
+    {
+      "number": "01",
+      "title": "Planning",
+      "text": "Organizing the product flow before building each screen."
+    },
+    {
+      "number": "02",
+      "title": "Reusable components",
+      "text": "Keeping repeated product UI consistent with shared components."
+    },
+    {
+      "number": "03",
+      "title": "Responsive design",
+      "text": "Making the store usable across different screen sizes."
+    }
   ]
 }
