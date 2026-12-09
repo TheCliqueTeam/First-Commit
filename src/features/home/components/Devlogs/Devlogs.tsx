@@ -181,8 +181,7 @@ export default function Devlogs({
             >
               <Link
                 className="devlogs__see-all"
-                to="/"
-                onClick={(event) => event.preventDefault()}
+                to="/devlogs"
                 aria-label="See all devlogs. Devlog page is not connected yet."
               >
                 <span>See all</span>

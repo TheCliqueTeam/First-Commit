@@ -26,14 +26,14 @@
 
 .devlogs__eyebrow {
   margin: 0 0 0.25rem;
-  color: var(--teal);
+  color: var(--header-link-hover);
   font-size: 0.875rem;
   line-height: 1.4;
 }
 
 .devlogs__heading {
   margin: 0;
-  color: var(--page-title);
+  color: var(--text-dark);
   font-size: clamp(1.5rem, 2.4vw, 2rem);
   font-weight: 700;
   letter-spacing: -0.04em;
@@ -220,7 +220,7 @@
 
 .devlogs__card-title {
   margin: 1rem 0 0.45rem;
-  color: var(--light-cream);
+  color: var(--text-light);
   font-size: clamp(1rem, 1.25vw, 1.25rem);
   font-weight: 700;
   line-height: 1.4;
@@ -283,7 +283,7 @@
   align-items: center;
   gap: 0.35rem;
   padding: 0.35rem 0;
-  color: var(--red);
+  color: var(--more-button);
   font-size: 0.62rem;
   text-decoration: none;
   cursor: pointer;
@@ -291,14 +291,9 @@
 }
 
 .devlogs__article-link:hover {
-  color: var(--dark-red);
+  color: var(--red);
   text-decoration: underline;
   text-underline-offset: 0.2em;
-}
-
-.devlogs__article-link img {
-  width: 0.5625rem;
-  aspect-ratio: 1;
 }
 
 .devlogs__slide--see-all {
@@ -316,7 +311,7 @@
   border: 0;
   border-radius: 1.33rem;
   background: transparent;
-  color: var(--red);
+  color: var(--more-button);
   font-size: 1.25rem;
   cursor: pointer;
   text-decoration: none;
@@ -335,7 +330,7 @@
 }
 
 .arrow-icon {
-  color: var(--red);
+  color: var(--more-button);
 }
 
 .carousel-right-arrow-icon,
@@ -350,7 +345,7 @@
 }
 
 .rotated-arrow-icon {
-  color: var(--red);
+  color: var(--more-button);
   transform: rotate(-45deg);
   width: 18px;
   height: 18px;
