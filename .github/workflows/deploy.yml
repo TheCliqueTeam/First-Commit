@@ -28,7 +28,7 @@ jobs:
 
       - name: Pull Vercel configuration
         run: |
-          if [ "${GITHUB_REF}" = "refs/heads/main" ]; then
+          if [ "$GITHUB_REF_NAME" = "main" ]; then
             vercel pull --yes --environment=production
           else
             vercel pull --yes --environment=preview
@@ -36,7 +36,7 @@ jobs:
 
       - name: Build project
         run: |
-          if [ "${GITHUB_REF}" = "refs/heads/main" ]; then
+          if [ "$GITHUB_REF_NAME" = "main" ]; then
             vercel build --prod
           else
             vercel build
@@ -44,7 +44,7 @@ jobs:
 
       - name: Deploy to Vercel
         run: |
-          if [ "${GITHUB_REF}" = "refs/heads/main" ]; then
+          if [ "$GITHUB_REF_NAME" = "main" ]; then
             vercel deploy --prebuilt --prod
           else
             vercel deploy --prebuilt
