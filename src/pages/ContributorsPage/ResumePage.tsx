@@ -1,6 +1,8 @@
 import { useParams } from "react-router-dom";
 
-import { useResume } from "../../hooks/useResume";
+import { getResume } from "../../features/contributors/api/resume-api";
+import type { Resume } from "../../features/contributors/types/resume-types";
+import { useSlugResource } from "../../hooks/useSlugResource";
 
 import {
   HeaderActions,
@@ -13,12 +15,15 @@ import {
   EducationSection,
   ProjectsSection,
 } from "../../features/contributors";
+
 import NotFound from "../../components/layout/NotFound";
+import { ErrorPage } from "../../components/layout/Error";
 
 import eleenaImage from "../../assets/images/Elina.webp";
 import saraImage from "../../assets/images/Sara.webp";
 import mahsaImage from "../../assets/images/Mahsa.webp";
 import yasamanImage from "../../assets/images/Yasaman.webp";
+
 import pianoImage from "../../assets/images/resume/interests/piano.webp";
 import blackCatImage from "../../assets/images/resume/interests/black-cat.webp";
 import whiteCatImage from "../../assets/images/resume/interests/white-cat.webp";
@@ -49,29 +54,44 @@ const profileAssets: Record<
 export function ResumePage() {
   const { slug = "" } = useParams<{ slug: string }>();
 
-  const { resume, loading, error } = useResume(slug);
+  const state = useSlugResource<Resume>(slug, getResume, {
+    errorMessage: "Unable to load this resume.",
+  });
 
-
-  if (loading) {
+  if (state.status === "loading") {
     return <p className="resume-loading">Loading resume...</p>;
   }
 
-  if (error || !resume) {
+  if (state.status === "error") {
+    return <ErrorPage/>
+  }
+
+  if (state.status === "not-found") {
     return (
       <NotFound
-        page="resume"
-        content={error || "This resume does not exist."}
+        title="Resume"
+        content="This resume does not exist."
+        buttons={[
+          {
+            link: "/contributors",
+            text: "Meet The Clique",
+            variant: "secondary",
+          },
+        ]}
       />
     );
   }
 
-  const assets = profileAssets[slug];
+  const resume = state.data;
+  const assets = profileAssets[slug ?? ""];
 
   return (
     <div className="grid">
       <main className="resume-page">
-        <HeaderActions resumeFile={resume.resumeFile}
-         availability={resume.availability}  />
+        <HeaderActions
+          resumeFile={resume.resumeFile}
+          availability={resume.availability}
+        />
 
         <ProfileIntroduction
           profile={resume.profile}
@@ -83,14 +103,18 @@ export function ResumePage() {
           {/* Left column */}
           <div className="resume-column">
             <AboutSection summary={resume.summary} />
+
             <SkillsSection skills={resume.skills} />
+
             <DevLogsSection devLogs={resume.devLogs} />
           </div>
 
           {/* Right column */}
           <div className="resume-column">
             <ExperienceSection experiences={resume.experience} />
+
             <EducationSection education={resume.education} />
+
             <CertificatesSection certificates={resume.certificates} />
           </div>
         </div>

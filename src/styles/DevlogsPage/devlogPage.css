@@ -5,7 +5,7 @@
   max-width: 1440px;
   min-height: 100vh;
   margin: 0 auto;
-  padding: 120px 4.2% 48px;
+  padding: 80px 4.2% 48px;
   display: flex;
   flex-direction: column;
   gap: 54px;
@@ -32,7 +32,7 @@
   margin: 0;
   font-size: 16px;
   line-height: 21px;
-  color: var(--light-teal);
+  color: var(--header-link-hover);
 }
 
 .devlog-page-title-dot {
