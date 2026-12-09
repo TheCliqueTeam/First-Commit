@@ -315,7 +315,6 @@
   }
 }
 
-/* Keep long code lines scrollable inside their own window on narrow screens. */
 .devlog-details__code {
   overflow-x: auto;
   overscroll-behavior-inline: contain;
