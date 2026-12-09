@@ -126,19 +126,20 @@
 }
 
 :is(.home-projects, .projects-page) .project-preview {
-  position: relative;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  height: auto;
+  aspect-ratio: 16/9;
+  padding: 0;
   overflow: hidden;
-  border-radius: 14px;
-  background: var(--bg-button-light-blue);
+  border-radius: 16px;
+  background: transparent;
 }
 
 :is(.home-projects, .projects-page) .project-preview img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
 }
 
