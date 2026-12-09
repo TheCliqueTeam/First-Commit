@@ -93,6 +93,8 @@
   --terminal-dot-red: var(--red);
   --terminal-dot-yellow: var(--blue);
   --terminal-dot-green: var(--teal);
+
+  --more-button: var(--red);
 }
 
 .app[data-theme="dark"] {
@@ -197,4 +199,6 @@
   --terminal-dot-red: var(--red);
   --terminal-dot-yellow: var(--error-description);
   --terminal-dot-green: var(--light-teal);
+
+  --more-button: var(--pink);
 }

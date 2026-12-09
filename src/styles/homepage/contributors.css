@@ -36,7 +36,7 @@
   font-weight: 400;
   font-size: 20px;
   line-height: 26px;
-  color: var(--teal);
+  color: var(--header-link-hover);
 }
 .page-title {
   margin: 0;
@@ -44,7 +44,7 @@
   font-weight: 700;
   font-size: 40px;
   line-height: 1.3;
-  color: var(--dark-blue);
+  color: var(--text-dark);
 }
 
 .page-description {
@@ -60,7 +60,7 @@
   align-items: center;
   text-decoration: none;
   gap: 8px;
-  color: var(--red);
+  color: var(--more-button);
 }
 
 .team-intro {
@@ -95,7 +95,7 @@
 }
 
 .arrow-icon {
-  color: var(--red);
+  color: var(--more-button);
 }
 
 .arrow-chatwoot-icon{
@@ -163,6 +163,7 @@
   white-space: nowrap;
   height: 50px;
   box-sizing: border-box;
+  text-decoration: none;
   transition:
     transform 0.2s ease,
     box-shadow 0.2s ease,
@@ -189,7 +190,7 @@
 .chat-button svg {
   transition: transform 0.2s ease;
 }
-.chat-button:hover img {
+.arrow-chatwoot-icon:hover {
   transform: translateX(4px);
 }
 .contributors-header-button {
@@ -203,10 +204,12 @@
 }
 .contributors-header-button:hover {
   text-decoration: underline;
-  text-decoration-color: var(--red);
-  text-decoration-thickness: 2px;
   text-underline-offset: 6px;
-  color: #8f0623;
+  transform: translateX(3px);
+}
+
+.contributors-header-button:active {
+  transform: translateX(1px);
 }
 @media (prefers-reduced-motion: reduce) {
   * {
@@ -264,7 +267,7 @@
   font-size: 20px;
   line-height: 1.5;
   text-align: center;
-  color: var(--dark-blue);
+  color: var(--text-dark);
 }
 .contributor-name p {
   margin: 0;
@@ -459,6 +462,7 @@
     min-width: 0;
     gap: 18px;
     font-size: 14px;
+    text-decoration: none;
   }
 
   .contributors-list {

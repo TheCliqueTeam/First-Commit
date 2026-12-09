@@ -8,9 +8,7 @@
   font-family: "Lilex", Consolas, monospace;
   letter-spacing: normal;
   background-color: var(--bg);
-  background-image:
-    linear-gradient(var(--grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-image: inherit;
   background-size: 46px 46px;
   border-block: 1px solid var(--grid);
 }
@@ -49,7 +47,7 @@
   margin: 0 0 -7px;
   border-radius: 7px;
   background: transparent;
-  color: var(--pink, var(--red));
+  color: var(--more-button);
   font-size: 20px;
   white-space: nowrap;
   transition:
@@ -364,7 +362,7 @@
 }
 
 .arrow-icon{
-   color: var(--red);
+   color: var(--more-button);
 }
 
 .rotate-arrow{

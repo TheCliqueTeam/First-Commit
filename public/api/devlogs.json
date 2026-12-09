@@ -45,7 +45,7 @@
     "dateTime": "2026-12-06",
     "title": "Building as The Clique",
     "excerpt": "A placeholder article about learning, collaboration, and building together.",
-    "accent": "navy",
+    "accent": "blue",
     "author": {
       "name": "Yasaman Nasiri",
       "role": "Frontend Developer"
@@ -58,7 +58,7 @@
     "dateTime": "2026-12-09",
     "title": " Why We Chose React Router Instead of TanStack Router",
     "excerpt": "Why we chose React Router over TanStack Router for our team project, considering our project needs, team experience, learning time, and deadline. We wanted a simple and familiar solution that was easy to understand and offered all the routing features we needed without unnecessary complexity.",
-    "accent": "blue",
+    "accent": "teal",
     "author": {
       "name": "Sara MoradKhani",
       "role": "Frontend Developer"
@@ -71,7 +71,7 @@
     "dateTime": "2026-12-09",
     "title": "How We Divided Tasks in Our Frontend Team",
     "excerpt": "How we used GitHub and a shared project board to divide responsibilities, track progress, and collaborate.",
-    "accent": "teal",
+    "accent": "red",
     "author": {
       "name": "Eleena Hozhabri",
       "role": "Design & Integration"
@@ -84,7 +84,7 @@
     "dateTime": "2026-12-09",
     "title": "How We Built a Custom 404 Page in React",
     "excerpt": "How we built a custom 404 page for our First-Commit project using React Router, divided it into smaller components, and made it easier for users to navigate when they visit an invalid URL.",
-    "accent": "red",
+    "accent": "blue",
     "author": {
       "name": "Sara MoradKhani",
       "role": "Frontend Developer"
