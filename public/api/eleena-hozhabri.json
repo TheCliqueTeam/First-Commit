@@ -51,6 +51,7 @@
   "projects": [
     {
       "title": "Form Builder Platform",
+      "slug": "form-builder-platform",
       "image": "/resumes/project/eleena/form-builder.webp",
       "startDate": "Apr 2025",
       "endDate": "Jun 2026",
@@ -63,6 +64,7 @@
     },
     {
       "title": "Lost & Found",
+      "slug": "lost-and-found",
       "image": "/resumes/project/eleena/lost-found.webp",
       "subtitle": "University Platform",
       "startDate": "Dec 2025",
@@ -76,6 +78,7 @@
     },
     {
       "title": "Connecta",
+      "slug": "connecta",
       "image": "/resumes/project/eleena/connecta.webp",
       "subtitle": "Professional Networking Platform",
       "startDate": "Dec 2025",
@@ -89,6 +92,7 @@
     },
     {
       "title": "Arcadia",
+      "slug": "arcadia",
       "image": "/resumes/project/eleena/arcadia.webp",
       "subtitle": "Microservice-based Game Marketplace",
       "startDate": "Jun 2026",
@@ -102,6 +106,7 @@
     },
     {
       "title": "Suprino",
+      "slug": "premature-optimization-shop",
       "image": "/resumes/project/eleena/suprino.webp",
       "subtitle": "Online Supermarket",
       "startDate": "Sep 2026",
@@ -115,6 +120,7 @@
     },
     {
       "title": "First Commit",
+      "slug": "first-commit",
       "image": "/resumes/project/firstcommit.webp",
       "subtitle": "Team Portfolio",
       "startDate": "Dec 2026",

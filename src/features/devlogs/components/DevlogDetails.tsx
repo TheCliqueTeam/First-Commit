@@ -21,7 +21,6 @@ export function DevlogDetails({ devlog }: DevlogDetailsProps) {
   const authorImage = authorImages[devlog.author.name];
 
   return (
-    <div className="grid">
       <div className="devlog-details">
         <Link className="devlog-details__back" to="/devlogs">
           <span className="devlog-details__back-icon" aria-hidden="true">
@@ -111,6 +110,5 @@ export function DevlogDetails({ devlog }: DevlogDetailsProps) {
           </footer>
         </article>
       </div>
-    </div>
   );
 }

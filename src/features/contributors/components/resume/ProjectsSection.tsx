@@ -2,6 +2,7 @@ import { useRef } from "react";
 import type { Project } from "../../types/resume-types";
 import { RightLineArrowIcon } from "../../../../assets/icons/arrows/RightArrowsIcon";
 import { formatDateRange } from "../../lib/formatDate";
+import { Link } from "react-router-dom";
 
 interface ProjectsSectionProps {
   projects: Project[];
@@ -73,7 +74,7 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
 
             <div className="project-card-info">
               <div className="project-card-heading">
-                <h3 className="project-card-title">{project.title}</h3>
+                <Link to={`/projects/${project.slug}`} className="project-card-title">{project.title}</Link>
 
                 {(project.startDate || project.endDate) && (
                   <time className="project-card-date">

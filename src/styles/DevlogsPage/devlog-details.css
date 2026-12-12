@@ -193,8 +193,7 @@
 
   box-shadow: 0 0.5rem 1.25rem
     color-mix(in srgb, var(--dark-blue) 12%, transparent);
-
-  font-family: "Lilex", "Fira Code", monospace;
+    
   font-size: 0.85rem;
 }
 
