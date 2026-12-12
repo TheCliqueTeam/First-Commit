@@ -6,6 +6,7 @@ import { useDevlogPageFilter } from "../../../hooks/devlogPage/useDevlogPageFilt
 import { DevlogPageFilters } from "./DevlogPageFilters";
 import DevlogPageList from "./DevlogPageList";
 import DevlogPageTitle from "./DevlogPageTitle";
+import DevlogPageSkeleton from "./DevlogPageSkeleton";
 
 import ElinaImage from "../../../assets/images/Elina.webp";
 import MahsaImage from "../../../assets/images/Mahsa.webp";
@@ -75,11 +76,7 @@ export default function DevlogPageSection() {
             )}
           </div>
 
-          {loadState === "loading" && (
-            <p className="devlog-page-list-empty" role="status">
-              Loading devlogs…
-            </p>
-          )}
+          {loadState === "loading" && <DevlogPageSkeleton />}
           {loadState === "error" && (
             <p className="devlog-page-list-empty" role="alert">
               Could not load devlogs. Please try again later.
