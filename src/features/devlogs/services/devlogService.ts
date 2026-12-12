@@ -13,7 +13,9 @@ function isRecord(value: unknown): value is Record<string, unknown> {
 }
 
 function isStringArray(value: unknown): value is string[] {
-  return Array.isArray(value) && value.every((item) => typeof item === "string");
+  return (
+    Array.isArray(value) && value.every((item) => typeof item === "string")
+  );
 }
 
 function isDevlogSummary(value: unknown): value is DevlogSummary {
@@ -32,7 +34,8 @@ function isDevlogSummary(value: unknown): value is DevlogSummary {
     typeof value.accent === "string" &&
     ["blue", "teal", "red", "navy"].includes(value.accent) &&
     typeof value.author.name === "string" &&
-    typeof value.author.role === "string"
+    typeof value.author.role === "string" &&
+    typeof value.author.slug === "string"
   );
 }
 
@@ -78,7 +81,9 @@ async function getJSON(url: string, signal: AbortSignal): Promise<unknown> {
   return response.json();
 }
 
-export async function getDevlogs(signal: AbortSignal): Promise<DevlogSummary[]> {
+export async function getDevlogs(
+  signal: AbortSignal,
+): Promise<DevlogSummary[]> {
   const data = await getJSON(DEVLOGS_URL, signal);
 
   if (!Array.isArray(data) || !data.every(isDevlogSummary)) {
@@ -99,10 +104,7 @@ export async function getDevlogPageBySlug(
     return null;
   }
 
-  const data = await getJSON(
-    DEVLOG_DETAILS_URL + summary.id + ".json",
-    signal,
-  );
+  const data = await getJSON(DEVLOG_DETAILS_URL + summary.id + ".json", signal);
 
   if (
     !isDevlogContent(data) ||

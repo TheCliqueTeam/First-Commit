@@ -344,3 +344,35 @@
     line-height: 1.65;
   }
 }
+
+.devlog-details__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.75rem;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--command-border);
+  color: var(--description);
+}
+
+.devlog-details__footer p {
+  margin: 0;
+}
+
+.devlog-details__footer a {
+  color: var(--teal);
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+}
+
+.devlog-details__footer a:hover,
+.devlog-details__footer a:focus-visible {
+  color: var(--dark-teal);
+}
+
+.devlog-details__footer a:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 0.2rem;
+  border-radius: 0.15rem;
+}

@@ -8,7 +8,6 @@
   background-image: inherit;
   background-size: 60px 60px;
   color: var(--text-dark);
-  border-bottom: 2px solid var(--header-border);
 }
 
 @media (min-width: 1024px) {

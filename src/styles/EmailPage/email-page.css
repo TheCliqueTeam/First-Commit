@@ -39,9 +39,7 @@
   padding: calc(88px + clamp(2rem, 4vw, 3rem)) clamp(1.25rem, 4vw, 4rem)
     clamp(2.5rem, 5vw, 4rem);
   background-color: var(--bg);
-  background-image:
-    linear-gradient(var(--grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-image: inherit;
   background-size: 60px 60px;
   color: var(--text-dark);
 }

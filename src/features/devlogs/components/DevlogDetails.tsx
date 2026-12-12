@@ -21,90 +21,96 @@ export function DevlogDetails({ devlog }: DevlogDetailsProps) {
   const authorImage = authorImages[devlog.author.name];
 
   return (
-    <div className="devlog-details">
-      <Link
-        className="devlog-details__back"
-        to="/devlogs"
-      >
-        <span className="devlog-details__back-icon" aria-hidden="true">
-          <RightArrowIcon />
-        </span>
-        <span>Back to DevLogs</span>
-      </Link>
+    <div className="grid">
+      <div className="devlog-details">
+        <Link className="devlog-details__back" to="/devlogs">
+          <span className="devlog-details__back-icon" aria-hidden="true">
+            <RightArrowIcon />
+          </span>
+          <span>Back to DevLogs</span>
+        </Link>
 
-      <article className="devlog-details__article">
-        <header className="devlog-details__header">
-          <span className="devlog-details__category">{devlog.category}</span>
-          <time dateTime={devlog.dateTime}>
-            {devlog.dateTime.replace(/-/g, "/")}
-          </time>
-        </header>
+        <article className="devlog-details__article">
+          <header className="devlog-details__header">
+            <span className="devlog-details__category">{devlog.category}</span>
+            <time dateTime={devlog.dateTime}>
+              {devlog.dateTime.replace(/-/g, "/")}
+            </time>
+          </header>
 
-        <h1 className="devlog-details__title">{devlog.title}</h1>
+          <h1 className="devlog-details__title">{devlog.title}</h1>
 
-        <div className="devlog-details__author">
-          {authorImage && <img src={authorImage} alt="" />}
-          <div>
-            <p>{devlog.author.name}</p>
-            <p>{devlog.author.role}</p>
+          <div className="devlog-details__author">
+            {authorImage && <img src={authorImage} alt="" />}
+            <div>
+              <p>{devlog.author.name}</p>
+              <p>{devlog.author.role}</p>
+            </div>
           </div>
-        </div>
 
-        <div className="devlog-details__content">
-          {devlog.introduction.map((paragraph, index) => (
-            <p key={`${devlog.slug}-introduction-${index}`}>{paragraph}</p>
-          ))}
+          <div className="devlog-details__content">
+            {devlog.introduction.map((paragraph, index) => (
+              <p key={`${devlog.slug}-introduction-${index}`}>{paragraph}</p>
+            ))}
 
-          {devlog.sections.map((section, sectionIndex) => (
-            <div
-              className="devlog-details__section"
-              key={`${devlog.slug}-section-${sectionIndex}`}
-            >
-              {section.heading && <h2>{section.heading}</h2>}
+            {devlog.sections.map((section, sectionIndex) => (
+              <div
+                className="devlog-details__section"
+                key={`${devlog.slug}-section-${sectionIndex}`}
+              >
+                {section.heading && <h2>{section.heading}</h2>}
 
-              {section.paragraphs.map((paragraph, paragraphIndex) => (
-                <p key={`${devlog.slug}-${sectionIndex}-${paragraphIndex}`}>
-                  {paragraph}
-                </p>
-              ))}
+                {section.paragraphs.map((paragraph, paragraphIndex) => (
+                  <p key={`${devlog.slug}-${sectionIndex}-${paragraphIndex}`}>
+                    {paragraph}
+                  </p>
+                ))}
 
-              {section.codeBlocks?.map((block, codeIndex) => (
-                <div
-                  className="devlog-details__code-window"
-                  key={`${devlog.slug}-${sectionIndex}-code-${codeIndex}`}
-                >
-                  <div className="devlog-details__code-header">
-                    <div className="devlog-details__code-dots">
-                      <span className="devlog-details__code-dot devlog-details__code-dot--red" />
-                      <span className="devlog-details__code-dot devlog-details__code-dot--yellow" />
-                      <span className="devlog-details__code-dot devlog-details__code-dot--green" />
+                {section.codeBlocks?.map((block, codeIndex) => (
+                  <div
+                    className="devlog-details__code-window"
+                    key={`${devlog.slug}-${sectionIndex}-code-${codeIndex}`}
+                  >
+                    <div className="devlog-details__code-header">
+                      <div className="devlog-details__code-dots">
+                        <span className="devlog-details__code-dot devlog-details__code-dot--red" />
+                        <span className="devlog-details__code-dot devlog-details__code-dot--yellow" />
+                        <span className="devlog-details__code-dot devlog-details__code-dot--green" />
+                      </div>
+
+                      <span className="devlog-details__code-language">
+                        {block.language}
+                      </span>
                     </div>
 
-                    <span className="devlog-details__code-language">
-                      {block.language}
-                    </span>
+                    <pre className="devlog-details__code">
+                      <code>{block.code}</code>
+                    </pre>
                   </div>
+                ))}
 
-                  <pre className="devlog-details__code">
-                    <code>{block.code}</code>
-                  </pre>
-                </div>
-              ))}
+                {section.paragraphsAfterCode?.map((paragraph, index) => (
+                  <p key={index}>{paragraph}</p>
+                ))}
 
-              {section.paragraphsAfterCode?.map((paragraph, index) => (
-                <p key={index}>{paragraph}</p>
-              ))}
+                {section.callout && (
+                  <div className="devlog-details__callout">
+                    <h3>{section.callout.title}</h3>
+                    <p>{section.callout.body}</p>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
 
-              {section.callout && (
-                <div className="devlog-details__callout">
-                  <h3>{section.callout.title}</h3>
-                  <p>{section.callout.body}</p>
-                </div>
-              )}
-            </div>
-          ))}
-        </div>
-      </article>
+          <footer className="devlog-details__footer">
+            <p>Want to know more about the author?</p>
+            <Link to={`/contributors/${devlog.author.slug}`}>
+              View {devlog.author.name}'s resume
+            </Link>
+          </footer>
+        </article>
+      </div>
     </div>
   );
 }
