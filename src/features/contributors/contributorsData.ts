@@ -7,6 +7,7 @@ import saraImage from '../../assets/images/Sara.webp';
 export const contributors: Contributor[] = [
   {
     id: 'yasaman',
+    slug: 'yasaman-nasiri',
     name: 'Yasaman Nasiri',
     role: '@Projects',
     image: yasamanImage,
@@ -16,6 +17,7 @@ export const contributors: Contributor[] = [
   },
   {
     id: 'mahsa',
+    slug: 'mahsa-mousavi',
     name: 'Mahsa Mosavi',
     role: '@DevLogs',
     image: mahsaImage,
@@ -25,6 +27,7 @@ export const contributors: Contributor[] = [
   },
   {
     id: 'eleena',
+    slug: 'eleena-hozhabri',
     name: 'Eleena Hozhabri',
     role: '@Design & Integration',
     image: eleenaImage,
@@ -34,6 +37,7 @@ export const contributors: Contributor[] = [
   },
   {
     id: 'sara',
+    slug: 'sara-moradkhani',
     name: 'Sara MoradKhani',
     role: '@Contributors',
     image: saraImage,

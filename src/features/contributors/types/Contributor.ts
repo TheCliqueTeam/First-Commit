@@ -1,5 +1,6 @@
 export type Contributor = {
   id: string;
+  slug: string;
   name: string;
   role: string;
   image: string;

@@ -40,6 +40,7 @@ export interface Experience {
 
 export interface Project {
   title: string;
+  slug: string;
   image?: string;
   subtitle?: string;
   tags: ProjectTag [];

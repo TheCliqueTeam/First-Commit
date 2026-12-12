@@ -34,6 +34,24 @@ const profileAssets: Record<
   string,
   { image?: string; interestImage?: string }
 > = {
+  "eleena-hozhabri": {
+    image: eleenaImage,
+    interestImage: pianoImage,
+  },
+  "sara-moradkhani": {
+    image: saraImage,
+    interestImage: blackCatImage,
+  },
+  "mahsa-mousavinia": {
+    image: mahsaImage,
+    interestImage: whiteCatImage,
+  },
+  "yasaman-nasiri": {
+    image: yasamanImage,
+    interestImage: electronicImage,
+  },
+
+  // Keep the old route IDs working as well.
   eleena: {
     image: eleenaImage,
     interestImage: pianoImage,
@@ -107,7 +125,7 @@ export function ResumePage() {
 
             <SkillsSection skills={resume.skills} />
 
-            <DevLogsSection devLogs={resume.devLogs} />
+            <DevLogsSection authorSlug={resume.slug} />
           </div>
 
           {/* Right column */}

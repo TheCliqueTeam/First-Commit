@@ -9,7 +9,8 @@
     "accent": "blue",
     "author": {
       "name": "Eleena Hozhabri",
-      "role": "Design & Integration"
+      "role": "Design & Integration",
+      "slug": "eleena-hozhabri"
     }
   },
   {
@@ -22,7 +23,8 @@
     "accent": "teal",
     "author": {
       "name": "Sara MoradKhani",
-      "role": "Frontend Developer"
+      "role": "Frontend Developer",
+      "slug": "sara-moradkhani"
     }
   },
   {
@@ -35,7 +37,8 @@
     "accent": "red",
     "author": {
       "name": "Mahsa Mousavinia",
-      "role": "Frontend Developer"
+      "role": "Frontend Developer",
+      "slug": "mahsa-mousavinia"
     }
   },
   {
@@ -48,10 +51,11 @@
     "accent": "blue",
     "author": {
       "name": "Yasaman Nasiri",
-      "role": "Frontend Developer"
+      "role": "Frontend Developer",
+      "slug": "yasaman-nasiri"
     }
   },
-   {
+  {
     "id": 105,
     "slug": "why-we-chose-react-router-instead-of-tanstack-router",
     "category": "Technical",
@@ -61,7 +65,8 @@
     "accent": "teal",
     "author": {
       "name": "Sara MoradKhani",
-      "role": "Frontend Developer"
+      "role": "Frontend Developer",
+      "slug": "sara-moradkhani"
     }
   },
   {
@@ -74,10 +79,11 @@
     "accent": "red",
     "author": {
       "name": "Eleena Hozhabri",
-      "role": "Design & Integration"
+      "role": "Design & Integration",
+      "slug": "eleena-hozhabri"
     }
   },
-    {
+  {
     "id": 107,
     "slug": "how-we-built-a-custom-404-page-in-react",
     "category": "Technical",
@@ -87,7 +93,8 @@
     "accent": "blue",
     "author": {
       "name": "Sara MoradKhani",
-      "role": "Frontend Developer"
+      "role": "Frontend Developer",
+      "slug": "sara-moradkhani"
     }
   }
 ]

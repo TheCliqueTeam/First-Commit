@@ -78,6 +78,7 @@
   "projects": [
     {
       "title": "MAPS School Website",
+      "slug": "",
       "subtitle": "Private School Website – Muscat, Oman",
       "startDate": "Ongoing",
       "tags": [
@@ -89,6 +90,7 @@
     },
     {
       "title": "Code smell",
+      "slug": "code-smell-shop",
       "image": "/resumes/project/bad-code.webp",
       "subtitle": "Supermarket Web Application",
       "startDate": "Sep 2026",
@@ -102,6 +104,7 @@
     },
     {
       "title": "First Commit",
+      "slug": "first-commit",
       "image": "/resumes/project/firstcommit.webp",
       "subtitle": "Team project",
       "startDate": "Dec 2026",

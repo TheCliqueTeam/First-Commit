@@ -1,29 +1,45 @@
-import type { DevLog } from "../../types/resume-types";
+import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
+import { getDevlogs } from "../../../devlogs/services/devlogService";
+import type { DevlogSummary } from "../../../devlogs/types/DevlogSummary";
 
 interface DevLogsSectionProps {
-  devLogs: DevLog[];
+  authorSlug: string;
 }
 
-export function DevLogsSection({ devLogs }: DevLogsSectionProps) {
+export function DevLogsSection({ authorSlug }: DevLogsSectionProps) {
+  const [devLogs, setDevLogs] = useState<DevlogSummary[]>([]);
+
+  useEffect(() => {
+    const controller = new AbortController();
+
+    getDevlogs(controller.signal)
+      .then((items) =>
+        setDevLogs(items.filter((item) => item.author.slug === authorSlug)),
+      )
+      .catch((error: unknown) => {
+        if (error instanceof Error && error.name !== "AbortError") {
+          console.error("Unable to load contributor devlogs:", error);
+        }
+      });
+
+    return () => controller.abort();
+  }, [authorSlug]);
+
   if (!devLogs.length) return null;
 
   return (
     <section className="devlogs-section">
       <h2>DevLogs</h2>
-
       <ul className="devlogs-list">
-        {devLogs.map((devLog, index) => (
-          <li key={`${devLog.title}-${index}`}>
-            <a
-              href={devLog.url}
-              className="devlogs-title"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+        {devLogs.map((devLog) => (
+          <li key={devLog.id}>
+            <Link to={`/devlogs/${devLog.slug}`} className="devlogs-title">
               {devLog.title}
-            </a>
-
-            {devLog.date && <time className="devlogs-date">{devLog.date}</time>}
+            </Link>
+            <time className="devlogs-date" dateTime={devLog.dateTime}>
+              {devLog.dateTime.replace(/-/g, "/")}
+            </time>
           </li>
         ))}
       </ul>

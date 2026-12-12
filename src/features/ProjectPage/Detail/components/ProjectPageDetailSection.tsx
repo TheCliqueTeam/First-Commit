@@ -10,7 +10,8 @@ import type { ProjectPageDetailData } from "../types/projectPageDetailTypes";
 import { useSlugResource } from "../../../../hooks/useSlugResource";
 import NotFound from "../../../../components/layout/NotFound";
 import { ErrorPage } from "../../../../components/layout/Error";
-import "../../../../styles/homepage/Project-Page-Detail/projectPageDetail.css";
+import ProjectPageDetailSkeleton from "./ProjectPageDetailSkeleton";
+
 
 export default function ProjectPageDetailSection() {
   const { slug = "" } = useParams();
@@ -21,7 +22,7 @@ export default function ProjectPageDetailSection() {
   if (state.status === "loading") {
     return (
       <main className="project-page-detail">
-        <p role="status">Loading project…</p>
+        <ProjectPageDetailSkeleton/>
       </main>
     );
   }

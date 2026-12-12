@@ -28,47 +28,49 @@ export function ErrorPage({
   const navigate = useNavigate();
 
   return (
-    <main className="error-page">
-      <div className="error-page__container">
-        <section className="error-page__content">
-          <div className="error-page__badge">
-            <span>✣</span>
-            <span>HEAD · 500 internal server error</span>
-          </div>
+    <div className="grid">
+      <main className="error-page">
+        <div className="error-page__container">
+          <section className="error-page__content">
+            <div className="error-page__badge">
+              <span>✣</span>
+              <span>HEAD · 500 internal server error</span>
+            </div>
 
-          <h1>
-            Error <span>500</span> —
-            <br />
-            {title}
-          </h1>
+            <h1>
+              Error <span>500</span> —
+              <br />
+              {title}
+            </h1>
 
-          <p>{description}</p>
+            <p>{description}</p>
 
-          <div className="error-page__actions">
-            <button
-              className="error-page__button error-page__button--primary"
-              onClick={onRetry ?? (() => window.location.reload())}
-            >
-              Try Again
-            </button>
+            <div className="error-page__actions">
+              <button
+                className="error-page__button error-page__button--primary"
+                onClick={onRetry ?? (() => window.location.reload())}
+              >
+                Try Again
+              </button>
 
-            <button
-              className="error-page__button error-page__button--secondary"
-              onClick={() => navigate("/")}
-            >
-              Back to root
-            </button>
-          </div>
-        </section>
+              <button
+                className="error-page__button error-page__button--secondary"
+                onClick={() => navigate("/")}
+              >
+                Back to root
+              </button>
+            </div>
+          </section>
 
-        <section className="error-page__terminal">
-          <TerminalWindow
-            title=">_ ~/first-commit - 500"
-            lines={terminalLines}
-            typingCommands={typingCommands}
-          />
-        </section>
-      </div>
-    </main>
+          <section className="error-page__terminal">
+            <TerminalWindow
+              title=">_ ~/first-commit - 500"
+              lines={terminalLines}
+              typingCommands={typingCommands}
+            />
+          </section>
+        </div>
+      </main>
+    </div>
   );
 }

@@ -9,18 +9,8 @@
   box-sizing: border-box;
 
   background-color: var(--cream);
-  background-image:
-    linear-gradient(
-      to right,
-      rgba(19, 36, 64, 0.09) 1px,
-      transparent 1px
-    ),
-    linear-gradient(
-      to bottom,
-      rgba(19, 36, 64, 0.09) 1px,
-      transparent 1px
-    );
-  background-size: 70px 70px;
+  background-image: inherit;
+  background-size: 60px 60px;
 }
 
 .error-page__container {

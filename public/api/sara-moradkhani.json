@@ -46,6 +46,7 @@
   "projects": [
     {
       "title": "Supermarket Web Application",
+      "slug": "broken-window-shop",
       "image": "/resumes/project/broken-window.webp",
       "subtitle": "Educational project",
       "startDate": "Sep 2026",
@@ -59,6 +60,7 @@
     },
     {
       "title": "First Commit",
+      "slug": "first-commit",
       "image": "/resumes/project/firstcommit.webp",
       "subtitle": "Team project",
       "startDate": "Dec 2026",

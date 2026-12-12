@@ -21,7 +21,7 @@ export default function MemberCard({ contributor }: MemberCardProps) {
       <ul className="member-card__skills" aria-label={contributor.name + ' skills'}>
         {contributor.skills.map((skill) => <li key={skill}>{skill}</li>)}
       </ul>
-      <Link to={`/contributors/${contributor.id}`} className="member-card__resume" type="button">View Resume</Link>
+      <Link to={`/contributors/${contributor.slug}`} className="member-card__resume" type="button">View Resume</Link>
     </article>
   );
 }

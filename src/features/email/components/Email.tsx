@@ -13,7 +13,10 @@ export default function Email() {
         <div className="email-page__layout">
           <ComposeForm />
 
-          <aside className="email-page__side" aria-label="Other ways to reach us">
+          <aside
+            className="email-page__side"
+            aria-label="Other ways to reach us"
+          >
             <DirectEmailCard />
             <ChatwootCard />
             <StatusPill />
