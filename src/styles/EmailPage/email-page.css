@@ -36,11 +36,8 @@
   flex: 1;
   box-sizing: border-box;
   width: 100%;
-  padding: calc(88px + clamp(2rem, 4vw, 3rem)) clamp(1.25rem, 4vw, 4rem)
-    clamp(2.5rem, 5vw, 4rem);
+  padding: clamp(1.25rem, 4vw, 4rem) clamp(2.5rem, 5vw, 4rem);
   background-color: var(--bg);
-  background-image: inherit;
-  background-size: 60px 60px;
   color: var(--text-dark);
 }
 
