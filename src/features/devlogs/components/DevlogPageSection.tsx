@@ -62,30 +62,32 @@ export default function DevlogPageSection() {
 
   return (
     <div className="grid">
-      <section className="devlog-page-section">
-        <div className="devlog-page-header">
-          <DevlogPageTitle />
-          {loadState === "ready" && (
-            <DevlogPageFilters
-              activeFilter={filter}
-              total={total}
-              onChange={setFilter}
-            />
-          )}
-        </div>
+      <main className="devlog-page-main">
+        <section className="devlog-page-section">
+          <div className="devlog-page-header">
+            <DevlogPageTitle />
+            {loadState === "ready" && (
+              <DevlogPageFilters
+                activeFilter={filter}
+                total={total}
+                onChange={setFilter}
+              />
+            )}
+          </div>
 
-        {loadState === "loading" && (
-          <p className="devlog-page-list-empty" role="status">
-            Loading devlogs…
-          </p>
-        )}
-        {loadState === "error" && (
-          <p className="devlog-page-list-empty" role="alert">
-            Could not load devlogs. Please try again later.
-          </p>
-        )}
-        {loadState === "ready" && <DevlogPageList posts={filteredPosts} />}
-      </section>
+          {loadState === "loading" && (
+            <p className="devlog-page-list-empty" role="status">
+              Loading devlogs…
+            </p>
+          )}
+          {loadState === "error" && (
+            <p className="devlog-page-list-empty" role="alert">
+              Could not load devlogs. Please try again later.
+            </p>
+          )}
+          {loadState === "ready" && <DevlogPageList posts={filteredPosts} />}
+        </section>
+      </main>
     </div>
   );
 }

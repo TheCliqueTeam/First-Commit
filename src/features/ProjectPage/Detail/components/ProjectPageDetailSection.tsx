@@ -12,7 +12,6 @@ import NotFound from "../../../../components/layout/NotFound";
 import { ErrorPage } from "../../../../components/layout/Error";
 import ProjectPageDetailSkeleton from "./ProjectPageDetailSkeleton";
 
-
 export default function ProjectPageDetailSection() {
   const { slug = "" } = useParams();
   const state = useSlugResource<ProjectPageDetailData>(slug, getProjectBySlug, {
@@ -22,7 +21,7 @@ export default function ProjectPageDetailSection() {
   if (state.status === "loading") {
     return (
       <main className="project-page-detail">
-        <ProjectPageDetailSkeleton/>
+        <ProjectPageDetailSkeleton />
       </main>
     );
   }
@@ -49,34 +48,36 @@ export default function ProjectPageDetailSection() {
 
   return (
     <div className="grid">
-      <section className="project-page-detail">
-        <ProjectPageDetailTop date={project.date} />
-        <ProjectPageDetailIntro
-          image={project.image}
-          tag={project.tag}
-          title={project.title}
-          description={project.description}
-          siteLink={project.siteLink}
-          githubLink={project.githubLink}
-        />
-        <div className="project-page-detail-row">
-          <ProjectPageDetailInfoBox
-            title="Problem"
-            text={project.problem}
-            color="red"
+      <main className="project-page-detail-main">
+        <section className="project-page-detail">
+          <ProjectPageDetailTop date={project.date} />
+          <ProjectPageDetailIntro
+            image={project.image}
+            tag={project.tag}
+            title={project.title}
+            description={project.description}
+            siteLink={project.siteLink}
+            githubLink={project.githubLink}
           />
-          <ProjectPageDetailInfoBox
-            title="Solution"
-            text={project.solution}
-            color="teal"
-          />
-        </div>
-        <div className="project-page-detail-row">
-          <ProjectPageDetailTools tools={project.tools} />
-          <ProjectPageDetailDevelopers developers={project.developers} />
-        </div>
-        <ProjectPageDetailLessons lessons={project.lessons} />
-      </section>
+          <div className="project-page-detail-row">
+            <ProjectPageDetailInfoBox
+              title="Problem"
+              text={project.problem}
+              color="red"
+            />
+            <ProjectPageDetailInfoBox
+              title="Solution"
+              text={project.solution}
+              color="teal"
+            />
+          </div>
+          <div className="project-page-detail-row">
+            <ProjectPageDetailTools tools={project.tools} />
+            <ProjectPageDetailDevelopers developers={project.developers} />
+          </div>
+          <ProjectPageDetailLessons lessons={project.lessons} />
+        </section>
+      </main>
     </div>
   );
 }
