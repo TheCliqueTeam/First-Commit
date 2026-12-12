@@ -1,15 +1,18 @@
+.devlog-page-main {
+  background-image: inherit;
+  background-size: 60px 60px;
+}
+
 .devlog-page-section {
-  box-sizing: border-box;
   width: 100%;
   max-width: 1440px;
   min-height: 100vh;
+  box-sizing: border-box;
   margin: 0 auto;
   padding: 60px 4.2% 56px;
   display: flex;
   flex-direction: column;
   gap: 54px;
-  background-image: inherit;
-  background-size: 60px 60px;
 }
 
 .devlog-page-header {
@@ -59,7 +62,6 @@
   color: var(--description);
 }
 
-
 .devlog-page-filters {
   display: flex;
   align-items: center;
@@ -84,8 +86,16 @@
   transform: translateY(-2px);
 }
 
+.devlog-page-filter-technical {
+  background-color: var(--teal);
+}
+
+.devlog-page-filter-teamwork {
+  background-color: var(--red);
+}
+
 .devlog-page-filter-active {
-  border-color: 2px solid var(--text-dark);
+  border: 2px solid var(--text-dark);
   box-shadow: 0 0 4px 2px var(--text-dark);
 }
 

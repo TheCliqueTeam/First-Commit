@@ -1,17 +1,34 @@
-.home-projects {
-  margin-inline: auto;
+/* ========================================
+   Home Projects Section
+======================================== */
+
+.home-projects-main {
   color: var(--text-dark);
-  box-sizing: border-box;
-  width: 100%;
-  max-width: 1440px;
-  padding: 64px 60px;
-  font-family: "Lilex", Consolas, monospace;
-  letter-spacing: normal;
   background-color: var(--bg);
   background-image: inherit;
   background-size: 60px 60px;
-  border-block: 1px solid var(--grid);
 }
+
+.home-projects {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding: 64px 60px;
+  letter-spacing: normal;
+  border: none;
+}
+
+.home-projects *,
+.home-projects *::before,
+.home-projects *::after {
+  box-sizing: border-box;
+}
+
+/* ========================================
+   Section Heading
+======================================== */
+
 .home-projects .projects-section-heading {
   display: flex;
   align-items: flex-end;
@@ -19,139 +36,147 @@
   gap: 24px;
   margin-bottom: 36px;
 }
+
 .home-projects .projects-command {
+  margin: 0 0 6px;
   color: var(--light-teal, var(--teal));
   font-size: 16px;
   line-height: 20px;
-  margin: 0 0 6px;
 }
+
 .home-projects .projects-section-heading h2 {
   margin: 0 0 8px;
   color: inherit;
   font-size: 32px;
+  font-weight: 700;
   line-height: 38px;
+  letter-spacing: normal;
 }
+
 .home-projects .projects-introduction {
+  margin: 0;
   color: var(--description);
   font-size: 12px;
   line-height: 18px;
-  margin: 0;
 }
+
+/* ========================================
+   See All Button
+======================================== */
+
 .home-projects .see-all-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
   min-height: 44px;
-  padding: 8px 12px;
   margin: 0 0 -7px;
+  padding: 8px 12px;
+  border: 0;
   border-radius: 7px;
   background: transparent;
   color: var(--more-button);
   font-size: 20px;
+  text-decoration: none;
   white-space: nowrap;
+  cursor: pointer;
   transition:
     transform 180ms ease,
     box-shadow 180ms ease,
     background 180ms ease;
 }
+
 .home-projects .see-all-button:hover {
   text-decoration: underline;
   text-underline-offset: 5px;
   transform: translateX(3px);
 }
+
 .home-projects .see-all-button:active {
   transform: translateX(1px);
 }
+
+.home-projects .see-all-button:focus-visible {
+  outline: 2px solid var(--light-teal, var(--teal));
+  outline-offset: 4px;
+}
+
 .home-projects .see-all-button .project-arrow {
   width: 20px;
   height: 20px;
-  transform: rotate(45deg);
 }
+
+/* ========================================
+   Projects Grid
+======================================== */
+
 .home-projects .projects-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 26px 24px;
 }
-@media (max-width: 750px) {
-  .home-projects .projects-grid {
-    grid-template-columns: 1fr;
-  }
-}
-@media (max-width: 600px) {
-  .home-projects .projects-section-heading {
-    align-items: flex-start;
-    gap: 12px;
-    margin-bottom: 28px;
-  }
-  .home-projects .projects-command {
-    font-size: 13px;
-  }
-  .home-projects .projects-section-heading h2 {
-    font-size: 29px;
-  }
-  .home-projects .projects-introduction {
-    max-width: 240px;
-    font-size: 11px;
-  }
-  .home-projects .see-all-button {
-    font-size: 15px;
-    gap: 6px;
-    padding: 8px 0 8px 8px;
-    margin-top: 43px;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .home-projects .see-all-button {
-    transition: none;
-  }
-  .home-projects .see-all-button:hover {
-    transform: none;
-  }
-}
 
+/* ========================================
+   Project Card
+======================================== */
 
 .home-projects .project-card {
   --card-header: var(--dark-blue);
   --card-header-text: var(--text-light);
   --card-dot: var(--teal);
   --card-arrow: var(--blue);
+
   min-width: 0;
   overflow: hidden;
-  background: var(--bg-card);
   border-radius: 20px;
+  background: var(--bg-card);
   transition:
     transform 180ms ease,
     box-shadow 180ms ease;
 }
-.home-projects .project-card[data-tone='teal'] {
+
+/* Card Color Variants */
+
+.home-projects .project-card[data-tone="teal"] {
   --card-header: var(--teal);
   --card-dot: var(--dark-blue);
   --card-arrow: var(--contact-border, var(--blue));
 }
-.home-projects .project-card[data-tone='red'] {
+
+.home-projects .project-card[data-tone="red"] {
   --card-header: var(--red);
   --card-dot: var(--dark-red);
   --card-arrow: var(--dark-red);
 }
-.home-projects .project-card[data-tone='blue'] {
+
+.home-projects .project-card[data-tone="blue"] {
   --card-header: var(--blue);
   --card-dot: var(--dark-blue);
   --card-arrow: var(--dark-blue);
 }
-[data-theme='dark'] .home-projects .project-card[data-tone='navy'] {
+
+/* Dark Theme Variants */
+
+[data-theme="dark"] .home-projects .project-card[data-tone="navy"] {
   --card-header: var(--light-blue);
   --card-header-text: var(--text-dark);
 }
-[data-theme='dark'] .home-projects .project-card[data-tone='blue'] {
+
+[data-theme="dark"] .home-projects .project-card[data-tone="blue"] {
   --card-header: var(--extra-blue);
   --card-header-text: var(--text-dark);
 }
+
 .home-projects .project-card:hover,
 .home-projects .project-card:focus-within {
   transform: translateY(-4px);
   box-shadow: 0 12px 26px var(--grid-border);
 }
+
+/* ========================================
+   Project Card Header
+======================================== */
+
 .home-projects .project-card-header {
   display: flex;
   align-items: center;
@@ -162,6 +187,7 @@
   background: var(--card-header);
   color: var(--card-header-text);
 }
+
 .home-projects .project-category {
   display: flex;
   align-items: center;
@@ -169,6 +195,7 @@
   font-size: 10px;
   line-height: 15px;
 }
+
 .home-projects .project-dot {
   flex-shrink: 0;
   width: 10px;
@@ -176,68 +203,91 @@
   border-radius: 50%;
   background: var(--card-dot);
 }
+
+/* ========================================
+   Project Details Button
+======================================== */
+
 .home-projects .project-details-button {
-  text-decoration: none;
   display: grid;
-  place-items: center;
   flex-shrink: 0;
+  place-items: center;
   width: 24px;
   height: 24px;
   padding: 4px;
   border-radius: 4px;
   background: var(--card-arrow);
   color: var(--text-light);
+  text-decoration: none;
   transition:
     transform 180ms ease,
     box-shadow 180ms ease,
     filter 180ms ease;
 }
-.home-projects .project-details-button:focus-visible {
-  outline: 2px solid var(--light-teal, var(--teal));
-  outline-offset: 4px;
-}
+
 .home-projects .project-details-button .project-arrow {
   width: 16px;
   height: 16px;
 }
+
 .home-projects .project-details-button:hover {
   filter: brightness(1.3);
   box-shadow: 0 3px 9px var(--grid-border);
   transform: translate(1px, -1px);
 }
+
 .home-projects .project-details-button:active {
   transform: translate(1px, 0);
 }
+
+.home-projects .project-details-button:focus-visible {
+  outline: 2px solid var(--light-teal, var(--teal));
+  outline-offset: 4px;
+}
+
+/* ========================================
+   Project Card Body
+======================================== */
+
 .home-projects .project-card-body {
   padding: 18px 28px 20px;
 }
+
 .home-projects .project-heading {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  flex-wrap: wrap;
   gap: 6px 12px;
   margin-top: 12px;
 }
+
 .home-projects .project-heading h3 {
   min-width: 0;
   margin: 0;
   color: inherit;
   font-size: 20px;
-  line-height: 26px;
   font-weight: 400;
+  line-height: 26px;
 }
+
 .home-projects .project-author {
   color: inherit;
   font-size: 10px;
   white-space: nowrap;
 }
+
 .home-projects .project-description {
   margin: 10px 0 12px;
   color: inherit;
   font-size: 10px;
   line-height: 16px;
 }
+
+/* ========================================
+   Project Card Footer
+======================================== */
+
 .home-projects .project-card-footer {
   display: flex;
   flex-wrap: wrap;
@@ -247,6 +297,7 @@
   padding-top: 14px;
   border-top: 1px solid var(--command-border);
 }
+
 .home-projects .project-technologies {
   display: flex;
   flex-wrap: wrap;
@@ -255,6 +306,7 @@
   padding: 0;
   list-style: none;
 }
+
 .home-projects .project-technologies li {
   padding: 4px 14px;
   border-radius: 20px;
@@ -264,42 +316,24 @@
   line-height: 13px;
   white-space: nowrap;
 }
+
 .home-projects .project-technologies li:nth-child(2) {
   background: var(--tag-blue);
 }
+
 .home-projects .project-technologies li:nth-child(3) {
   background: var(--tag-red);
 }
+
 .home-projects .project-period {
   color: inherit;
   font-size: 10px;
   white-space: nowrap;
 }
-@media (max-width: 600px) {
-  .home-projects .project-card-body {
-    padding-inline: 22px;
-  }
-  .home-projects .project-heading h3 {
-    font-size: 20px;
-  }
-  .home-projects .project-technologies {
-    gap: 9px;
-  }
-  .home-projects .project-technologies li {
-    padding-inline: 12px;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .home-projects .project-card,
-  .home-projects .project-details-button {
-    transition: none;
-  }
-  .home-projects .project-card:hover,
-  .home-projects .project-card:focus-within,
-  .home-projects .project-details-button:hover {
-    transform: none;
-  }
-}
+
+/* ========================================
+   Project Preview
+======================================== */
 
 .home-projects .project-preview {
   width: 100%;
@@ -319,59 +353,99 @@
   object-position: center;
 }
 
+/* ========================================
+   Responsive Styles
+======================================== */
+
+@media (max-width: 750px) {
+  .home-projects {
+    max-width: none;
+    padding: 40px 24px;
+  }
+
+  .home-projects .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 600px) {
+  .home-projects .projects-section-heading {
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+
+  .home-projects .projects-command {
+    font-size: 13px;
+  }
+
+  .home-projects .projects-section-heading h2 {
+    font-size: 29px;
+  }
+
+  .home-projects .projects-introduction {
+    max-width: 240px;
+    font-size: 11px;
+  }
+
+  .home-projects .see-all-button {
+    gap: 6px;
+    margin-top: 43px;
+    padding: 8px 0 8px 8px;
+    font-size: 15px;
+  }
+
+  .home-projects .project-card-body {
+    padding-inline: 22px;
+  }
+
+  .home-projects .project-heading h3 {
+    font-size: 20px;
+  }
+
+  .home-projects .project-technologies {
+    gap: 9px;
+  }
+
+  .home-projects .project-technologies li {
+    padding-inline: 12px;
+  }
+
   .home-projects .project-preview {
     border-radius: 13px;
   }
 }
 
-.home-projects {
-  box-sizing: border-box;
-  width: 100%;
-  max-width: 1440px;
-  padding: 64px 60px;
-  letter-spacing: normal;
-  background-color: var(--bg);
-  background-image: inherit;
-  background-size: 60px 60px;
-}
-.home-projects *,
-.home-projects *::before,
-.home-projects *::after {
-  box-sizing: border-box;
-}
-.home-projects .projects-section-heading h2 {
-  font-weight: 700;
-  letter-spacing: normal;
-}
-.home-projects .see-all-button {
-  text-decoration: none;
-  border: 0;
-  cursor: pointer;
-}
-.home-projects .see-all-button:focus-visible {
-  outline: 2px solid var(--light-teal, var(--teal));
-  outline-offset: 4px;
+/* ========================================
+   Utility Icons
+======================================== */
+
+.arrow-icon {
+  color: var(--more-button);
 }
 
-.arrow-icon{
-   color: var(--more-button);
-}
-
-.rotate-arrow{
-  color: var(--light-blue);
-  transform: rotate(-45deg);
+.rotate-arrow {
   width: 16px;
   height: 16px;
+  transform: rotate(-45deg);
+  color: var(--light-blue);
 }
 
-.home-projects .see-all-button .project-arrow {
-  width: 20px;
-  height: 20px;
-}
-@media (max-width: 750px) {
-  .home-projects {
-    max-width: none;
-    padding: 40px 24px;
+/* ========================================
+   Reduced Motion
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .home-projects .see-all-button,
+  .home-projects .project-card,
+  .home-projects .project-details-button {
+    transition: none;
+  }
+
+  .home-projects .see-all-button:hover,
+  .home-projects .project-card:hover,
+  .home-projects .project-card:focus-within,
+  .home-projects .project-details-button:hover {
+    transform: none;
   }
 }

@@ -16,8 +16,8 @@
 .projects-page__content {
   width: 100%;
   max-width: 1440px;
-  margin-inline: auto;
   padding: 50px 60px 72px;
+  margin: 0 auto;
 }
 
 .projects-page__command {

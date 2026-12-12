@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import ProjectCard from "./ProjectCard";
 import ProjectFilters from "./ProjectFilters";
 import ProjectsEmptyState from "./ProjectsEmptyState";
+import ProjectPageSkeleton from "./ProjectPageSkeleton";
 import { getProjects } from "../services/projectService";
 import type { Project } from "../types/Project";
 
@@ -121,7 +122,7 @@ export default function ProjectPage() {
             </>
           )}
 
-          {status === "loading" && <p role="status">Loading projects…</p>}
+          {status === "loading" && <ProjectPageSkeleton />}
           {status === "error" && (
             <p role="alert">Could not load projects. Please try again later.</p>
           )}
