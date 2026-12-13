@@ -12,7 +12,9 @@ export default function Header() {
   const isMobile = useMediaQuery(MOBILE_QUERY);
   const activeHash = useActiveHash();
   const { pathname } = useLocation();
-  const active = pathname === "/projects" ? "/projects" : "/" + activeHash;
+  const active = ["/contributors", "/projects", "/devlogs"].includes(pathname)
+  ? pathname
+  : "/" + activeHash;
   const Navigation = isMobile ? MobileNav : DesktopNav;
 
   return (
