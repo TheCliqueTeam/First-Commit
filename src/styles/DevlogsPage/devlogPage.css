@@ -101,6 +101,8 @@
 
 .devlog-page-list {
   box-sizing: border-box;
+  padding: 0;
+  list-style: none;
   width: 100%;
   max-width: 1199px;
   margin: 0 auto;
@@ -158,4 +160,5 @@
     padding: 6px 10px;
     font-size: 11px;
   }
+  
 }
